@@ -1,4 +1,8 @@
+
+with "/System/Volumes/Data/Ada_Source/OpenGLAda/opengl/opengl";
+with "/System/Volumes/Data/Ada_Source/OpenGLAda/opengl-glfw/opengl-glfw";
 with "config/roadracer2d_config.gpr";
+
 project Roadracer2d is
 
    for Source_Dirs use ("src/", "config/");
@@ -7,16 +11,26 @@ project Roadracer2d is
    for Exec_Dir use ".";
    for Main use ("roadracer.adb");
 
-   package Compiler is
-      for Default_Switches ("Ada") use Roadracer2d_Config.Ada_Compiler_Switches;
-   end Compiler;
+   -- package Compiler is
+   --    for Default_Switches ("Ada") use Roadracer2d_Config.Ada_Compiler_Switches;
+   -- end Compiler;
 
-   package Binder is
-      for Switches ("Ada") use ("-Es"); --  Symbolic traceback
-   end Binder;
+   -- package Binder is
+   --    for Switches ("Ada") use ("-Es"); --  Symbolic traceback
+   -- end Binder;
+
+   package Builder renames OpenGL.Builder;
+   package Compiler renames OpenGL.Compiler;
+   package Binder renames OpenGL.Binder;
 
    package Install is
       for Artifacts (".") use ("share");
    end Install;
+
+   package Linker is
+   for Default_Switches ("Ada") use
+     ("-isysroot", "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-L/opt/homebrew/lib");
+   end Linker;
 
 end Roadracer2d;
