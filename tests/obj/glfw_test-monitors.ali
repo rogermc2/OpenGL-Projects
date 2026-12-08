@@ -1,0 +1,162 @@
+V "GNAT Lib v14"
+M P W=b
+A -gnatA
+A -g
+A -gnat2022
+A -gnatwa
+A -gnatwl
+A -gnatwe
+A -gnatwV
+A -fstack-check=specific
+A -gnaty3
+A -gnatya
+A -gnatyb
+A -gnatyc
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyi
+A -gnatyk
+A -gnatyl
+A -gnatym
+A -gnatyN
+A -gnatyp
+A -gnatyr
+A -gnatyt
+A -mmacosx-version-min=14.0
+A -mcpu=apple-m1
+A -mlittle-endian
+A -mabi=lp64
+A -fPIC
+P SS ZX
+
+RN
+RV NO_IO
+RV NO_LOCAL_ALLOCATORS
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_ATTRIBUTES
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U glfw_test.monitors%b	glfw_test-monitors.adb	bed13997 NE OO SU
+W ada%s			ada.ads			ada.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+W glfw%s		glfw.adb		glfw.ali
+W glfw.monitors%s	glfw-monitors.adb	glfw-monitors.ali
+W glfw_test%s		glfw_test.adb		glfw_test.ali
+Z system.concat_3%s	s-conca3.adb		s-conca3.ali
+Z system.concat_4%s	s-conca4.adb		s-conca4.ali
+Z system.concat_5%s	s-conca5.adb		s-conca5.ali
+Z system.concat_6%s	s-conca6.adb		s-conca6.ali
+Z system.img_int%s	s-imgint.ads		s-imgint.ali
+Z system.img_uns%s	s-imguns.ads		s-imguns.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+Z system.unsigned_types%s  s-unstyp.ads		s-unstyp.ali
+
+D ada.ads		20240503102042 76789da1 ada%s
+D a-except.ads		20240503102042 e7970cd9 ada.exceptions%s
+D a-ioexce.ads		20240503102042 40018c65 ada.io_exceptions%s
+D a-stream.ads		20240503102042 119b8fb3 ada.streams%s
+D a-string.ads		20240503102042 90ac6797 ada.strings%s
+D a-sttebu.ads		20240503102042 f1ad67a2 ada.strings.text_buffers%s
+D a-stuten.ads		20240503102042 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20240503102042 9eaa38c6 ada.tags%s
+D a-textio.ads		20240503102042 34ef47de ada.text_io%s
+D a-unccon.ads		20240503102042 0e9b276f ada.unchecked_conversion%s
+D glfw.ads		20261208004326 ada68d8e glfw%s
+D glfw-monitors.ads	20261208004326 8a5ba4bb glfw.monitors%s
+D glfw_test.ads		20261208004326 dc64de92 glfw_test%s
+D glfw_test-monitors.adb  20261208004326 0065daf2 glfw_test.monitors%s
+D glfw_test-monitors.adb  20261208004326 0065daf2 glfw_test.monitors%b
+D interfac.ads		20240503102042 9111f9c1 interfaces%s
+D i-c.ads		20240503102042 aac316ce interfaces.c%s
+D i-cstrea.ads		20240503102042 ffd01b9d interfaces.c_streams%s
+D system.ads		20240503102042 70765b54 system%s
+D s-conca3.ads		20240503102042 8a7a19a2 system.concat_3%s
+D s-conca4.ads		20240503102042 33f85f3e system.concat_4%s
+D s-conca5.ads		20240503102042 4099d1db system.concat_5%s
+D s-conca6.ads		20240503102042 8252f108 system.concat_6%s
+D s-crtl.ads		20240503102042 beb39b9e system.crtl%s
+D s-exctab.ads		20240503102042 91bef6ef system.exception_table%s
+D s-ficobl.ads		20240503102042 dc5161d4 system.file_control_block%s
+D s-imagei.ads		20240503102042 5e131ce0 system.image_i%s
+D s-imageu.ads		20240503102042 b0b50650 system.image_u%s
+D s-imgint.ads		20240503102042 67e4edfb system.img_int%s
+D s-imguns.ads		20240503102042 c4e23690 system.img_uns%s
+D s-parame.ads		20240503102042 3597fc11 system.parameters%s
+D s-putima.ads		20240503102042 17291fe4 system.put_images%s
+D s-retsta.ads		20240503102042 0f6b06cb system.return_stack%s
+D s-secsta.ads		20240503102042 578279f5 system.secondary_stack%s
+D s-soflin.ads		20240503102042 df77073e system.soft_links%s
+D s-stache.ads		20240503102042 0b81c1fe system.stack_checking%s
+D s-stalib.ads		20240503102042 1c9580f6 system.standard_library%s
+D s-stoele.ads		20240503102042 ccded4e8 system.storage_elements%s
+D s-stratt.ads		20240503102042 a1861007 system.stream_attributes%s
+D s-traent.ads		20240503102042 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20240503102042 fa2a7f59 system.unsigned_types%s
+D s-valspe.ads		20240503102042 b0fcd073 system.val_spec%s
+D s-vaispe.ads		20240503102042 8280550e system.value_i_spec%s
+D s-vauspe.ads		20240503102042 89269ba5 system.value_u_spec%s
+D s-vs_int.ads		20240503102042 06b6b724 system.vs_int%s
+D s-vs_uns.ads		20240503102042 e7f47a27 system.vs_uns%s
+D s-wchcon.ads		20240503102042 d9032363 system.wch_con%s
+G a e
+X 1 ada.ads
+16K9*Ada 20e8 15|5r6 10r11 26r11 68r10
+X 9 a-textio.ads
+58K13*Text_IO 785e16 15|5w10 10r15 26r15 68r14
+515U14*Put 15|13s7 18s13 20s10 39s10 41s13 43s13 45s10 46s10 51s7 53s7 55s7
+565U14*Put_Line 15|22s7 32s7 34s7 36s7 37s7 48s10 50s7 68s22
+X 11 glfw.ads
+6K9*Glfw 43e9 15|4r6 9r48 25r38 27r16 29r29 30r29 60r4 63r30 64r9 71r4
+17U14*Init 15|60s9
+20U14*Shutdown 15|71s9
+X 12 glfw-monitors.ads
+6K14*Monitors 59e18 15|4w11 9r53 25r43 27r21 29r34 30r34 63r35 64r14
+10R9*Video_Mode 14e14 15|27r30
+11i7*Width{17|59I9} 15|45r38
+11i14*Height{17|59I9} 15|45r69
+12i7*Red_Bits{17|59I9} 15|46r39
+12i17*Green_Bits{17|59I9} 15|47r29
+12i29*Blue_Bits{17|59I9} 15|47r64
+13i7*Refresh_Rate{17|59I9} 15|48r48
+16A9*Gamma_Value_Array(17|69M9)<integer> 15|9r62
+19R9*Gamma_Ramp 21e14 15|30r43
+20a7*Red{16A9} 15|52r43
+20a12*Green{16A9} 15|54r43
+20a19*Blue{16A9} 15|56r43
+23R9*Monitor 50e14 15|25r52
+27A9*Monitor_List(23R9)<integer> 15|63r44
+28A9*Video_Mode_List(10R9)<integer> 15|29r43
+33V13*Monitors{27A9} 15|64s23
+36U14*Get_Position 15|33s9
+37U14*Get_Physical_Size 15|35s9
+38V13*Name{string} 15|32s34
+39V13*Video_Modes{28A9} 15|29s64
+40V13*Current_Video_Mode{10R9} 15|40s29
+42V13*Current_Gamma_Ramp{19R9} 15|30s59
+X 13 glfw_test.ads
+4K9*Glfw_Test 8e14 15|7r11 72r5
+6U14*Enable_Print_Errors 15|61s4
+X 15 glfw_test-monitors.adb
+7U21*Monitors 13|4k9 15|7b21 72l15 72t23
+9U14 Print_Gamma_Value_Array 9b14 9>39 23l8 23t31 52s7 54s7 56s7
+9a39 Values{12|16A9} 14r16 20r15
+11b7 First{boolean} 15r13 16m13
+14i11 I{integer} 20r23
+25U14 Print_Monitor_Info 25b14 25>34 57l8 57t26 67s10
+25r34 M{12|23R9} 29r62 30r57 32r32 33r7 35r7 40r27
+28i7 Param1{integer} 33m23 34r33 35m28 36r34
+28i15 Param2{integer} 33m31 34r52 35m36 36r55
+29a7 VM_List{12|28A9} 38r16 40r13 45r26 45r57 46r27 47r17 47r52 48r36
+30r7 Gamma_Ramp{12|19R9} 52r32 54r32 56r32
+38i11 I{integer} 40r22 45r35 45r66 46r36 47r26 47r61 48r45
+62q4 declare 70e7
+63a7 My_Monitors{12|27A9} 66r16 67r30
+66i11 I{integer} 67r43
+X 17 i-c.ads
+59I9*int<integer>
+69M9*unsigned_short
+

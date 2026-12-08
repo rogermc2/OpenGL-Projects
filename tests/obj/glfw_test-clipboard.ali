@@ -1,0 +1,217 @@
+V "GNAT Lib v14"
+M P W=b
+A -gnatA
+A -g
+A -gnat2022
+A -gnatwa
+A -gnatwl
+A -gnatwe
+A -gnatwV
+A -fstack-check=specific
+A -gnaty3
+A -gnatya
+A -gnatyb
+A -gnatyc
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyi
+A -gnatyk
+A -gnatyl
+A -gnatym
+A -gnatyN
+A -gnatyp
+A -gnatyr
+A -gnatyt
+A -mmacosx-version-min=14.0
+A -mcpu=apple-m1
+A -mlittle-endian
+A -mabi=lp64
+A -fPIC
+P SS ZX
+
+RN
+RV NO_DISPATCH
+RV NO_DISPATCHING_CALLS
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTIONS
+RV NO_IMPLICIT_CONDITIONALS
+RV NO_LOCAL_TAGGED_TYPES
+RV NO_LOCAL_ALLOCATORS
+RV NO_NESTED_FINALIZATION
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV STATIC_DISPATCH_TABLES
+
+U glfw_test.clipboard%b	glfw_test-clipboard.adb	7d49f803 NE OO SU
+Z ada.exceptions%s	a-except.adb		a-except.ali
+Z ada.streams%s		a-stream.adb		a-stream.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+Z ada.tags%s		a-tags.adb		a-tags.ali
+W glfw%s		glfw.adb		glfw.ali
+W glfw.input%s		glfw-input.adb		glfw-input.ali
+W glfw.monitors%s	glfw-monitors.adb	glfw-monitors.ali
+W glfw.windows%s	glfw-windows.adb	glfw-windows.ali
+W glfw.windows.clipboard%s  glfw-windows-clipboard.adb  glfw-windows-clipboard.ali
+W glfw_test%s		glfw_test.adb		glfw_test.ali
+Z system%s		system.ads		system.ali
+Z system.address_image%s  s-addima.adb		s-addima.ali
+Z system.concat_2%s	s-conca2.adb		s-conca2.ali
+Z system.return_stack%s	s-retsta.ads		s-retsta.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.standard_library%s  s-stalib.adb	s-stalib.ali
+
+D ada.ads		20240503102042 76789da1 ada%s
+D a-except.ads		20240503102042 e7970cd9 ada.exceptions%s
+D a-finali.ads		20240503102042 bf4f806b ada.finalization%s
+D a-stream.ads		20240503102042 119b8fb3 ada.streams%s
+D a-string.ads		20240503102042 90ac6797 ada.strings%s
+D a-sttebu.ads		20240503102042 f1ad67a2 ada.strings.text_buffers%s
+D a-stuten.ads		20240503102042 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20240503102042 9eaa38c6 ada.tags%s
+D a-unccon.ads		20240503102042 0e9b276f ada.unchecked_conversion%s
+D glfw.ads		20261208004326 ada68d8e glfw%s
+D glfw-input.ads	20261208004326 cc20d32a glfw.input%s
+D glfw-input-keys.ads	20261208004326 ddc71c69 glfw.input.keys%s
+D glfw-input-mouse.ads	20261208004326 2de9509d glfw.input.mouse%s
+D glfw-monitors.ads	20261208004326 8a5ba4bb glfw.monitors%s
+D glfw-windows.ads	20261208004326 69b04c10 glfw.windows%s
+D glfw-windows-clipboard.ads  20261208004326 2ce0b307 glfw.windows.clipboard%s
+D glfw_test.ads		20261208004326 dc64de92 glfw_test%s
+D glfw_test-clipboard.adb  20261208004326 17d23c95 glfw_test.clipboard%s
+D glfw_test-clipboard.adb  20261208004326 17d23c95 glfw_test.clipboard%b
+D interfac.ads		20240503102042 9111f9c1 interfaces%s
+D i-c.ads		20240503102042 aac316ce interfaces.c%s
+D system.ads		20240503102042 70765b54 system%s
+D s-addima.ads		20240503102042 a1ec9d3a system.address_image%s
+D s-conca2.ads		20240503102042 b5fb73f7 system.concat_2%s
+D s-exctab.ads		20240503102042 91bef6ef system.exception_table%s
+D s-finmas.ads		20240503102042 28987ac5 system.finalization_masters%s
+D s-finroo.ads		20240503102042 4ff27390 system.finalization_root%s
+D s-memory.ads		20240503102042 18949c1a system.memory%s
+D s-parame.ads		20240503102042 3597fc11 system.parameters%s
+D s-pooglo.ads		20240503102042 91708d21 system.pool_global%s
+D s-putima.ads		20240503102042 17291fe4 system.put_images%s
+D s-retsta.ads		20240503102042 0f6b06cb system.return_stack%s
+D s-secsta.ads		20240503102042 578279f5 system.secondary_stack%s
+D s-soflin.ads		20240503102042 df77073e system.soft_links%s
+D s-stache.ads		20240503102042 0b81c1fe system.stack_checking%s
+D s-stalib.ads		20240503102042 1c9580f6 system.standard_library%s
+D s-stalib.adb		20240503102042 eb464a47 system.standard_library%b
+D s-stoele.ads		20240503102042 ccded4e8 system.storage_elements%s
+D s-stopoo.ads		20240503102042 e9fa2dd8 system.storage_pools%s
+D s-stratt.ads		20240503102042 a1861007 system.stream_attributes%s
+D s-traent.ads		20240503102042 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20240503102042 fa2a7f59 system.unsigned_types%s
+G a e
+X 3 a-finali.ads
+46U14*Initialize<27|44p14>
+47U14*Adjust<27|42p14>
+48U14*Finalize<27|43p14>
+X 10 glfw.ads
+6K9*Glfw 43e9 19|4r6 5r6 6r6 10r26 14r36 16r30 16r55 17r37 24r36 26r30 26r55
+. 27r37 28r25 29r12 32r7 34r31 41r28 43r10 44r21 50r4 56r7 59r4
+10I12*Size{21|59I9} 19|14r41 24r41
+17U14*Init 19|50s9
+20U14*Shutdown 19|59s9
+X 11 glfw-input.ads
+4K14*Input 23e15 19|6w11 56r12
+10U14*Wait_For_Events 19|56s18
+X 14 glfw-monitors.ads
+6K14*Monitors 59e18 19|5w11 16r35 16r60 26r35 26r60
+23R9*Monitor 50e14 19|16r44 26r44
+25r4*No_Monitor{23R9} 19|16r69 26r69
+X 15 glfw-windows.ads
+12K14*Windows 141e17 19|4r11 10r31 17r42 27r42 28r30 29r17 32r12 34r36 41r33
+. 43r15 44r26
+14R9*Window<3|43R9> 137e14 19|10r39 17r50 27r50 29r25
+15P9*Window_Reference(14R9) 19|28r38
+19K12*Callbacks 25e17 19|34r44
+22n53*Focus{22E12} 19|34r54
+30U14*Init 19|31s14
+35V13*Initialized{boolean}
+36U14*Destroy
+38U14*Show
+39U14*Hide
+41U14*Set_Title 19|41s17
+43U14*Get_OpenGL_Version
+46V13*Key_State{11|5E9}
+49V13*Mouse_Button_State{11|5E9}
+53U14*Set_Input_Toggle
+57V13*Get_Cursor_Mode{13|10E9}
+59U14*Set_Cursor_Mode
+62U14*Set_Raw_Mouse_Motion
+65U14*Get_Cursor_Pos
+67U14*Set_Cursor_Pos
+70U14*Get_Position
+72U14*Set_Position
+75U14*Get_Size
+77U14*Set_Size
+80U14*Get_Framebuffer_Size
+83V13*Visible{boolean}
+84V13*Iconified{boolean}
+85U14*Set_Iconification
+87V13*Focused{boolean}
+89V13*Should_Close{boolean} 19|55s23
+90U14*Set_Should_Close
+97U14*Enable_Callback 19|34s14
+100U14*Disable_Callback
+104U14*Position_Changed
+106U14*Size_Changed
+108U14*Close_Requested
+109U14*Refresh
+112U14*Iconification_Changed
+114U14*Framebuffer_Size_Changed
+116U14*Mouse_Button_Changed
+120U14*Mouse_Position_Changed
+122U14*Mouse_Scrolled
+124U14*Mouse_Entered
+126U14*Key_Changed
+131U14*Character_Entered
+X 16 glfw-windows-clipboard.ads
+4K22*Clipboard 10e27 19|4w19 32r20 41r41 43r23 44r34
+7V13*Get{string} 19|41s51 44s44
+9U14*Set 19|32s30 43s33
+X 17 glfw_test.ads
+4K9*Glfw_Test 8e14 19|8r11 60r5
+6U14*Enable_Print_Errors 19|51s4
+X 19 glfw_test-clipboard.adb
+8U21*Clipboard 17|4k9 19|8b21 60l15 60t24
+10R9 My_Window<15|14R9> 3|46P14 47P14 48P14 15|35p13 36p14 38p14 39p14 41p14
+. 43p14 46p13 49p13 53p14 57p13 59p14 62p14 65p14 67p14 70p14 72p14 75p14
+. 77p14 80p14 83p13 84p13 85p14 87p13 89p13 90p14 97p14 100p14 104p14 106p14
+. 108p14 109p14 112p14 114p14 116p14 120p14 122p14 124p14 126p14 131p14
+10U9 My_Window 10b9
+10U9 My_Window 10b9
+10U9 My_Window 10b9
+10V9 My_Window{10R9} 10b9
+10R9 My_Window<15|14R9> 10e62 13P14 13r45 20P14 20r54 23r45 37r54 48r16
+13U14 Init<15|30p14> 13^20 14>20 14>27 15>20 16>20 17^20 23b14 35l8 35t12
+. 53s13
+13p20 Object(10R9) 23b20 29r33 33r10 34r7
+14i20 Width{10|10I12} 24b20 31r20
+14i27 Height{10|10I12} 24b27 31r27
+15a20 Title{string} 25b20 31r35
+16r20 Monitor{14|23R9} 26b20 31r42
+17p20 Share(15|14R9) 27b20 31r51
+20U14 Focus_Changed<15|110p14> 20^29 21>29 37b14 46l8 46t21
+20p29 Object(10R9) 37b29 41r10 41r56 44r13 44r49
+21b29 Focused{boolean} 38b29 40r10
+28p7 Upcast{15|15P9} 31r7
+48r4 W{10R9} 53m4 53r4 55m14 55r14
+55l36 loop 57e12
+X 21 i-c.ads
+59I9*int<integer>
+X 22 system.ads
+67M9*Address
+X 28 s-memory.ads
+51V13*Alloc{22|67M9} 101i<c,__gnat_malloc>22
+66U14*Free 102i<c,__gnat_free>22
+74V13*Realloc{22|67M9} 103i<c,__gnat_realloc>22
+X 37 s-stalib.adb
+87U14 Break_Start 88i<c,__gnat_break_start>22
+

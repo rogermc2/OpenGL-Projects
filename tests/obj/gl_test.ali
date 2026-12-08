@@ -1,0 +1,42 @@
+V "GNAT Lib v14"
+A -gnatA
+A -g
+A -gnat2022
+A -gnatwa
+A -gnatwl
+A -gnatwe
+A -gnatwV
+A -fstack-check=specific
+A -gnaty3
+A -gnatya
+A -gnatyb
+A -gnatyc
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyi
+A -gnatyk
+A -gnatyl
+A -gnatym
+A -gnatyN
+A -gnatyp
+A -gnatyr
+A -gnatyt
+A -mmacosx-version-min=14.0
+A -mcpu=apple-m1
+A -mlittle-endian
+A -mabi=lp64
+A -fPIC
+P ZX
+
+RN
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U gl_test%s		gl_test.ads		8a9e905a NE OO PU PK
+
+D gl_test.ads		20261208004326 8a9e905a gl_test%s
+D system.ads		20240503102042 70765b54 system%s
+G a e
+X 1 gl_test.ads
+4K9*GL_Test 6l5 6e12
+

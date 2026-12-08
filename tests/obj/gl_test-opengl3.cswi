@@ -1,0 +1,15 @@
+20261208025324
+-c
+-x
+ada
+-gnatA
+-s
+-g
+-gnat2022
+-gnatwa
+-gnatwl
+-gnatwe
+-gnatwV
+-fstack-check
+-gnaty3abcefhiklmNprt
+-E

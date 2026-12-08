@@ -1,0 +1,153 @@
+V "GNAT Lib v14"
+A -gnatA
+A -g
+A -gnatya
+A -gnatyk
+A -gnatyn
+A -gnatyp
+A -gnatyr
+A -gnatyb
+A -gnatyf
+A -gnatyh
+A -gnatyi
+A -gnatyu
+A -gnatyO
+A -gnatyx
+A -gnatye
+A -gnatyc
+A -gnatwa
+A -gnatVa
+A -gnato
+A -g
+A -fno-inline
+A -fstack-check=specific
+A -mmacosx-version-min=14.0
+A -mcpu=apple-m1
+A -mlittle-endian
+A -mabi=lp64
+A -fPIC
+P SS ZX
+
+RN
+RV NO_CALENDAR
+RV NO_DELAY
+RV NO_ENUMERATION_MAPS
+RV NO_EXCEPTIONS
+RV NO_FINALIZATION
+RV NO_INITIALIZE_SCALARS
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_STREAMS
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U gid.color_tables%b	gid-color_tables.adb	6c95948f NE OO PK IU IS
+Z ada.exceptions%s	a-except.adb		a-except.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W gid%s			gid.adb			gid.ali
+W gid.buffering%s	gid-buffering.adb	gid-buffering.ali
+Z system.concat_2%s	s-conca2.adb		s-conca2.ali
+Z system.stream_attributes%s  s-stratt.adb	s-stratt.ali
+
+U gid.color_tables%s	gid-color_tables.ads	63e58530 EE NE OO PK IU IS
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W gid%s			gid.adb			gid.ali
+
+D ada.ads		20240503102042 76789da1 ada%s
+D a-calend.ads		20240503102042 158a5463 ada.calendar%s
+D a-charac.ads		20240503102042 2d3ec45b ada.characters%s
+D a-chlat1.ads		20240503102042 e0d72e76 ada.characters.latin_1%s
+D a-except.ads		20240503102042 e7970cd9 ada.exceptions%s
+D a-finali.ads		20240503102042 bf4f806b ada.finalization%s
+D a-stream.ads		20240503102042 119b8fb3 ada.streams%s
+D a-string.ads		20240503102042 90ac6797 ada.strings%s
+D a-strbou.ads		20240503102042 7064424e ada.strings.bounded%s
+D a-strmap.ads		20240503102042 1f91ebb6 ada.strings.maps%s
+D a-strsea.ads		20240503102042 2b7aab86 ada.strings.search%s
+D a-strsup.ads		20240503102042 d12711a1 ada.strings.superbounded%s
+D a-sttebu.ads		20240503102042 f1ad67a2 ada.strings.text_buffers%s
+D a-stuten.ads		20240503102042 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20240503102042 9eaa38c6 ada.tags%s
+D a-unccon.ads		20240503102042 0e9b276f ada.unchecked_conversion%s
+D gid.ads		20190903133756 2bf932af gid%s
+D gid-buffering.ads	20190903133756 d303110e gid.buffering%s
+D gid-color_tables.ads	20190903133756 481cb79f gid.color_tables%s
+D gid-color_tables.adb	20190903133756 f78a321e gid.color_tables%b
+D interfac.ads		20240503102042 9111f9c1 interfaces%s
+D system.ads		20240503102042 70765b54 system%s
+D s-conca2.ads		20240503102042 b5fb73f7 system.concat_2%s
+D s-exctab.ads		20240503102042 91bef6ef system.exception_table%s
+D s-fatflt.ads		20240503102042 11beb392 system.fat_flt%s
+D s-fatgen.ads		20240503102042 d28c6cfe system.fat_gen%s
+D s-fatlfl.ads		20240503102042 378cba9f system.fat_lflt%s
+D s-fatllf.ads		20240503102042 4d5c1475 system.fat_llf%s
+D s-finmas.ads		20240503102042 28987ac5 system.finalization_masters%s
+D s-finroo.ads		20240503102042 4ff27390 system.finalization_root%s
+D s-parame.ads		20240503102042 3597fc11 system.parameters%s
+D s-pooglo.ads		20240503102042 91708d21 system.pool_global%s
+D s-putima.ads		20240503102042 17291fe4 system.put_images%s
+D s-retsta.ads		20240503102042 0f6b06cb system.return_stack%s
+D s-scaval.ads		20240503102042 c97a4dbb system.scalar_values%s
+D s-secsta.ads		20240503102042 578279f5 system.secondary_stack%s
+D s-soflin.ads		20240503102042 df77073e system.soft_links%s
+D s-stache.ads		20240503102042 0b81c1fe system.stack_checking%s
+D s-stalib.ads		20240503102042 1c9580f6 system.standard_library%s
+D s-stoele.ads		20240503102042 ccded4e8 system.storage_elements%s
+D s-stopoo.ads		20240503102042 e9fa2dd8 system.storage_pools%s
+D s-stratt.ads		20240503102042 a1861007 system.stream_attributes%s
+D s-traent.ads		20240503102042 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20240503102042 fa2a7f59 system.unsigned_types%s
+D /system/volumes/data/ada_projects/opengl_projects/tests/alire/cache/dependencies/gid_9.0.0_17722960/debug.pra  20100521130722 00000000
+G a e
+G c Z s b [load_palette gid__color_tables 10 13 none]
+G c Z s b [convert gid__color_tables 16 13 none]
+G r c none [load_palette gid__color_tables 10 13 none] [get_byte gid__buffering 13 13 none]
+X 17 gid.ads
+55K9*GID 323e8 19|5r17 18r5 20|1r6 3r14 18r9 67r5
+57R8*Image_descriptor<6|43R9> 297e13 19|10r41 20|16r41
+75X3*unsupported_image_subformat 20|59r19
+141E8*Image_format_type 144e6 20|61r15
+143n7*BMP{141E8} 20|28r16
+143n18*GIF{141E8} 20|35r16
+143n29*PNG{141E8} 20|35r22
+143n39*TGA{141E8} 20|40r16
+172M11 U8{21|70M9} 19|16r30 20|5r30 11r17 12r17 13r17 17r11 30r13 31r13 32r13
+. 33r13 43r17 48r17 49r17 52r17 53r17 54r17
+173M11 U16{21|73M9} 20|11r21 12r21 13r21
+179P8 Stream_Access(7|39R9)
+181R8 RGB_color 183e13 19|16r43 20|5r43
+182m5*red{172M11} 20|7m9 11m9 11r29 32m46 37m47 44m28 54m50
+182m10*green{172M11} 20|8m9 12m9 12r29 31m46 38m47 45m28 53m50
+182m17*blue{172M11} 20|9m9 13m9 13r29 30m46 39m47 46m28 52m50
+185A8 Color_table(181R8)<integer> 20|24r16
+187P8 p_Color_table(185A8)
+279e5*format{141E8} 20|27r20 61r45
+281i5*subformat_id{integer} 20|41r24
+292p5*stream{179P8} 20|30m27 30r27 31m27 31r27 32m27 32r27 33m27 33r27 43m31
+. 43r31 48m31 48r31 49m31 49r31 52m31 52r31 53m31 53r31 54m31 54r31
+293r5*buffer{204R8} 20|37m28 38m28 39m28
+294p5*palette{187P8} 20|20r14 24r42
+X 18 gid-buffering.ads
+1K21*Buffering 28e18 20|1w10 18r13
+13U13*Get_Byte 20|37s13 38s13 39s13
+X 19 gid-color_tables.ads
+5K21*Color_tables 17|55k9 19|18l9 18e21 20|3b18 67l9 67t21
+10U13*Load_palette 10=27 20|16b13 65l7 65t19
+10r27 image{17|57R8} 20|16b27 20r8 24r36 27r14 30r21 31r21 32r21 33r21 37m22
+. 37r22 38m22 38r22 39m22 39r22 41r18 43r25 48r25 49r25 52r25 53r25 54r25
+. 61r39
+16U13*Convert 16>21 16>24 16<34 20|5b13 14l7 14t14 50s17
+16m21 c{17|172M11} 20|5b21 8r33 9r17
+16m24 d{17|172M11} 20|5b24 7r18 8r18
+16r34 rgb{17|181R8} 20|5b34 7m5 8m5 9m5 11m5 11r25 12m5 12r25 13m5 13r25
+X 20 gid-color_tables.adb
+17m5 c{17|172M11} 33m35 33r35 43m39 43r39 44r36 45r36 46r36 48m39 48r39 50r25
+17m8 d{17|172M11} 49m39 49r39 50r28
+24a7 palette{17|185A8} 26r16 30r35 31r35 32r35 37r36 38r36 39r36 44r17 45r17
+. 46r17 50r31 52r39 53r39 54r39
+26i11 i{integer} 30r43 31r43 32r43 37r44 38r44 39r44 44r25 45r25 46r25 50r39
+. 52r47 53r47 54r47
+X 21 interfac.ads
+70M9*Unsigned_8
+73M9*Unsigned_16
+

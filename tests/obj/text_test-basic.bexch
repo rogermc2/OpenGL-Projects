@@ -1,0 +1,33 @@
+[GENERATED OBJECT FILE]
+b__text_test-basic.o
+[PROJECT FILES]
+/System/Volumes/Data/Ada_Projects/opengl_projects/tests/opengl-text-test.gpr
+20261208043538 a6512a82b25c385c34c4a0a273b27f66
+/System/Volumes/Data/Ada_Projects/opengl_projects/tests/alire/cache/dependencies/freetypeada_0.1.0_4fd90f57/freetype.gpr
+20261208025131 126659adf7993243da37b00d1b20e8b9
+/System/Volumes/Data/Ada_Source/OpenGLAda/opengl-text/opengl-text.gpr
+20261208064114 a0dfbbcd7a7306d1deae79646ecf6ae8
+/System/Volumes/Data/Ada_Source/OpenGLAda/opengl-glfw/opengl-glfw.gpr
+20261208010035 58c66566be2168bdc17c9dbe09fb94e7
+/System/Volumes/Data/Ada_Source/OpenGLAda/opengl/opengl.gpr
+20261208004326 7a5be14d28815ecb58e213a31fbc30aa
+[BOUND OBJECT FILES]
+/System/Volumes/Data/Ada_Projects/opengl_projects/tests/obj/gl_test.o
+/System/Volumes/Data/Ada_Projects/opengl_projects/tests/obj/text_test.o
+/System/Volumes/Data/Ada_Projects/opengl_projects/tests/obj/gl_test-display_backend.o
+/System/Volumes/Data/Ada_Projects/opengl_projects/tests/obj/text_test-basic.o
+[GENERATED SOURCE FILES]
+b__text_test-basic.ads
+b__text_test-basic.adb
+b__text_test-basic.ali
+[RESULTING OPTIONS]
+-L/System/Volumes/Data/Ada_Projects/opengl_projects/tests/obj/
+-L/System/Volumes/Data/Ada_Projects/opengl_projects/tests/obj/
+-L/System/Volumes/Data/Ada_Source/OpenGLAda/opengl/lib/
+-L/System/Volumes/Data/Ada_Source/OpenGLAda/opengl-glfw/lib/
+-L/System/Volumes/Data/Ada_Source/OpenGLAda/opengl-text/lib/
+-L/System/Volumes/Data/Ada_Projects/opengl_projects/tests/alire/cache/dependencies/freetypeada_0.1.0_4fd90f57/lib/
+-L/opt/gnat-arm-elf-darwin-aarch64-14.2.0/arm-eabi/lib/
+-L/opt/gcc-14.2.0-3-aarch64/lib/gcc/aarch64-apple-darwin23/14.2.0/adalib/
+-static
+/opt/gcc-14.2.0-3-aarch64/lib/gcc/aarch64-apple-darwin23/14.2.0/adalib/libgnat.a

@@ -1,0 +1,181 @@
+V "GNAT Lib v14"
+M P W=b
+A -gnatA
+A -g
+A -gnat2022
+A -gnatwa
+A -gnatwl
+A -gnatwe
+A -gnatwV
+A -fstack-check=specific
+A -gnaty3
+A -gnatya
+A -gnatyb
+A -gnatyc
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyi
+A -gnatyk
+A -gnatyl
+A -gnatym
+A -gnatyN
+A -gnatyp
+A -gnatyr
+A -gnatyt
+A -mmacosx-version-min=14.0
+A -mcpu=apple-m1
+A -mlittle-endian
+A -mabi=lp64
+A -fPIC
+P SS ZX
+
+RN
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTIONS
+RV NO_IO
+RV NO_LOCAL_ALLOCATORS
+RV NO_NESTED_FINALIZATION
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_ATTRIBUTES
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U gl_test.context%b	gl_test-context.adb	834d51d7 NE OO SU
+W ada%s			ada.ads			ada.ali
+Z ada.exceptions%s	a-except.adb		a-except.ali
+W ada.strings%s		a-string.ads		a-string.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada.strings.unbounded%s  a-strunb.adb		a-strunb.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+W gl%s			gl.adb			gl.ali
+W gl.context%s		gl-context.adb		gl-context.ali
+W gl_test%s		gl_test.ads		gl_test.ali
+W gl_test.display_backend%s  gl_test-display_backend.adb  gl_test-display_backend.ali
+Z system.concat_2%s	s-conca2.adb		s-conca2.ali
+Z system.img_int%s	s-imgint.ads		s-imgint.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+
+D ada.ads		20240503102042 76789da1 ada%s
+D a-charac.ads		20240503102042 2d3ec45b ada.characters%s
+D a-chlat1.ads		20240503102042 e0d72e76 ada.characters.latin_1%s
+D a-except.ads		20240503102042 e7970cd9 ada.exceptions%s
+D a-finali.ads		20240503102042 bf4f806b ada.finalization%s
+D a-ioexce.ads		20240503102042 40018c65 ada.io_exceptions%s
+D a-stream.ads		20240503102042 119b8fb3 ada.streams%s
+D a-string.ads		20240503102042 90ac6797 ada.strings%s
+D a-strmap.ads		20240503102042 1f91ebb6 ada.strings.maps%s
+D a-sttebu.ads		20240503102042 f1ad67a2 ada.strings.text_buffers%s
+D a-strunb.ads		20240503102042 98c60381 ada.strings.unbounded%s
+D a-stuten.ads		20240503102042 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20240503102042 9eaa38c6 ada.tags%s
+D a-textio.ads		20240503102042 34ef47de ada.text_io%s
+D a-unccon.ads		20240503102042 0e9b276f ada.unchecked_conversion%s
+D gl.ads		20261208004326 b5cd5543 gl%s
+D gl-algebra.ads	20261208004326 436d3dca gl.algebra%s
+D gl-context.ads	20261208004326 24ed1049 gl.context%s
+D gl-matrices.ads	20261208004326 7eb1e31d gl.matrices%s
+D gl-types.ads		20261208004326 0a16d3b3 gl.types%s
+D gl-vectors.ads	20261208004326 236bf575 gl.vectors%s
+D gl_test.ads		20261208004326 8a9e905a gl_test%s
+D gl_test-context.adb	20261208004326 82afe546 gl_test.context%s
+D gl_test-context.adb	20261208004326 82afe546 gl_test.context%b
+D gl_test-display_backend.ads  20261208004326 8926e087 gl_test.display_backend%s
+D interfac.ads		20240503102042 9111f9c1 interfaces%s
+D i-c.ads		20240503102042 aac316ce interfaces.c%s
+D i-cpoint.ads		20240503102042 ee8a93ec interfaces.c.pointers%s
+D i-cstrea.ads		20240503102042 ffd01b9d interfaces.c_streams%s
+D system.ads		20240503102042 70765b54 system%s
+D s-atocou.ads		20240503102042 dc18efc3 system.atomic_counters%s
+D s-conca2.ads		20240503102042 b5fb73f7 system.concat_2%s
+D s-crtl.ads		20240503102042 beb39b9e system.crtl%s
+D s-exctab.ads		20240503102042 91bef6ef system.exception_table%s
+D s-ficobl.ads		20240503102042 dc5161d4 system.file_control_block%s
+D s-finmas.ads		20240503102042 28987ac5 system.finalization_masters%s
+D s-finroo.ads		20240503102042 4ff27390 system.finalization_root%s
+D s-imagei.ads		20240503102042 5e131ce0 system.image_i%s
+D s-imgint.ads		20240503102042 67e4edfb system.img_int%s
+D s-parame.ads		20240503102042 3597fc11 system.parameters%s
+D s-putima.ads		20240503102042 17291fe4 system.put_images%s
+D s-retsta.ads		20240503102042 0f6b06cb system.return_stack%s
+D s-secsta.ads		20240503102042 578279f5 system.secondary_stack%s
+D s-soflin.ads		20240503102042 df77073e system.soft_links%s
+D s-stache.ads		20240503102042 0b81c1fe system.stack_checking%s
+D s-stalib.ads		20240503102042 1c9580f6 system.standard_library%s
+D s-stoele.ads		20240503102042 ccded4e8 system.storage_elements%s
+D s-stopoo.ads		20240503102042 e9fa2dd8 system.storage_pools%s
+D s-stratt.ads		20240503102042 a1861007 system.stream_attributes%s
+D s-traent.ads		20240503102042 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20240503102042 fa2a7f59 system.unsigned_types%s
+D s-valspe.ads		20240503102042 b0fcd073 system.val_spec%s
+D s-vaispe.ads		20240503102042 8280550e system.value_i_spec%s
+D s-vauspe.ads		20240503102042 89269ba5 system.value_u_spec%s
+D s-vs_int.ads		20240503102042 06b6b724 system.vs_int%s
+D s-vs_uns.ads		20240503102042 e7f47a27 system.vs_uns%s
+D s-wchcon.ads		20240503102042 d9032363 system.wch_con%s
+G a e
+X 1 ada.ads
+16K9*Ada 20e8 24|4r6 5r6 14r11 15r11 81r4 88r4 92r4 103r4
+X 8 a-string.ads
+16K13*Strings 35e16 24|4r10 14r15
+X 11 a-strunb.ads
+85K21*Unbounded 772e26 24|4w18 14r23
+120V13*To_String{string} 24|33s42 60s48
+X 14 a-textio.ads
+58K13*Text_IO 785e16 24|5w10 15r15 81r8 88r8 92r8 103r8
+284U14*New_Line 24|88s16
+565U14*Put_Line 24|18s10 19s10 22s13 24s7 25s7 26s7 27s7 35s16 37s19 44s10
+. 48s13 57s13 62s19 66s22 74s13 81s16 92s16 103s16
+X 16 gl.ads
+6K9*GL 46e7 24|7r6 18r40 19r40 24r44 25r30 26r32 29r26 29r52 36r23 45r20
+. 54r29 55r15 63r26
+X 17 gl-algebra.ads
+10+9 Element_Type
+12V19 "+"{10+9} 19|7i19 21|7i19
+13V19 "-"{10+9} 19|8i19 21|8i19
+14V19 "-"{10+9} 19|9i19 21|9i19
+15V19 "*"{10+9} 19|10i19 21|10i19
+16V19 "/"{10+9} 21|11i19
+X 18 gl-context.ads
+8K12*Context 38e15 24|7w9 18r43 19r43 24r47 25r33 26r35 29r29 29r55 36r26
+. 45r23 54r32 55r18 63r29
+13A9*String_List(11|91R9)<integer> 24|29r37 54r40
+19V13*Major_Version{20|19I9} 24|18s51
+20V13*Minor_Version{20|19I9} 24|19s51
+23V13*Version_String{string} 24|24s55
+27V13*Renderer{string} 24|25s41 26s43
+30V13*Extensions{13A9} 24|29s63
+31V13*Has_Extension{boolean} 24|36s34
+33V13*Primary_Shading_Language_Version{string} 24|45s31
+36V13*Supported_Shading_Language_Versions{13A9} 24|55s26
+37V13*Supports_Shading_Language_Version{boolean} 24|63s37
+X 20 gl-types.ads
+19I9*Int<27|59I9>
+X 22 gl_test.ads
+4K9*GL_Test 6e12 24|9r6 11r11 113r5
+X 24 gl_test-context.adb
+11U19*Context 22|4k9 24|11b19 113l13 113t20
+13U14 Display_Context_Information 13b14 76l8 76t35 87s4 99s4 110s4
+29a10 List{18|13A9} 31r19 33r53
+31i14 I{integer} 33r59
+33a16 Name{string} 35r33 36r49
+54a13 List{18|13A9} 58r22 60r59
+58i17 I{integer} 60r65
+60a19 Version{string} 62r36 64r22
+X 25 gl_test-display_backend.ads
+4K17*Display_Backend 24|9w14 79r4 85r4 90r4 95r4 97r4 101r4 106r4 108r4 112r4
+. 25|31e28
+9U14*Init 24|79s20
+11U14*Open_Window 24|85s20 97s20 108s20
+11i27 Width{natural} 24|85r33 97r33 108r33
+11i34 Height{natural} 24|85r48 97r48 108r48
+25U14*Close_Window 24|90s20 101s20
+27U14*Shutdown 24|112s20
+29U14*Configure_Minimum_OpenGL_Version 24|95s20 106s20
+29i48 Major{natural} 24|95r54 106r54
+29i55 Minor{natural} 24|95r66 106r66
+X 27 i-c.ads
+59I9*int<integer>
+

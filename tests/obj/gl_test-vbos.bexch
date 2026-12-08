@@ -1,0 +1,27 @@
+[GENERATED OBJECT FILE]
+b__gl_test-vbos.o
+[PROJECT FILES]
+/System/Volumes/Data/Ada_Projects/opengl_projects/tests/opengl-test.gpr
+20261208022641 c00ebba3991f8d62be77f8d8c396e4e0
+/System/Volumes/Data/Ada_Source/OpenGLAda/opengl-glfw/opengl-glfw.gpr
+20261208010035 58c66566be2168bdc17c9dbe09fb94e7
+/System/Volumes/Data/Ada_Source/OpenGLAda/opengl/opengl.gpr
+20261208004326 7a5be14d28815ecb58e213a31fbc30aa
+[BOUND OBJECT FILES]
+/System/Volumes/Data/Ada_Projects/opengl_projects/tests/obj/gl_test.o
+/System/Volumes/Data/Ada_Projects/opengl_projects/tests/obj/gl_test-display_backend.o
+/System/Volumes/Data/Ada_Projects/opengl_projects/tests/obj/gl_test-vbos.o
+[GENERATED SOURCE FILES]
+b__gl_test-vbos.ads
+b__gl_test-vbos.adb
+b__gl_test-vbos.ali
+[RESULTING OPTIONS]
+-L/System/Volumes/Data/Ada_Projects/opengl_projects/tests/obj/
+-L/System/Volumes/Data/Ada_Projects/opengl_projects/tests/obj/
+-L/System/Volumes/Data/Ada_Source/OpenGLAda/opengl/lib/
+-L/System/Volumes/Data/Ada_Source/OpenGLAda/opengl-glfw/lib/
+-L/opt/gnat-arm-elf-darwin-aarch64-14.2.0/arm-eabi/lib/
+-L/opt/gcc-14.2.0-3-aarch64/lib/gcc/aarch64-apple-darwin23/14.2.0/adalib/
+-static
+/opt/gcc-14.2.0-3-aarch64/lib/gcc/aarch64-apple-darwin23/14.2.0/adalib/libgnarl.a
+/opt/gcc-14.2.0-3-aarch64/lib/gcc/aarch64-apple-darwin23/14.2.0/adalib/libgnat.a

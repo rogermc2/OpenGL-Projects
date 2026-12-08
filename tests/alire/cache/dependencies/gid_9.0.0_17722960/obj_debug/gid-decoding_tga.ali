@@ -1,0 +1,227 @@
+V "GNAT Lib v14"
+A -gnatA
+A -g
+A -gnatya
+A -gnatyk
+A -gnatyn
+A -gnatyp
+A -gnatyr
+A -gnatyb
+A -gnatyf
+A -gnatyh
+A -gnatyi
+A -gnatyu
+A -gnatyO
+A -gnatyx
+A -gnatye
+A -gnatyc
+A -gnatwa
+A -gnatVa
+A -gnato
+A -g
+A -fno-inline
+A -fstack-check=specific
+A -mmacosx-version-min=14.0
+A -mcpu=apple-m1
+A -mlittle-endian
+A -mabi=lp64
+A -fPIC
+P SS ZX
+
+RN
+RV NO_CALENDAR
+RV NO_DELAY
+RV NO_EXCEPTIONS
+RV NO_FINALIZATION
+RV NO_INITIALIZE_SCALARS
+RV NO_DEFAULT_INITIALIZATION
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U gid.decoding_tga%b	gid-decoding_tga.adb	d54d8e82 NE OO PK IU IS
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W gid%s			gid.adb			gid.ali
+W gid.buffering%s	gid-buffering.adb	gid-buffering.ali
+W gid.color_tables%s	gid-color_tables.adb	gid-color_tables.ali
+
+U gid.decoding_tga%s	gid-decoding_tga.ads	03a3bb7a BN EE NE OO PK IU IS
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W gid%s			gid.adb			gid.ali
+
+D ada.ads		20240503102042 76789da1 ada%s
+D a-calend.ads		20240503102042 158a5463 ada.calendar%s
+D a-charac.ads		20240503102042 2d3ec45b ada.characters%s
+D a-chlat1.ads		20240503102042 e0d72e76 ada.characters.latin_1%s
+D a-except.ads		20240503102042 e7970cd9 ada.exceptions%s
+D a-finali.ads		20240503102042 bf4f806b ada.finalization%s
+D a-stream.ads		20240503102042 119b8fb3 ada.streams%s
+D a-string.ads		20240503102042 90ac6797 ada.strings%s
+D a-strbou.ads		20240503102042 7064424e ada.strings.bounded%s
+D a-strmap.ads		20240503102042 1f91ebb6 ada.strings.maps%s
+D a-strsea.ads		20240503102042 2b7aab86 ada.strings.search%s
+D a-strsup.ads		20240503102042 d12711a1 ada.strings.superbounded%s
+D a-sttebu.ads		20240503102042 f1ad67a2 ada.strings.text_buffers%s
+D a-stuten.ads		20240503102042 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20240503102042 9eaa38c6 ada.tags%s
+D a-unccon.ads		20240503102042 0e9b276f ada.unchecked_conversion%s
+D gid.ads		20190903133756 2bf932af gid%s
+D gid-buffering.ads	20190903133756 d303110e gid.buffering%s
+D gid-color_tables.ads	20190903133756 481cb79f gid.color_tables%s
+D gid-decoding_tga.ads	20110930114416 285a89d5 gid.decoding_tga%s
+D gid-decoding_tga.adb	20190903133756 6608a1c6 gid.decoding_tga%b
+D interfac.ads		20240503102042 9111f9c1 interfaces%s
+D system.ads		20240503102042 70765b54 system%s
+D s-exctab.ads		20240503102042 91bef6ef system.exception_table%s
+D s-fatflt.ads		20240503102042 11beb392 system.fat_flt%s
+D s-fatgen.ads		20240503102042 d28c6cfe system.fat_gen%s
+D s-fatlfl.ads		20240503102042 378cba9f system.fat_lflt%s
+D s-fatllf.ads		20240503102042 4d5c1475 system.fat_llf%s
+D s-finmas.ads		20240503102042 28987ac5 system.finalization_masters%s
+D s-finroo.ads		20240503102042 4ff27390 system.finalization_root%s
+D s-parame.ads		20240503102042 3597fc11 system.parameters%s
+D s-pooglo.ads		20240503102042 91708d21 system.pool_global%s
+D s-putima.ads		20240503102042 17291fe4 system.put_images%s
+D s-retsta.ads		20240503102042 0f6b06cb system.return_stack%s
+D s-scaval.ads		20240503102042 c97a4dbb system.scalar_values%s
+D s-secsta.ads		20240503102042 578279f5 system.secondary_stack%s
+D s-soflin.ads		20240503102042 df77073e system.soft_links%s
+D s-stache.ads		20240503102042 0b81c1fe system.stack_checking%s
+D s-stalib.ads		20240503102042 1c9580f6 system.standard_library%s
+D s-stoele.ads		20240503102042 ccded4e8 system.storage_elements%s
+D s-stopoo.ads		20240503102042 e9fa2dd8 system.storage_pools%s
+D s-stratt.ads		20240503102042 a1861007 system.stream_attributes%s
+D s-traent.ads		20240503102042 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20240503102042 fa2a7f59 system.unsigned_types%s
+D /system/volumes/data/ada_projects/opengl_projects/tests/alire/cache/dependencies/gid_9.0.0_17722960/debug.pra  20100521130722 00000000
+G a e
+X 17 gid.ads
+55K9*GID 323e8 20|1r17 18r5 21|1r6 1r45 2r6 4r14 289r5
+57R8*Image_descriptor<6|43R9> 297e13 20|16r33 21|10r33
+77X3*invalid_primary_color_range 21|142r17
+172M11 U8{22|70M9} 21|27r14 40r21 69r27 88r12 94r32
+173M11 U16{22|73M9} 21|69r31
+179P8 Stream_Access(7|39R9)
+181R8 RGB_color 183e13 21|26r14
+182m5*red{172M11} 21|58m46 63m46 73m23 128r43 135r53
+182m10*green{172M11} 21|57m46 62m46 72m46 73r39 74r40 129r43 136r53
+182m17*blue{172M11} 21|56m46 61m46 74m23 130r43 137r53
+185A8 Color_table(181R8)<integer>
+187P8 p_Color_table(185A8)
+276I11 Positive_32{22|54I9}
+282i5*width{276I11} 21|151r38 164r38 177r38 190r38 203r38 216r38 234r40 241r33
+. 246r33 251r33 256r33 261r33
+282i12*height{276I11} 21|15r35 149r36 155r47 162r36 168r47 175r36 181r47
+. 188r36 194r47 201r36 207r47 214r36 220r47 231r36 268r47
+284b5*top_first{boolean} 21|14r16
+285i5*bits_per_pixel{positive} 21|239r22 273r18
+286b5*RLE_encoded{boolean} 21|228r14
+292p5*stream{179P8} 21|226r39
+293r5*buffer{204R8} 21|44m26 47m26 48m26 56m28 57m28 58m28 59m28 61m28 62m28
+. 63m28 65m28 66m28 72m28 92m24 226m25
+294p5*palette{187P8} 21|43r18 51r27 52r27 233r18 270r17
+X 18 gid-buffering.ads
+1K21*Buffering 28e18 21|1w10 1r49
+4U13*Attach_Stream 21|226s5
+13U13*Get_Byte 21|44s11 47s11 48s11 56s13 57s13 58s13 59s13 61s13 62s13 63s13
+. 65s13 66s13 72s13 92s9
+X 19 gid-color_tables.ads
+5K21*Color_tables 18e21 21|2w10 67r13
+16U13*Convert 21|67s26
+X 20 gid-decoding_tga.ads
+1K21*Decoding_TGA 17|55k9 20|18l9 18e21 21|4b18 289l9 289t21
+8M10 Primary_color_range 11r26 12r26 21|118r29 118r57 125r12 128r13 129r13
+. 130r13 131r13 135r23 136r23 137r23 138r23
+9U20 Set_X_Y 9>29 9>32 21|15s9 17s9
+9i29 x{natural}
+9i32 y{natural}
+10U20 Put_Pixel 11>7 11>12 11>19 12>7 21|127s11 134s11
+11*7 red{8M10}
+11*12 green{8M10}
+11*19 blue{8M10}
+12*7 alpha{8M10}
+14U20 Feedback 14>30 21|155s9 168s9 181s9 194s9 207s9 220s9 268s9
+14i30 percents{natural}
+16u13*Load 16=19 21|10b13 287l7 287t11
+16r19 image{17|57R8} 21|10b19 14r10 15r29 43r12 44m20 44r20 47m20 47r20 48m20
+. 48r20 51r21 52r21 56m22 56r22 57m22 57r22 58m22 58r22 59m22 59r22 61m22
+. 61r22 62m22 62r22 63m22 63r22 65m22 65r22 66m22 66r22 72m22 72r22 92m18
+. 92r18 149r30 151r32 155r41 162r30 164r32 168r41 175r30 177r32 181r41 188r30
+. 190r32 194r41 201r30 203r32 207r41 214r30 216r32 220r41 226m19 226r19 226r33
+. 228r8 231r30 233r12 234r34 239r16 241r27 246r27 251r27 256r27 261r27 268r41
+. 270r11 273r12
+X 21 gid-decoding_tga.adb
+12U15 Row_start 12b15 12>25 19l9 19t18 150s9 163s9 176s9 189s9 202s9 215s9
+. 232s9
+12i25 y{natural} 15r49 17r20
+22i5 RLE_pixels_remaining{natural} 91r10 94m9 105m9 105r32 230m7
+23b5 is_run_packet{boolean} 95m9 96r12 100r12
+25R10 Pixel 28e15 30r19
+26r7 color{17|181R8} 52m13 56m40 57m40 58m40 61m40 62m40 63m40 67m44 72m40
+. 73m17 73r33 74m17 74r34 128r37 129r37 130r37 135r47 136r47 137r47
+27m7 alpha{17|172M11} 59m40 69m19 131r37 138r47 225m9
+30r5 pix{25R10} 52m9 56m36 56r36 57m36 57r36 58m36 58r36 59m36 59r36 61m36
+. 61r36 62m36 62r36 63m36 63r36 67m40 67r40 69m15 72m36 72r36 73m13 73r29
+. 74m13 74r30 97r21 101m11 128r33 129r33 130r33 131r33 135r43 136r43 137r43
+. 138r43 225m5
+30r10 pix_mem{25R10} 97m11 101r17
+33i7 bpp{positive} 54r14 68r16
+34b7 pal{boolean} 42r10
+35u15 Get_pixel 36r19 38b15 79l9 79t18 89r42 147r37 160r37 173r37 186r37
+. 199r37 212r43
+39i7 idx{natural} 45m11 49m11 51m9 51r15 52r35
+40m7 p1{17|172M11} 44m34 45r25 47m34 49r25
+40m11 p2{17|172M11} 48m34 49r39
+40m15 c{17|172M11} 65m37 67r34 69r35
+40m18 d{17|172M11} 66m37 67r37
+82i7 bpp{positive} 89r52
+83b7 pal{boolean} 89r57
+84u15 RLE_Pixel 85r19 87b15 107l9 107t18 109r40 110r40 111r40 112r40 113r40
+. 114r40
+88m7 tmp{17|172M11} 92m32 94r39 95r26
+89U17 Get_pixel_for_RLE[35] 93s9 103s11
+109U15 RLE_pixel_32[84] 242s17
+110U15 RLE_pixel_24[84] 247s17
+111U15 RLE_pixel_16[84] 252s17
+112U15 RLE_pixel_15[84] 257s17
+113U15 RLE_pixel_8[84] 262s17
+114U15 RLE_pixel_palette[84] 235s13
+116U15 Output_Pixel 116b15 117r19 144l9 144t21 153s11 166s11 179s11 192s11
+. 205s11 218s11 236s13 243s17 248s17 253s17 258s17 263s17
+118V16 Times_257{20|8M10} 118b16 118>26 119r21 123l11 123t20 135s13 136s13
+. 137s13 138s13
+118*26 x{20|8M10} 121r27 121r32
+146U15 Get_RGBA 146b15 157l9 157t17 275s11
+147U17 Get_pixel_32[35] 152s11
+149i11 y{integer} 150r19 155r20
+151i13 x{integer}
+159U15 Get_RGB 159b15 170l9 170t16 277s11
+160U17 Get_pixel_24[35] 165s11
+162i11 y{integer} 163r19 168r20
+164i13 x{integer}
+172U15 Get_16 172b15 183l9 183t15 279s11
+173U17 Get_pixel_16[35] 178s11
+175i11 y{integer} 176r19 181r20
+177i13 x{integer}
+185U15 Get_15 185b15 196l9 196t15 281s11
+186U17 Get_pixel_15[35] 191s11
+188i11 y{integer} 189r19 194r20
+190i13 x{integer}
+198U15 Get_Gray 198b15 209l9 209t17 283s11
+199U17 Get_pixel_8[35] 204s11
+201i11 y{integer} 202r19 207r20
+203i13 x{integer}
+211U15 Get_with_palette 211b15 222l9 222t25 271s7
+212U17 Get_pixel_palette[35] 217s11
+214i11 y{integer} 215r19 220r20
+216i13 x{integer}
+231i11 y{integer} 232r19 268r20
+234i15 x{integer}
+241i19 x<integer>
+246i19 x<integer>
+251i19 x<integer>
+256i19 x<integer>
+261i19 x<integer>
+X 22 interfac.ads
+54I9*Integer_32<integer>
+70M9*Unsigned_8
+73M9*Unsigned_16
+

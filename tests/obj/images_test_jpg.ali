@@ -1,0 +1,251 @@
+V "GNAT Lib v14"
+M P W=b
+A -gnatA
+A -g
+A -gnat2022
+A -gnatwa
+A -gnatwl
+A -gnatwe
+A -gnatwV
+A -fstack-check=specific
+A -gnaty3
+A -gnatya
+A -gnatyb
+A -gnatyc
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyi
+A -gnatyk
+A -gnatyl
+A -gnatym
+A -gnatyN
+A -gnatyp
+A -gnatyr
+A -gnatyt
+A -mmacosx-version-min=14.0
+A -mcpu=apple-m1
+A -mlittle-endian
+A -mabi=lp64
+A -fPIC
+P SS ZX
+
+RN
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTIONS
+RV NO_FLOATING_POINT
+RV NO_NESTED_FINALIZATION
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_DEFAULT_INITIALIZATION
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U images_test_jpg%b	images_test_jpg.adb	60346c26 NE OO SU
+Z ada.exceptions%s	a-except.adb		a-except.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W gl%s			gl.adb			gl.ali
+W gl.buffers%s		gl-buffers.adb		gl-buffers.ali
+W gl.fixed%s		gl-fixed.adb		gl-fixed.ali
+W gl.fixed.matrix%s	gl-fixed-matrix.adb	gl-fixed-matrix.ali
+W gl.images%s		gl-images.adb		gl-images.ali
+W gl.immediate%s	gl-immediate.adb	gl-immediate.ali
+W gl.objects%s		gl-objects.adb		gl-objects.ali
+W gl.objects.textures%s	gl-objects-textures.adb	gl-objects-textures.ali
+W gl.objects.textures.targets%s  gl-objects-textures-targets.adb  gl-objects-textures-targets.ali
+W gl.pixels%s		gl-pixels.adb		gl-pixels.ali
+W gl.toggles%s		gl-toggles.adb		gl-toggles.ali
+W gl.types%s		gl-types.ads		gl-types.ali
+W gl.types.colors%s	gl-types-colors.ads	gl-types-colors.ali
+W gl_test%s		gl_test.ads		gl_test.ali
+W gl_test.display_backend%s  gl_test-display_backend.adb  gl_test-display_backend.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.standard_library%s  s-stalib.adb	s-stalib.ali
+
+D ada.ads		20240503102042 76789da1 ada%s
+D a-except.ads		20240503102042 e7970cd9 ada.exceptions%s
+D a-finali.ads		20240503102042 bf4f806b ada.finalization%s
+D a-stream.ads		20240503102042 119b8fb3 ada.streams%s
+D a-string.ads		20240503102042 90ac6797 ada.strings%s
+D a-sttebu.ads		20240503102042 f1ad67a2 ada.strings.text_buffers%s
+D a-stuten.ads		20240503102042 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20240503102042 9eaa38c6 ada.tags%s
+D a-unccon.ads		20240503102042 0e9b276f ada.unchecked_conversion%s
+D gl.ads		20261208004326 b5cd5543 gl%s
+D gl-algebra.ads	20261208004326 436d3dca gl.algebra%s
+D gl-buffers.ads	20261208004326 32f14426 gl.buffers%s
+D gl-culling.ads	20261208004326 1388c76d gl.culling%s
+D gl-enums.ads		20261208004326 1e63d77d gl.enums%s
+D gl-fixed.ads		20261208004326 d71048d5 gl.fixed%s
+D gl-fixed-matrix.ads	20261208004326 782eb17c gl.fixed.matrix%s
+D gl-images.ads		20261208004326 cc8901f4 gl.images%s
+D gl-immediate.ads	20261208004326 20ee3cf7 gl.immediate%s
+D gl-low_level.ads	20261208004326 4e4382b6 gl.low_level%s
+D gl-low_level-enums.ads  20261208004326 161d18c3 gl.low_level.enums%s
+D gl-matrices.ads	20261208004326 7eb1e31d gl.matrices%s
+D gl-objects.ads	20261208004326 0f493599 gl.objects%s
+D gl-objects-textures.ads  20261208004326 7d05900d gl.objects.textures%s
+D gl-objects-textures-targets.ads  20261208004326 9820857c gl.objects.textures.targets%s
+D gl-objects-textures-with_1d_loader.ads  20261208004326 256e852d gl.objects.textures.with_1d_loader%s
+D gl-objects-textures-with_2d_loader.ads  20261208004326 5229c7ea gl.objects.textures.with_2d_loader%s
+D gl-objects-textures-with_3d_loader.ads  20261208004326 efdb0c4a gl.objects.textures.with_3d_loader%s
+D gl-pixels.ads		20261208004326 0629bde8 gl.pixels%s
+D gl-toggles.ads	20261208004326 d99d9610 gl.toggles%s
+D gl-types.ads		20261208004326 0a16d3b3 gl.types%s
+D gl-types-colors.ads	20261208004326 323d62ec gl.types.colors%s
+D gl-vectors.ads	20261208004326 236bf575 gl.vectors%s
+D gl_test.ads		20261208004326 8a9e905a gl_test%s
+D gl_test-display_backend.ads  20261208004326 8926e087 gl_test.display_backend%s
+D images_test_jpg.adb	20261208035211 30155b23 images_test_jpg%b
+D interfac.ads		20240503102042 9111f9c1 interfaces%s
+D i-c.ads		20240503102042 aac316ce interfaces.c%s
+D i-cpoint.ads		20240503102042 ee8a93ec interfaces.c.pointers%s
+D system.ads		20240503102042 70765b54 system%s
+D s-atacco.ads		20240503102042 5868e3ba system.address_to_access_conversions%s
+D s-exctab.ads		20240503102042 91bef6ef system.exception_table%s
+D s-finmas.ads		20240503102042 28987ac5 system.finalization_masters%s
+D s-finroo.ads		20240503102042 4ff27390 system.finalization_root%s
+D s-memory.ads		20240503102042 18949c1a system.memory%s
+D s-multip.ads		20240503102042 38ac9f73 system.multiprocessors%s
+D s-oscons.ads		20241106123600 f07d7e3a system.os_constants%s
+D s-osinte.ads		20240503102042 e3929efb system.os_interface%s
+D s-parame.ads		20240503102042 3597fc11 system.parameters%s
+D s-putima.ads		20240503102042 17291fe4 system.put_images%s
+D s-retsta.ads		20240503102042 0f6b06cb system.return_stack%s
+D s-secsta.ads		20240503102042 578279f5 system.secondary_stack%s
+D s-soflin.ads		20240503102042 df77073e system.soft_links%s
+D s-stache.ads		20240503102042 0b81c1fe system.stack_checking%s
+D s-stausa.ads		20240503102042 5be75682 system.stack_usage%s
+D s-stalib.ads		20240503102042 1c9580f6 system.standard_library%s
+D s-stalib.adb		20240503102042 eb464a47 system.standard_library%b
+D s-stoele.ads		20240503102042 ccded4e8 system.storage_elements%s
+D s-stopoo.ads		20240503102042 e9fa2dd8 system.storage_pools%s
+D s-stratt.ads		20240503102042 a1861007 system.stream_attributes%s
+D s-tasinf.ads		20240503102042 801abd01 system.task_info%s
+D s-taspri.ads		20240503102042 4ec891e7 system.task_primitives%s
+D s-taskin.ads		20240503102042 ebc4edbe system.tasking%s
+D s-traent.ads		20240503102042 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20240503102042 fa2a7f59 system.unsigned_types%s
+D s-wchcon.ads		20240503102042 d9032363 system.wch_con%s
+D s-wchstw.ads		20240503102042 2d112c01 system.wch_stw%s
+G a e
+G c Z b b [images_test_jpg standard 16 11 none]
+G r s texture [images_test_jpg standard 16 11 none] [textureIP gl__objects__textures 222 9 none]
+G r c none [images_test_jpg standard 16 11 none] [init gl_test__display_backend 9 14 none]
+G r c none [images_test_jpg standard 16 11 none] [open_window gl_test__display_backend 11 14 none]
+G r c none [images_test_jpg standard 16 11 none] [load_file_to_texture gl__images 24 14 none]
+G r c none [images_test_jpg standard 16 11 none] [load_identity gl__fixed__matrix 25 14 none]
+G r c none [images_test_jpg standard 16 11 none] [apply_orthogonal gl__fixed__matrix 22 14 none]
+G r c none [images_test_jpg standard 16 11 none] [set_color_clear_value gl__buffers 83 14 none]
+G r c none [images_test_jpg standard 16 11 none] [window_opened gl_test__display_backend 23 13 none]
+G r c none [images_test_jpg standard 16 11 none] [clear gl__buffers 78 14 none]
+G r c none [images_test_jpg standard 16 11 none] [set_active_unit gl__objects__textures 195 14 none]
+G r c none [images_test_jpg standard 16 11 none] [enable gl__toggles 36 14 none]
+G r c none [images_test_jpg standard 16 11 none] [bind gl__objects__textures 180 14 none]
+G r c none [images_test_jpg standard 16 11 none] [start gl__immediate 21 13 none]
+G r c none [images_test_jpg standard 16 11 none] [set_texture_coordinates gl__immediate 39 14 none]
+G r c none [images_test_jpg standard 16 11 none] [add_vertex gl__immediate 23 14 none]
+G r c none [images_test_jpg standard 16 11 none] [disable gl__toggles 37 14 none]
+G r c none [images_test_jpg standard 16 11 none] [swap_buffers gl_test__display_backend 13 14 none]
+G r c none [images_test_jpg standard 16 11 none] [poll_events gl_test__display_backend 15 14 none]
+G r c none [images_test_jpg standard 16 11 none] [shutdown gl_test__display_backend 27 14 none]
+X 10 gl.ads
+6K9*GL 46e7 35|4r6 5r6 6r6 7r6 8r6 9r6 10r6 11r6 12r6 17r8 18r8 19r8 21r14
+. 26r4 27r40 32r4 35r7 37r7 38r7 38r26 39r7 41r27 42r14 44r10 46r10 48r10
+. 50r10 53r7 53r27
+X 11 gl-algebra.ads
+10+9 Element_Type
+12V19 "+"{10+9} 21|7i19 32|7i19
+13V19 "-"{10+9} 21|8i19 32|8i19
+14V19 "-"{10+9} 21|9i19 32|9i19
+15V19 "*"{10+9} 21|10i19 32|10i19
+16V19 "/"{10+9} 32|11i19
+32A9*Vector2<32|15A9[25[30|110]]>(32|6F9[25[30|110]])<10|25E9> 35|44r48[30|110]
+. 45r28[30|110] 46r48[30|110] 47r28[30|110] 48r48[30|110] 49r28[30|110] 50r48[30|110]
+. 51r28[30|110]
+X 12 gl-buffers.ads
+8K12*Buffers 196e15 35|4w9 32r7 35r10
+78U14*Clear 35|35s18
+83U14*Set_Color_Clear_Value 35|32s15
+X 15 gl-fixed.ads
+9K12*Fixed 37e13 35|6r9 17r11
+X 16 gl-fixed-matrix.ads
+9K18*Matrix 50e20 35|6w15 17r17
+16r4*Projection{13R9} 35|29r4 30r4
+22U14*Apply_Orthogonal 35|30s15
+25U14*Load_Identity 35|29s15
+X 17 gl-images.ads
+5K12*Images 29e14 35|7w9 26r7
+24U14*Load_File_To_Texture 35|26s14
+X 18 gl-immediate.ads
+11K12*Immediate 50e17 35|8w9 41r30 42r17 44r13 46r13 48r13 50r13
+17R9*Input_Token<3|50R9> 49e14 35|41r40
+21V13*Start{17R9} 35|42s27
+23U14*Add_Vertex 35|45s16 47s16 49s16 51s16
+39U14*Set_Texture_Coordinates 35|44s23 46s23 48s23 50s23
+X 22 gl-objects.ads
+10K12*Objects 85e15 35|9r9 21r17 37r10 39r10
+X 23 gl-objects-textures.ads
+9K20*Textures 233e24 35|9r17 21r25 37r18 39r18
+178R9*Texture<22|17R9> 222e50 35|21r34
+180U14*Bind 35|39s46
+195U14*Set_Active_Unit 35|37s27
+X 24 gl-objects-textures-targets.ads
+8K29*Targets 143e32 35|9w26 39r27
+41r4*Texture_2D{26|20R9[16]} 35|39r35
+X 25 gl-objects-textures-with_1d_loader.ads
+5R9 Base<23|60R9>
+X 26 gl-objects-textures-with_2d_loader.ads
+5R9 Base<23|60R9>
+9R9*Target<23|108R9>
+20R9*Fillable_Target<9R9[24|16]>
+X 27 gl-objects-textures-with_3d_loader.ads
+5R9 Base<23|60R9>
+9R9*Target<23|108R9>
+X 28 gl-pixels.ads
+8K12*Pixels 386e14 35|10w9 27r43
+13n58*RGB{13E9} 35|27r50
+X 29 gl-toggles.ads
+6K12*Toggles 126e15 35|11w9 38r10 38r29 53r10 53r30
+22n47*Texture_2D{11E9} 35|38r37 53r38
+36U14*Enable 35|38s18
+37U14*Disable 35|53s18
+X 30 gl-types.ads
+8K12*Types 180e13 35|5r9 12w9 18r11 19r11
+31F9*Single<37|98F9>
+32F9*Double<37|99F9>
+57n59*Quads{56E9} 35|42r34
+110K12*Doubles[11|18] 35|19r17
+X 31 gl-types-colors.ads
+6K18*Colors 27e20 35|5w15 32r38
+12F12*Component{30|31F9}
+14A9*Color(12F12)<9E9> 35|32r45
+X 32 gl-vectors.ads
+15A9*Vector(30|32F9)<10|25E9>
+X 33 gl_test.ads
+4K9*GL_Test 6e12 35|14r6 23r4 24r4 34r10 55r7 57r7 60r4
+X 34 gl_test-display_backend.ads
+4K17*Display_Backend 31e28 35|14w14 23r12 24r12 34r18 55r15 57r15 60r12
+9U14*Init 35|23s28
+11U14*Open_Window 35|24s28
+13U14*Swap_Buffers 35|55s31
+15U14*Poll_Events 35|57s31
+23V13*Window_Opened{boolean} 35|34s34
+27U14*Shutdown 35|60s28
+X 35 images_test_jpg.adb
+16U11*Images_Test_JPG 16b11 61l5 61t20
+21r4 Texture{23|178R9} 27m31 27r31 39r52
+41r10 Token{18|17R9} 45r10 47r10 49r10 51r10
+X 37 i-c.ads
+98F9*C_float<float>
+99F9*double<long_float>
+X 39 system.ads
+67M9*Address
+X 44 s-memory.ads
+51V13*Alloc{39|67M9} 101i<c,__gnat_malloc>22
+66U14*Free 102i<c,__gnat_free>22
+74V13*Realloc{39|67M9} 103i<c,__gnat_realloc>22
+X 54 s-stausa.ads
+207U14*Initialize 208i<c,__gnat_stack_usage_initialize>22
+272U14*Output_Results 276i<c,__gnat_stack_usage_output_results>22
+X 56 s-stalib.adb
+87U14 Break_Start 88i<c,__gnat_break_start>22
+

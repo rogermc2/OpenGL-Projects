@@ -1,0 +1,44 @@
+[GENERATED OBJECT FILE]
+b__images_test_png.o
+[PROJECT FILES]
+/System/Volumes/Data/Ada_Projects/opengl_projects/tests/opengl-images-test.gpr
+20261208041207 01282fc44fbf3302c254a98e8386d52f
+/System/Volumes/Data/Ada_Projects/opengl_projects/tests/alire/cache/dependencies/gid_9.0.0_17722960/gid.gpr
+20190903133756 3244b7e8ba61421ef6fdbd68a13facdc
+/System/Volumes/Data/Ada_Source/OpenGLAda/opengl-images/opengl-images.gpr
+20261208004326 53d01cfe6c3ce8d87f541774ff628514
+/System/Volumes/Data/Ada_Source/OpenGLAda/opengl-glfw/opengl-glfw.gpr
+20261208010035 58c66566be2168bdc17c9dbe09fb94e7
+/System/Volumes/Data/Ada_Source/OpenGLAda/opengl/opengl.gpr
+20261208004326 7a5be14d28815ecb58e213a31fbc30aa
+[BOUND OBJECT FILES]
+/System/Volumes/Data/Ada_Projects/opengl_projects/tests/obj/gl_test.o
+/System/Volumes/Data/Ada_Projects/opengl_projects/tests/alire/cache/dependencies/gid_9.0.0_17722960/obj_debug/gid-buffering.o
+/System/Volumes/Data/Ada_Projects/opengl_projects/tests/alire/cache/dependencies/gid_9.0.0_17722960/obj_debug/gid-color_tables.o
+/System/Volumes/Data/Ada_Projects/opengl_projects/tests/alire/cache/dependencies/gid_9.0.0_17722960/obj_debug/gid-decoding_bmp.o
+/System/Volumes/Data/Ada_Projects/opengl_projects/tests/alire/cache/dependencies/gid_9.0.0_17722960/obj_debug/gid-decoding_gif.o
+/System/Volumes/Data/Ada_Projects/opengl_projects/tests/alire/cache/dependencies/gid_9.0.0_17722960/obj_debug/gid-decoding_jpg.o
+/System/Volumes/Data/Ada_Projects/opengl_projects/tests/alire/cache/dependencies/gid_9.0.0_17722960/obj_debug/gid-decoding_png-huffman.o
+/System/Volumes/Data/Ada_Projects/opengl_projects/tests/alire/cache/dependencies/gid_9.0.0_17722960/obj_debug/gid-decoding_png.o
+/System/Volumes/Data/Ada_Projects/opengl_projects/tests/alire/cache/dependencies/gid_9.0.0_17722960/obj_debug/gid-decoding_pnm.o
+/System/Volumes/Data/Ada_Projects/opengl_projects/tests/alire/cache/dependencies/gid_9.0.0_17722960/obj_debug/gid-decoding_tga.o
+/System/Volumes/Data/Ada_Projects/opengl_projects/tests/alire/cache/dependencies/gid_9.0.0_17722960/obj_debug/gid-headers.o
+/System/Volumes/Data/Ada_Projects/opengl_projects/tests/alire/cache/dependencies/gid_9.0.0_17722960/obj_debug/gid.o
+/System/Volumes/Data/Ada_Projects/opengl_projects/tests/obj/gl_test-display_backend.o
+/System/Volumes/Data/Ada_Projects/opengl_projects/tests/obj/images_test_png.o
+[GENERATED SOURCE FILES]
+b__images_test_png.ads
+b__images_test_png.adb
+b__images_test_png.ali
+[RESULTING OPTIONS]
+-L/System/Volumes/Data/Ada_Projects/opengl_projects/tests/obj/
+-L/System/Volumes/Data/Ada_Projects/opengl_projects/tests/obj/
+-L/System/Volumes/Data/Ada_Source/OpenGLAda/opengl/lib/
+-L/System/Volumes/Data/Ada_Source/OpenGLAda/opengl-glfw/lib/
+-L/System/Volumes/Data/Ada_Source/OpenGLAda/opengl-images/lib/
+-L/System/Volumes/Data/Ada_Projects/opengl_projects/tests/alire/cache/dependencies/gid_9.0.0_17722960/obj_debug/
+-L/opt/gnat-arm-elf-darwin-aarch64-14.2.0/arm-eabi/lib/
+-L/opt/gcc-14.2.0-3-aarch64/lib/gcc/aarch64-apple-darwin23/14.2.0/adalib/
+-static
+/opt/gcc-14.2.0-3-aarch64/lib/gcc/aarch64-apple-darwin23/14.2.0/adalib/libgnarl.a
+/opt/gcc-14.2.0-3-aarch64/lib/gcc/aarch64-apple-darwin23/14.2.0/adalib/libgnat.a

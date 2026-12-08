@@ -1,0 +1,254 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+
+\end_preamble
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding auto-legacy
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize 12
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 10mm
+\topmargin 10mm
+\rightmargin 10mm
+\bottommargin 15mm
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Title
+Ada/Alire Project Check List
+\end_layout
+
+\begin_layout Standard
+Here is a checklist for building Ada/Alire projects with external C libraries and macOS frameworks on Apple Silicon:
+\end_layout
+
+\begin_layout Standard
+1.
+ System Dependencies & Homebrew
+\end_layout
+
+\begin_layout Standard
+• Install underlying C libraries via Homebrew.
+ Alire does not automatically install system packages on macOS,
+ so install required native libraries first (e.g.,
+ brew install glfw freetype).
+\end_layout
+
+\begin_layout Standard
+• Verify Command Line Tools are installed.
+ Ensure the macOS SDK exists by running xcrun --show-sdk-path.
+ If missing,
+ run xcode-select --install.
+\end_layout
+
+\begin_layout Standard
+2.
+ Alire Dependency & Workspace Management
+\end_layout
+
+\begin_layout Standard
+• Use alr with instead of manual GPR_PROJECT_PATH.
+ Let Alire manage GPR_PROJECT_PATH so gprbuild does not load duplicate .gpr files from both Alire's cache and local directories.
+\end_layout
+
+\begin_layout Standard
+• Pin local source checkouts cleanly.
+ If developing against local copies of crates,
+ pin all related crates with alr pin <crate> --use=/path/to/dir and run alr update + alr clean so cached copies do not collide with local ones.
+\end_layout
+
+\begin_layout Standard
+• Keep .DS_Store out of Alire's toolchain folder.
+ If macOS Finder creates .DS_Store files inside ~/.local/share/alire/toolchains/,
+ remove them (rm -f ~/.local/share/alire/toolchains/.DS_Store) to silence toolchain warnings.
+\end_layout
+
+\begin_layout Standard
+3.
+ GPR Linker Configuration for Standalone GCC on macOS
+\end_layout
+
+\begin_layout Standard
+Because standalone GCC builds on Apple Silicon do not automatically search Homebrew paths or locate the current macOS SDK:
+\end_layout
+
+\begin_layout Standard
+• Add Homebrew's library path.
+ Include "-L/opt/homebrew/lib" in your .gpr file's Linker switches whenever linking against Homebrew C libraries (-lglfw,
+ -lfreetype,
+ etc.).
+\end_layout
+
+\begin_layout Standard
+• Specify the macOS SDK with -isysroot.
+ Whenever linking against Apple frameworks (Cocoa,
+ OpenGL,
+ IOKit,
+ CoreFoundation) or system libraries (-lSystem),
+ add "-isysroot" and your SDK path to Default_Switches:
+\end_layout
+
+\begin_layout Standard
+ada
+\end_layout
+
+\begin_layout Standard
+package Linker is
+\end_layout
+
+\begin_layout Standard
+for Default_Switches ("Ada") use
+\end_layout
+
+\begin_layout Standard
+("-isysroot",
+ "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+\end_layout
+
+\begin_layout Standard
+"-L/opt/homebrew/lib");
+\end_layout
+
+\begin_layout Standard
+end Linker;
+\end_layout
+
+\begin_layout Standard
+Use code with caution.
+\end_layout
+
+\begin_layout Standard
+4.
+ Quick Troubleshooting Reference
+\end_layout
+
+\begin_layout Standard
+Error Message Cause Fix
+\end_layout
+
+\begin_layout Standard
+ld:
+ library '<name>' not found C library not installed or missing -L/opt/homebrew/lib Install via brew install <name> and add "-L/opt/homebrew/lib" to Linker switches
+\end_layout
+
+\begin_layout Standard
+ld:
+ framework '<Name>' not found Linker cannot find Apple's macOS SDK frameworks Add "-isysroot",
+ "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk" to Linker switches
+\end_layout
+
+\begin_layout Standard
+ld:
+ library 'System' not found Used -F instead of -isysroot Replace -F...
+ with "-isysroot",
+ "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk"
+\end_layout
+
+\begin_layout Standard
+duplicate project name "<name>" Both Alire's cache and a local path are on GPR_PROJECT_PATH Remove manual GPR_PROJECT_PATH,
+ use alr pin,
+ delete alire/cache,
+ and run alr update
+\end_layout
+
+\begin_layout Standard
+If you would like,
+ I can:
+\end_layout
+
+\begin_layout Standard
+Show you how to extract the Linker block into a shared .gpr file so you don't have to repeat it across multi-project repositoriesHelp set up runtime library paths (DYLD_LIBRARY_PATH / rpath) if any of the compiled test binaries fail to launch
+\end_layout
+
+\end_body
+\end_document

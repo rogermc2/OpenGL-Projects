@@ -1,0 +1,300 @@
+V "GNAT Lib v14"
+A -gnatA
+A -g
+A -gnatya
+A -gnatyk
+A -gnatyn
+A -gnatyp
+A -gnatyr
+A -gnatyb
+A -gnatyf
+A -gnatyh
+A -gnatyi
+A -gnatyu
+A -gnatyO
+A -gnatyx
+A -gnatye
+A -gnatyc
+A -gnatwa
+A -gnatVa
+A -gnato
+A -g
+A -fno-inline
+A -fstack-check=specific
+A -mmacosx-version-min=14.0
+A -mcpu=apple-m1
+A -mlittle-endian
+A -mabi=lp64
+A -fPIC
+P SS ZX
+
+RN
+RV NO_ALLOCATORS
+RV NO_CALENDAR
+RV NO_DELAY
+RV NO_DIRECT_BOOLEAN_OPERATORS
+RV NO_ENUMERATION_MAPS
+RV NO_EXCEPTIONS
+RV NO_FINALIZATION
+RV NO_FIXED_POINT
+RV NO_IO
+RV NO_INITIALIZE_SCALARS
+RV NO_LOCAL_ALLOCATORS
+RV NO_NESTED_FINALIZATION
+RV NO_DEFAULT_INITIALIZATION
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_OBSOLESCENT_FEATURES
+
+U gid.decoding_gif%b	gid-decoding_gif.adb	892af2c2 NE OO PK IU IS
+W ada%s			ada.ads			ada.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+W gid%s			gid.adb			gid.ali
+W gid.buffering%s	gid-buffering.adb	gid-buffering.ali
+W gid.color_tables%s	gid-color_tables.adb	gid-color_tables.ali
+
+U gid.decoding_gif%s	gid-decoding_gif.ads	a295ca9a BN EE NE OO PK IU IS
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W gid%s			gid.adb			gid.ali
+
+D ada.ads		20240503102042 76789da1 ada%s
+D a-calend.ads		20240503102042 158a5463 ada.calendar%s
+D a-charac.ads		20240503102042 2d3ec45b ada.characters%s
+D a-chlat1.ads		20240503102042 e0d72e76 ada.characters.latin_1%s
+D a-except.ads		20240503102042 e7970cd9 ada.exceptions%s
+D a-finali.ads		20240503102042 bf4f806b ada.finalization%s
+D a-ioexce.ads		20240503102042 40018c65 ada.io_exceptions%s
+D a-stream.ads		20240503102042 119b8fb3 ada.streams%s
+D a-string.ads		20240503102042 90ac6797 ada.strings%s
+D a-strbou.ads		20240503102042 7064424e ada.strings.bounded%s
+D a-strmap.ads		20240503102042 1f91ebb6 ada.strings.maps%s
+D a-strsea.ads		20240503102042 2b7aab86 ada.strings.search%s
+D a-strsup.ads		20240503102042 d12711a1 ada.strings.superbounded%s
+D a-sttebu.ads		20240503102042 f1ad67a2 ada.strings.text_buffers%s
+D a-stuten.ads		20240503102042 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20240503102042 9eaa38c6 ada.tags%s
+D a-textio.ads		20240503102042 34ef47de ada.text_io%s
+D a-unccon.ads		20240503102042 0e9b276f ada.unchecked_conversion%s
+D gid.ads		20190903133756 2bf932af gid%s
+D gid-buffering.ads	20190903133756 d303110e gid.buffering%s
+D gid-color_tables.ads	20190903133756 481cb79f gid.color_tables%s
+D gid-decoding_gif.ads	20110930114416 896cf835 gid.decoding_gif%s
+D gid-decoding_gif.adb	20190903133756 afb6ebb8 gid.decoding_gif%b
+D interfac.ads		20240503102042 9111f9c1 interfaces%s
+D i-cstrea.ads		20240503102042 ffd01b9d interfaces.c_streams%s
+D system.ads		20240503102042 70765b54 system%s
+D s-crtl.ads		20240503102042 beb39b9e system.crtl%s
+D s-exctab.ads		20240503102042 91bef6ef system.exception_table%s
+D s-fatflt.ads		20240503102042 11beb392 system.fat_flt%s
+D s-fatgen.ads		20240503102042 d28c6cfe system.fat_gen%s
+D s-fatlfl.ads		20240503102042 378cba9f system.fat_lflt%s
+D s-fatllf.ads		20240503102042 4d5c1475 system.fat_llf%s
+D s-ficobl.ads		20240503102042 dc5161d4 system.file_control_block%s
+D s-finmas.ads		20240503102042 28987ac5 system.finalization_masters%s
+D s-finroo.ads		20240503102042 4ff27390 system.finalization_root%s
+D s-parame.ads		20240503102042 3597fc11 system.parameters%s
+D s-pooglo.ads		20240503102042 91708d21 system.pool_global%s
+D s-putima.ads		20240503102042 17291fe4 system.put_images%s
+D s-retsta.ads		20240503102042 0f6b06cb system.return_stack%s
+D s-scaval.ads		20240503102042 c97a4dbb system.scalar_values%s
+D s-secsta.ads		20240503102042 578279f5 system.secondary_stack%s
+D s-soflin.ads		20240503102042 df77073e system.soft_links%s
+D s-stache.ads		20240503102042 0b81c1fe system.stack_checking%s
+D s-stalib.ads		20240503102042 1c9580f6 system.standard_library%s
+D s-stoele.ads		20240503102042 ccded4e8 system.storage_elements%s
+D s-stopoo.ads		20240503102042 e9fa2dd8 system.storage_pools%s
+D s-stratt.ads		20240503102042 a1861007 system.stream_attributes%s
+D s-traent.ads		20240503102042 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20240503102042 fa2a7f59 system.unsigned_types%s
+D s-wchcon.ads		20240503102042 d9032363 system.wch_con%s
+D /system/volumes/data/ada_projects/opengl_projects/tests/alire/cache/dependencies/gid_9.0.0_17722960/debug.pra  20100521130722 00000000
+G a e
+G c Z b b [read_intelR gid__decoding_gif__read_intelGP786 36 13 none]
+G c Z b b [read_intel gid__decoding_gif 36 13 none]
+G r c none [read_intelR gid__decoding_gif__read_intelGP786 36 13 none] [get_byte gid__buffering 13 13 none]
+X 1 ada.ads
+16K9*Ada 20e8 22|19r24 23|8r6 44r24 362r9 417r9 429r13 436r13 442r17 456r36
+. 464r17 473r21 476r17 482r17 487r17 492r17 500r13 553r7
+X 2 a-calend.ads
+36K13*Calendar 413e17 22|19r28 23|44r28 456r40
+54O12*Day_Duration{duration} 22|19r37 23|44r37 456r49
+X 17 a-textio.ads
+58K13*Text_IO 785e16 23|8w10 362r13 417r13 429r17 436r17 442r21 464r21 473r25
+. 476r21 482r21 487r21 492r21 500r17 553r11
+284U14*New_Line 23|476s29
+433U14*Put 23|473s33
+515U14*Put 23|417s21 429s25 436s25
+565U14*Put_Line 23|362s21 442s29 464s29 482s29 487s29 492s29 500s25 553s19
+X 19 gid.ads
+55K9*GID 323e8 22|1r17 22r5 23|6r6 6r21 10r14 30r7 51r9 606r5
+57R8*Image_descriptor<6|43R9> 297e13 22|18r24 23|43r24 47r12
+76X3*error_in_image_data 23|446r23 503r17 542r13 564r13
+77X3*invalid_primary_color_range 23|166r19
+102E8*Display_mode 102e36 22|15r11
+102n25*fast{102E8} 23|228r23
+102n31*nice{102E8} 23|181r36
+143n18*GIF{141E8} 23|530r20
+172M11 U8{24|70M9} 23|25r8 58r21 72r27 81r31 83r10 96r15 97r15 135r39 384r13
+. 397r25 419r18 492r63 566r9
+173M11 U16{24|73M9} 23|36r54 57r21 398r18
+174M11 U32{24|81M9} 23|129r24 177r46 407r18 550r18
+179P8 Stream_Access(8|39R9)
+182m5*red{172M11} 23|152r61 159r71
+182m10*green{172M11} 23|153r61 160r71
+182m17*blue{172M11} 23|154r61 161r71
+185A8 Color_table(181R8)<integer> 23|538r27 548r27
+187P8 p_Color_table(185A8)
+204R8 Input_buffer 210e13 23|15r19 21r19
+276I11 Positive_32{24|54I9}
+279e5*format{141E8} 23|530m11
+281i5*subformat_id{integer} 23|545r39
+282i5*width{276I11} 23|180r31
+282i12*height{276I11} 23|183r39 184r43 188r36 228r56 229r41 233r35 234r41
+. 237r49 573r31
+292p5*stream{179P8} 23|531m11 531r26
+293r5*buffer{204R8} 23|86m24 90m22 388m24 392m26 414m22 438m26 444m30 448m30
+. 454m32 458m30 461m30 467m34 471m36 510m22 511m22 512m22 513m22 514m20 532m11
+. 532r26 540m13 540r28 562m20 603m20
+294p5*palette{187P8} 23|152r41 153r41 154r41 159r51 160r51 161r51 538m13
+. 541r17 548m13 548r46
+296o5*next_frame{2|54O12} 23|431m17 432r30 455m21 456r23 457r34
+320b3 full_trace{boolean} 23|361r10 416r10 428r14 435r14 441r18 463r18 481r18
+. 486r18 491r18 499r14 552r8
+X 20 gid-buffering.ads
+1K21*Buffering 28e18 23|6w10 30r11 51r13
+13U13*Get_Byte 23|30s21 86s9 90s7 388s9 392s11 414s7 438s11 444s15 448s15
+. 458s15 461s15 467s19 471s21 514s5 562s5 603s5
+X 21 gid-color_tables.ads
+5K21*Color_tables 18e21 23|6w25 539r7
+10U13*Load_palette 23|539s20
+X 22 gid-decoding_gif.ads
+1K21*Decoding_GIF 19|55k9 22|22l9 22e21 23|10b18 606l9 606t21
+8M10 Primary_color_range 11r26 12r26 23|137r31 137r59 143r31 143r53 149r14
+. 152r15 153r15 154r15 159r25 160r25 161r25
+9U20 Set_X_Y 9>29 9>32 23|184s17 229s15 234s15 573s5
+9i29 x{natural}
+9i32 y{natural}
+10U20 Put_Pixel 11>7 11>12 11>19 12>7 23|146s11 151s13 158s13
+11*7 red{8M10}
+11*12 green{8M10}
+11*19 blue{8M10}
+12*7 alpha{8M10}
+14U20 Feedback 14>30 23|207s19 215s19 223s19 237s15 601s5
+14i30 percents{natural}
+15e5 mode{19|102E8} 23|181r29 228r16
+17u13*Load 18=5 19<5 23|42b13 604l7 604t11
+18r5 image{19|57R8} 23|43b5 86m18 86r18 90m16 90r16 180r25 183r33 184r37
+. 188r30 228r50 229r35 233r29 234r35 237r43 388m18 388r18 392m20 392r20 414m16
+. 414r16 431m11 432r24 438m20 438r20 444m24 444r24 448m24 448r24 454m26 454r26
+. 455m15 456r17 457r28 458m24 458r24 461m24 461r24 467m28 467r28 471m30 471r30
+. 510m16 510r16 511m16 511r16 512m16 512r16 513m16 513r16 514m14 514r14 531r20
+. 532r20 540m7 541r11 545r33 548r40 562m14 562r14 573r25 603m14 603r14
+19o5 next_frame{2|54O12} 23|44b5 411m5 432m11 457m15
+X 23 gid-decoding_gif.adb
+13M10 Number 16r19 22r19 26r8 29r17 31r19
+14u13 Read_Intel_x86_number 15=5 16<5 18r19 20b13 34l7 34t28 36r31
+15r5 from{19|204R8} 21b5 30m30
+16*5 n{13M10} 22b5 28m5 31m7 31r11
+25m5 b{19|172M11} 30m36 31r26
+26*5 m{13M10} 31r15 32m7 32r11
+29i9 i{integer}
+36U13 Read_Intel[14] 20b13 454s15 510s5 511s5 512s5 513s5
+47r5 local{19|57R8} 152r35 153r35 154r35 159r45 160r45 161r45 530m5 531m5
+. 532m5 538m7 539m33 539r33 540r22 548m7
+53R10 GIFDescriptor 59e15 62r18
+54m7 ImageLeft{19|173M11} 510m41 517r31 571r29
+55m7 ImageTop{19|173M11} 511m41 518r31 572r29
+56m7 ImageWidth{19|173M11} 512m41 519r37
+57m7 ImageHeight{19|173M11} 513m41 520r37
+58m7 Depth{19|172M11} 514m39 528r36 529r33 535r46
+62r5 Descriptor{53R10} 510m30 510r30 511m30 511r30 512m30 512r30 513m30 513r30
+. 514m28 514r28 517r20 518r20 519r26 520r26 528r25 529r22 535r35 571r18 572r18
+65i5 X{natural} 180r12 184r25 194m9 194r13 197r12 198m11 229r23 234r23 571m5
+. 573r13
+65i8 tlX{natural} 198r15 517m5 519r12
+65i13 brX{natural} 197r16 519m5
+66i5 Y{natural} 183r18 184r54 188r17 202m17 202r21 203r20 204m19 210m17 210r21
+. 211r20 212m19 218m17 218r21 219r20 220m19 226m17 226r21 228r37 229r51 232m13
+. 232r17 233r16 234r51 236r16 237r25 572m5 573r41
+66i8 tlY{natural} 518m5 520r12
+66i13 brY{natural} 203r25 211r25 219r25 520m5
+69I13 Code_size_range{natural} 70r16 257r31 563r29
+70i5 CurrSize{69I13} 105r35 252r43 257r49 270m7 282m13 284r30 346r19 348m19
+. 348r31 568m5
+72M13 Color_type{19|172M11} 73r22 177r22 177r35 459r30 557r35
+73m5 Transp_color{72M13} 145r38 459m15 557r52
+78i5 block_size{natural} 85r24 87m9
+79i5 block_read{natural} 85r10 88m9 91m7 91r20
+81V14 Read_Byte{19|172M11} 81b14 82r19 93l9 93t18 110s22
+83m7 b{19|172M11} 86m32 87r30 90m30 92r14
+96m5 bits_in{19|172M11} 107m9 107r19 109r12 111m11
+97m5 bits_buf{19|172M11} 110m11 114r13 118m9 118r21
+100V14 Read_Code{natural} 100b14 121l9 121t18 278s12 287s18 289s21 359s15
+101i7 bit_mask{natural} 115r25 117m9 117r21
+102i7 code{natural} 115m11 115r18 120r14
+105i11 Counter{integer}
+127b7 interlaced{boolean} 181r14 199r14 375r22 377r22 379r22 381r22
+128b7 transparency{boolean} 145r12 375r43 377r43 379r43 381r43
+129m7 pixel_mask{19|174M11} 177r60 375r66 377r66 379r66 381r66
+131u15 GIF_Decode 133b15 367l9 367t19 375r11 377r11 379r11 381r11 580r15
+135U17 Pixel_with_palette 135b17 135>36 136r21 168l11 168t29 185s17 189s13
+135m36 b{19|172M11} 145r34 152r57 153r57 154r57 159r67 160r67 161r67
+137V18 Times_257{22|8M10} 137b18 137>28 138r23 142l13 142t22 159s15 160s15
+. 161s15
+137*28 x{22|8M10} 140r29 140r34
+143*9 full_opaque{22|8M10} 155r15 163r15
+171i7 Interlace_pass{natural} 200r18 205m19 207r29 213m19 215r29 221m19 223r29
+172i7 Span{natural} 182r35 206m19 214m19 222m19
+175U17 Next_Pixel 175b17 175>28 176r21 241l11 241t21 304s13 354s16
+175i28 code{natural} 177r50
+177m9 c{72M13} 185r36 189r32
+182i17 i{integer} 183r20 184r56
+244a7 Prefix(natural) 329r24 341m16
+245a7 Suffix(natural) 327r36 339m16
+249a7 Stack(natural) 321m16 327m16 337m13 354r27
+252i7 ClearCode{natural} 253r38 254r38 281r17 288r23
+253i7 EndingCode{natural} 279r18 293r27
+254i7 FirstFree{natural} 256r32 283r25 326r27
+256i7 Slot{natural} 283m13 298r21 316r24 317r26 338r16 339r24 341r24 342m16
+. 342r24 345r16
+257i7 InitCodeSize{69I13} 258r37 270r18 282r25
+258i7 TopSlot{natural} 284m13 338r23 345r24 347m19 347r30
+259i7 Code{natural} 309m13 316r16 317r19 320m16 326r19 327r44 329m16 329r32
+. 337r33 339r33 340r22
+260i7 StackPtr{integer} 321r23 322m16 322r28 327r23 328m16 328r28 337r20
+. 354r34 355r26 356m16 356r28
+261i7 Fc{integer} 302m13 321r36 340m16
+262i7 Oc{integer} 301m13 320r24 341r33 343m16
+263i7 C{integer} 278m7 279r13 281r13 287m13 288r19 289m16 293r23 298r16 299m16
+. 301r19 302r19 304r24 309r21 343r22 359m10
+264i7 BadCodeCount{natural} 318m19 318r35 361r30 363r34
+374U15 GIF_Decode_interlaced_transparent_8[131] 589s11
+376U15 GIF_Decode_straight_transparent_8[131] 595s11
+378U15 GIF_Decode_interlaced_opaque_8[131] 591s11
+380U15 GIF_Decode_straight_opaque_8[131] 597s11
+383U15 Skip_sub_blocks 383b15 395l9 395t24 478s17 484s15 489s15 494s15
+384m7 temp{19|172M11} 388m32 389r39 391r21 392m34
+386l8 sub_blocks_sequence 389r14 394l16 394e35
+391m13 i{24|70M9}
+397m5 temp{19|172M11} 414m30 415r33 419r27 444m38 445r18 448m38 453r37 458m38
+. 459r41 461m38 467m42 468r49 470r31 562m28 563r16 566r18 568r25 603m28
+397m11 temp2{19|172M11} 471m44 472r39
+397m18 label{19|172M11} 438m34 439r16 492r72
+398m5 delay_frame{19|173M11} 454m40 456r62
+399e5 c{character} 472m21 473r37
+400b5 frame_interlaced{boolean} 528m5 554r50 580r26 587r10
+401b5 frame_transparency{boolean} 453m15 556r44 580r44 588r12 594r12
+402b5 local_palette{boolean} 529m5 533r8 555r45
+404e5 separator{character} 415m7 418r31 422r12 504r43 505r53
+406i5 new_num_of_colours{natural} 536m7 538r42 545m7 550r22 575r8
+407m5 pixel_mask{19|174M11} 550m5 580r64
+408i5 BitsPerPixel{natural} 535m7 536r33
+465l17 sub_blocks_sequence 468r24 475l26 475e45
+470m23 i{24|70M9}
+579U19 GIF_Decode_general[131] 582s9
+X 24 interfac.ads
+54I9*Integer_32<integer>
+70M9*Unsigned_8
+73M9*Unsigned_16
+81M9*Unsigned_32
+
