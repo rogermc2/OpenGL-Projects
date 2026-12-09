@@ -2,6 +2,7 @@
 with "/System/Volumes/Data/Ada_Source/OpenGLAda/opengl/opengl";
 with "/System/Volumes/Data/Ada_Source/OpenGLAda/opengl-glfw/opengl-glfw";
 with "config/roadracer2d_config.gpr";
+with "../../Common/common.gpr";
 
 project Roadracer2d is
 
