@@ -22,9 +22,33 @@ with Vertex_Data;
 
 procedure Main_Loop (Main_Window :  in out Glfw.Windows.Window) is
 
-   Vertex_Array   : GL.Objects.Vertex_Arrays.Vertex_Array_Object;
-   Vertex_Buffer  : GL.Objects.Buffers.Buffer;
-   Render_Program : GL.Objects.Programs.Program;
+   Row_Vertex_Array   : GL.Objects.Vertex_Arrays.Vertex_Array_Object;
+   Row_Vertex_Buffer  : GL.Objects.Buffers.Buffer;
+   Line_Vertex_Array  : GL.Objects.Vertex_Arrays.Vertex_Array_Object;
+   Line_Vertex_Buffer : GL.Objects.Buffers.Buffer;
+   Render_Program     : GL.Objects.Programs.Program;
+
+   procedure Draw_Lines is
+      use GL.Types;
+      use GL.Objects.Buffers;
+    begin
+      GL.Objects.Programs.Use_Program (Render_Program);
+
+      GL.Attributes.Enable_Vertex_Attrib_Array (0);
+      Array_Buffer.Bind (Line_Vertex_Buffer);
+
+      GL.Attributes.Set_Vertex_Attrib_Pointer
+         (0, 3, Single_Type, False, 0, 0);
+
+      GL.Objects.Vertex_Arrays.Draw_Arrays (Lines, 0, 3);
+      GL.Attributes.Disable_Vertex_Attrib_Array (0);
+
+   exception
+      when anError : others =>
+         Put_Line ("An exceptiom occurred in Draw_Lines.");
+         Put_Line (Exception_Information (anError));
+         raise;
+   end Draw_Lines;
 
    procedure Draw_Points is
       use GL.Types;
@@ -33,7 +57,7 @@ procedure Main_Loop (Main_Window :  in out Glfw.Windows.Window) is
       GL.Objects.Programs.Use_Program (Render_Program);
 
       GL.Attributes.Enable_Vertex_Attrib_Array (0);
-      Array_Buffer.Bind (Vertex_Buffer);
+      Array_Buffer.Bind (Row_Vertex_Buffer);
 
       GL.Attributes.Set_Vertex_Attrib_Pointer
          (0, 2, Single_Type, False, 0, 0);
@@ -54,13 +78,20 @@ procedure Main_Loop (Main_Window :  in out Glfw.Windows.Window) is
       use GL.Objects.Shaders;
       use Program_Loader;
    begin
-      Vertex_Array.Initialize_Id;
-      Vertex_Array.Bind;
+      Row_Vertex_Array.Initialize_Id;
+      Row_Vertex_Array.Bind;
+      Line_Vertex_Array.Initialize_Id;
+      Line_Vertex_Array.Bind;
 
-      Vertex_Buffer.Initialize_Id;
-      Array_Buffer.Bind (Vertex_Buffer);
-      Utilities.Load_Vertex_Buffer (Array_Buffer,
-                           Vertex_Data.Vertex_Buffer_Data, Static_Draw);
+      Row_Vertex_Buffer.Initialize_Id;
+      Array_Buffer.Bind (Row_Vertex_Buffer);
+      Utilities.Load_Vertex_Buffer
+          (Array_Buffer, Vertex_Data.Row_Vertex_Buffer_Data, Static_Draw);
+
+      Line_Vertex_Buffer.Initialize_Id;
+      Array_Buffer.Bind (Line_Vertex_Buffer);
+      Utilities.Load_Vertex_Buffer
+          (Array_Buffer, Vertex_Data.Line_Vertex_Buffer_Data, Static_Draw);
 
       Render_Program := Program_From
          ([Src ("src/shaders/simple_vertex_shader.glsl", Vertex_Shader),
@@ -78,6 +109,7 @@ begin
    Setup;
    while Running loop
       Draw_Points;
+      Draw_Lines;
       Glfw.Windows.Context.Swap_Buffers (Main_Window'Access);
       Glfw.Input.Poll_Events;
       Running := Running and not
