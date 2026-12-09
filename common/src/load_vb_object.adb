@@ -64,7 +64,6 @@ package body Load_VB_Object is
                             Vertex_Index, Normal_Index, Tex_Coord0_Index : Int;
                             Result : out Boolean) is
       use Ada.Streams.Stream_IO;
-      use GL.Objects;
       use GL.Objects.Buffers;
 
       File_ID             : Ada.Streams.Stream_IO.File_Type;

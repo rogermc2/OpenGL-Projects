@@ -16,7 +16,7 @@ procedure Fun is
 
     procedure Init_Gl is
       Background_Colour : constant GL.Types.Colors.Color := 
-         [0.0, 0.0, 0.0, 0.0];
+         [0.0, 0.0, 0.0, 1.0];
     begin
       Utilities.Clear_Background_Colour (Background_Colour);
     end Init_Gl;
