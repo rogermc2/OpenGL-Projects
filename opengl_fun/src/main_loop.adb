@@ -34,13 +34,16 @@ procedure Main_Loop (Main_Window :  in out Glfw.Windows.Window) is
     begin
       GL.Objects.Programs.Use_Program (Render_Program);
 
-      GL.Attributes.Enable_Vertex_Attrib_Array (0);
       Array_Buffer.Bind (Line_Vertex_Buffer);
+      GL.Attributes.Enable_Vertex_Attrib_Array (0);
 
+      --  second parameter, Component_Count, is the number of
+      --  components per vertex 1 .. 4
+      --  Draw 4 vertices as independent line segments
       GL.Attributes.Set_Vertex_Attrib_Pointer
          (0, 3, Single_Type, False, 0, 0);
 
-      GL.Objects.Vertex_Arrays.Draw_Arrays (Lines, 0, 3);
+      GL.Objects.Vertex_Arrays.Draw_Arrays (Lines, 0, 6);
       GL.Attributes.Disable_Vertex_Attrib_Array (0);
 
    exception
@@ -80,14 +83,15 @@ procedure Main_Loop (Main_Window :  in out Glfw.Windows.Window) is
    begin
       Row_Vertex_Array.Initialize_Id;
       Row_Vertex_Array.Bind;
-      Line_Vertex_Array.Initialize_Id;
-      Line_Vertex_Array.Bind;
 
       Row_Vertex_Buffer.Initialize_Id;
       Array_Buffer.Bind (Row_Vertex_Buffer);
       Utilities.Load_Vertex_Buffer
           (Array_Buffer, Vertex_Data.Row_Vertex_Buffer_Data, Static_Draw);
 
+      Line_Vertex_Array.Initialize_Id;
+      Line_Vertex_Array.Bind;
+      
       Line_Vertex_Buffer.Initialize_Id;
       Array_Buffer.Bind (Line_Vertex_Buffer);
       Utilities.Load_Vertex_Buffer
