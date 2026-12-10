@@ -1,11 +1,10 @@
 #version 410 core
 
-// Input vertex data, different for all executions of this shader.
-layout(location = 0) in vec3 vertexPosition_modelspace;
+layout(location = 0) in vec3 vertex_Position;
 
 void main()
 {
-    gl_Position.xyz = vertexPosition_modelspace;
+    gl_Position.xyz = vertex_Position;
     gl_Position.w = 1.0;
 }
 
