@@ -1,5 +1,4 @@
 
---  with Ada.Assertions; use Ada.Assertions;
 with Ada.Exceptions; use Ada.Exceptions;
 with Ada.Text_IO; use Ada.Text_IO;
 
@@ -9,7 +8,6 @@ with GL.Objects.Programs;
 with GL.Objects.Shaders;
 with GL.Objects.Vertex_Arrays;
 with GL.Types;
---  with GL.Uniforms;
 
 with Glfw;
 with Glfw.Input;
@@ -32,8 +30,6 @@ procedure Main_Loop (Main_Window :  in out Glfw.Windows.Window) is
    procedure Draw_Gradient_Triangle is
       use GL.Types;
       use GL.Objects.Buffers;
-      --  use GL.Uniforms;
-      --  Color_Location : GL.Uniforms.Uniform;
     begin
       GL.Objects.Programs.Use_Program (Gradient_Render_Program);
 
@@ -42,17 +38,6 @@ procedure Main_Loop (Main_Window :  in out Glfw.Windows.Window) is
 
       GL.Attributes.Set_Vertex_Attrib_Pointer
          (0, 2, Single_Type, False, 0, 0);
-      --  Color_Location :=
-      --     GL.Objects.Programs.Uniform_Location (Gradient_Render_Program, "u_Colour");
-      --     Assert (Color_Location >= 0,
-      --     "Invalid uniform location for u_Colour: " &
-      --  GL.Uniforms.Uniform'Image (Color_Location));
-
-   --  Send the parameter value to the GPU
-      --  GL.Uniforms.Set_Single 
-      --     (Color_Location, Vertex_Data.Gradient_Colour_Data);
-      --  Set_Single (Color_Location, Singles.Vector4'(1.0, 0.5, 0.2, 1.0));
-
       GL.Objects.Vertex_Arrays.Draw_Arrays (Triangles, 0, 3);
       GL.Attributes.Disable_Vertex_Attrib_Array (0);
 
