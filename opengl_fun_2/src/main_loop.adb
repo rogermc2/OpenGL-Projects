@@ -22,11 +22,12 @@ with Vertex_Data;
 
 procedure Main_Loop (Main_Window :  in out Glfw.Windows.Window) is
 
-   Gradient_Vertex_Array : GL.Objects.Vertex_Arrays.Vertex_Array_Object;
-   Solid_Vertex_Array    : GL.Objects.Vertex_Arrays.Vertex_Array_Object;
-   Gradient_Vertex_Buffer         : GL.Objects.Buffers.Buffer;
-   Solid_Vertex_Buffer         : GL.Objects.Buffers.Buffer;
-   Render_Program        : GL.Objects.Programs.Program;
+   Gradient_Vertex_Array  : GL.Objects.Vertex_Arrays.Vertex_Array_Object;
+   Solid_Vertex_Array     : GL.Objects.Vertex_Arrays.Vertex_Array_Object;
+   Gradient_Vertex_Buffer : GL.Objects.Buffers.Buffer;
+   Solid_Vertex_Buffer    : GL.Objects.Buffers.Buffer;
+   Solid_Render_Program   : GL.Objects.Programs.Program;
+   Gradient_Render_Program : GL.Objects.Programs.Program;
 
    procedure Draw_Gradient_Triangle is
       use GL.Types;
@@ -34,24 +35,23 @@ procedure Main_Loop (Main_Window :  in out Glfw.Windows.Window) is
       --  use GL.Uniforms;
       --  Color_Location : GL.Uniforms.Uniform;
     begin
-      GL.Objects.Programs.Use_Program (Render_Program);
+      GL.Objects.Programs.Use_Program (Gradient_Render_Program);
 
       GL.Attributes.Enable_Vertex_Attrib_Array (0);
       Array_Buffer.Bind (Gradient_Vertex_Buffer);
 
       GL.Attributes.Set_Vertex_Attrib_Pointer
          (0, 2, Single_Type, False, 0, 0);
-      --   Look up the uniform location by its exact GLSL name
-         --  Put_Line ("Draw_Gradient_Triangle setting uniform location for vertex_Colour");
-   --  Color_Location :=
-   --     GL.Objects.Programs.Uniform_Location (Render_Program, "vertex_Colour");
-   --     Assert (Color_Location >= 0,
-   --      "Invalid uniform location for vertex_Colour" &
-   --     GL.Uniforms.Uniform'Image (Color_Location));
+      --  Color_Location :=
+      --     GL.Objects.Programs.Uniform_Location (Gradient_Render_Program, "u_Colour");
+      --     Assert (Color_Location >= 0,
+      --     "Invalid uniform location for u_Colour: " &
+      --  GL.Uniforms.Uniform'Image (Color_Location));
 
-   --  --  Send the parameter value to the GPU
-   --  GL.Uniforms.Set_Single 
-   --     (Color_Location, Vertex_Data.Gradient_Colour_Data);
+   --  Send the parameter value to the GPU
+      --  GL.Uniforms.Set_Single 
+      --     (Color_Location, Vertex_Data.Gradient_Colour_Data);
+      --  Set_Single (Color_Location, Singles.Vector4'(1.0, 0.5, 0.2, 1.0));
 
       GL.Objects.Vertex_Arrays.Draw_Arrays (Triangles, 0, 3);
       GL.Attributes.Disable_Vertex_Attrib_Array (0);
@@ -67,7 +67,7 @@ procedure Main_Loop (Main_Window :  in out Glfw.Windows.Window) is
       use GL.Types;
       use GL.Objects.Buffers;
     begin
-      GL.Objects.Programs.Use_Program (Render_Program);
+      GL.Objects.Programs.Use_Program (Solid_Render_Program);
 
       GL.Attributes.Enable_Vertex_Attrib_Array (0);
       Array_Buffer.Bind (Solid_Vertex_Buffer);
@@ -92,19 +92,28 @@ procedure Main_Loop (Main_Window :  in out Glfw.Windows.Window) is
    begin
       Solid_Vertex_Array.Initialize_Id;
       Solid_Vertex_Array.Bind;
+      Solid_Vertex_Buffer.Initialize_Id;
       Array_Buffer.Bind (Solid_Vertex_Buffer);
       Utilities.Load_Vertex_Buffer
           (Array_Buffer, Vertex_Data.Solid_Vertex_Data, Static_Draw);
 
       Gradient_Vertex_Array.Initialize_Id;
       Gradient_Vertex_Array.Bind;
+      Gradient_Vertex_Buffer.Initialize_Id;
       Array_Buffer.Bind (Gradient_Vertex_Buffer);
       Utilities.Load_Vertex_Buffer
           (Array_Buffer, Vertex_Data.Gradient_Vertex_Data, Static_Draw);
+      Put_Line ("Gradient vertex data loaded.");
 
-      Render_Program := Program_From
+      Solid_Render_Program := Program_From
          ([Src ("src/shaders/vertex_shader.glsl", Vertex_Shader),
-         Src ("src/shaders/fragment_shader.glsl", Fragment_Shader)]);
+         Src ("src/shaders/fragment_shader_1.glsl", Fragment_Shader)]);
+      Put_Line ("Solid render program initialized.");
+
+      Gradient_Render_Program := Program_From
+         ([Src ("src/shaders/vertex_shader.glsl", Vertex_Shader),
+         Src ("src/shaders/fragment_shader_2.glsl", Fragment_Shader)]);
+      Put_Line ("Gradient render program initialized.");
 
    exception
       when others =>
