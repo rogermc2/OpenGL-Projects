@@ -1,4 +1,4 @@
-with  "../common/common.gpr";
+with  "../../common/common.gpr";
 with "/System/Volumes/Data/Ada_Source/OpenGLAda/opengl/opengl.gpr";
 limited with "/System/Volumes/Data/Ada_Source/OpenGLAda/opengl-glfw/opengl-glfw.gpr";
 
