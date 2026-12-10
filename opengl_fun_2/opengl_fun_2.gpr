@@ -1,0 +1,22 @@
+with  "../common/common.gpr";
+with "/System/Volumes/Data/Ada_Source/OpenGLAda/opengl/opengl.gpr";
+limited with "/System/Volumes/Data/Ada_Source/OpenGLAda/opengl-glfw/opengl-glfw.gpr";
+
+project Opengl_Fun_2 is
+
+   for Source_Dirs use ("src");
+   for Object_Dir use "obj/";
+   for Exec_Dir use ".";
+   for Main use ("fun_2.adb");
+
+   package Compiler renames Common.Compiler;
+   package Binder renames Common.Binder;
+
+   package Linker is
+   for Default_Switches ("Ada") use
+     ("-isysroot", "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-L/opt/homebrew/lib");
+   end Linker;
+
+end Opengl_Fun_2;
+
