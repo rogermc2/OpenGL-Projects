@@ -1,5 +1,4 @@
 
-with Interfaces;
 with Ada.Exceptions; use Ada.Exceptions;
 with Ada.Text_IO; use Ada.Text_IO;
 
@@ -9,6 +8,7 @@ with GL.Objects.Textures.Targets;
 with GL.Objects.Vertex_Arrays;
 with GL.Pixels;
 with GL.Types; use GL.Types;
+--  with GL.Uniforms;
 
 with Load_BMP;
 
@@ -38,57 +38,37 @@ package body Draw_Utilities is
             Put_Line (Exception_Information (anError));
             raise;
    end Draw_Quad;
-   
-   procedure Generate_Texture (Texture_Data : in out Data; Width, Height : GL.Types.Int) is
-      use Interfaces;
-      Col_32     : Unsigned_32;
-      Row_32     : Unsigned_32;
-   begin
-      for Col in 0 .. Height - 1 loop
-         Col_32 := Unsigned_32 (Col);
-         for Row in 0 .. Width - 1 loop
-            Row_32 := Unsigned_32 (Row);
-            Texture_Data ((Col * Width + Row) * 4 + 1) :=
-              Single ((Row_32 and Col_32) and 16#FF#) / 255.0;
-            Texture_Data ((Col * Width + Row) * 4 + 2) :=
-              Single ((Row_32 or Col_32) and 16#FF#) / 255.0;
-            Texture_Data ((Col * Width + Row) * 4 + 3) :=
-              Single ((Row_32 xor Col_32) and 16#FF#) / 255.0;
-            Texture_Data ((Col * Width + Row) * 4 + 4) := 1.0;
-         end loop;
-      end loop;
-   exception
-      when others =>
-         Put_Line ("An exceptiom occurred in Generate_Texture.");
-         raise;
-   end Generate_Texture;
 
    procedure Load_Texture (File_Name : String) is
       use GL.Objects.Textures;
       use GL.Objects.Textures.Targets;
       Width        : constant Int := 256;
       Height       : constant Int := 256;
-      MIP_Levels   : constant Int := 8;
-      X_Offset     : constant Int := 0;
-      Y_Offset     : constant Int := 0;
+      --  Texture_ID   : GL.Uniforms.Uniform;
       Texture_Data : aliased Data (1 .. Width * Height * 4);
       Image_Data   : constant GL.Objects.Textures.Image_Source :=
         GL.Objects.Textures.Image_Source (Texture_Data'Address);
-      aTexture   : Texture := Load_BMP.Load_BMP_Texture (File_Name);
+      aTexture     : Texture := Load_BMP.Load_BMP_Texture (File_Name);
    begin
+      --  Texture_ID := GL.Objects.Programs.Uniform_Location
+      --              (Render_Program, Sampler);
       aTexture.Initialize_Id;
       Texture_2D.Bind (aTexture);
-      Texture_2D.Storage (MIP_Levels, GL.Pixels.RGBA32F, Width, Height);
-
-      Generate_Texture (Texture_Data, Width, Height);
-   --  Assume that the texture is already bound to the GL_TEXTURE_2D target
-      Texture_2D.Load_Sub_Image_From_Data
-         (0, X_Offset, Y_Offset, Width, Height, GL.Pixels.RGBA,
-          GL.Pixels.Float, Image_Data);
       GL.Objects.Textures.Targets.Texture_2D.Set_Minifying_Filter
          (GL.Objects.Textures.Nearest);
       GL.Objects.Textures.Targets.Texture_2D.Set_Magnifying_Filter
          (GL.Objects.Textures.Nearest);
+
+      Texture_2D.Load_From_Data
+         -- Mipmap level (0 = base image)
+         (Level => 0, Internal_Format => GL.Pixels.RGBA,
+         Width => Width, Height => Height,
+         --  Format of  raw pixel buffer (e.g., RGB, BGR, RGBA, BGRA)
+         Source_Format => GL.Pixels.BGR,
+         Source_Type  => GL.Pixels.Unsigned_Byte,
+         -- Image_Source (or System.Address / thin pointer depending on overload)
+         Source => Image_Data);
+
       Put_Line ("Texture loaded from: " & File_Name);
 
    end Load_Texture;
