@@ -85,6 +85,11 @@ package body Draw_Utilities is
       Texture_2D.Load_Sub_Image_From_Data
          (0, X_Offset, Y_Offset, Width, Height, GL.Pixels.RGBA,
           GL.Pixels.Float, Image_Data);
+      GL.Objects.Textures.Targets.Texture_2D.Set_Minifying_Filter
+         (GL.Objects.Textures.Nearest);
+      GL.Objects.Textures.Targets.Texture_2D.Set_Magnifying_Filter
+         (GL.Objects.Textures.Nearest);
+      Put_Line ("Texture loaded from: " & File_Name);
 
    end Load_Texture;
 

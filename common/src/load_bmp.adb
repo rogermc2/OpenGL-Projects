@@ -75,10 +75,7 @@ package body Load_BMP is
    begin
       Open (File, In_File, File_Name);
       Stream := Ada.Streams.Stream_IO.Stream (File);
-
-      --  Read and validate 54-byte header
       BMP_Header'Read (Stream, Header);
-
       if Header.Signature /= ('B', 'M') then
          Close (File);
          raise Constraint_Error with "Not a valid BMP file";
@@ -137,10 +134,10 @@ package body Load_BMP is
                                  (Pixel_Data (1)'Address));
 
          --  Set standard filtering parameters (required before rendering)
-         --  GL.Objects.Textures.Targets.Texture_2D.Set_Min_Filter
-         --    (GL.Objects.Textures.Linear);
-         --  GL.Objects.Textures.Targets.Texture_2D.Set_Mag_Filter
-         --    (GL.Objects.Textures.Linear);
+         GL.Objects.Textures.Targets.Texture_2D.Set_Minifying_Filter
+           (GL.Objects.Textures.Linear);
+         GL.Objects.Textures.Targets.Texture_2D.Set_Magnifying_Filter
+           (GL.Objects.Textures.Linear);
       end;
 
       return Tex;

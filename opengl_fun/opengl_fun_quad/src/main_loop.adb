@@ -1,5 +1,4 @@
 
-
 with Ada.Exceptions; use Ada.Exceptions;
 with Ada.Text_IO; use Ada.Text_IO;
 
@@ -52,6 +51,8 @@ procedure Main_Loop (Main_Window : in out Glfw.Windows.Window) is
       Render_Program := Program_From
          ([Src ("src/shaders/quad_vertex_shader.glsl", Vertex_Shader),
          Src ("src/shaders/quad_fragment_shader.glsl", Fragment_Shader)]);
+
+      Draw_Utilities.Load_Texture ("src/sample.bmp");
 
    exception
       when others =>
