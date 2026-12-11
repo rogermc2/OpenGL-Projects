@@ -6,6 +6,7 @@ with GL.Objects.Buffers;
 with GL.Objects.Programs;
 with GL.Objects.Shaders;
 with GL.Objects.Vertex_Arrays;
+--  with GL.Uniforms;
 
 with Glfw;
 with Glfw.Input;
@@ -23,22 +24,23 @@ procedure Main_Loop (Main_Window : in out Glfw.Windows.Window) is
    Quad_Vertex_Buffer  : GL.Objects.Buffers.Buffer;
    Render_Program      : GL.Objects.Programs.Program;
    --  aTexture            : GL.Objects.Textures.Texture;
-
-   procedure Draw_Quad is
-    begin
+procedure Draw_Quad is
+   begin
       Draw_Utilities.Draw_Quad (Render_Program, Quad_Vertex_Buffer);
 
    exception
-      when anError : others =>
+     when anError : others =>
          Put_Line ("An exceptiom occurred in Draw_Quad.");
-         Put_Line (Exception_Information (anError));
-         raise;
+        Put_Line (Exception_Information (anError));
+       raise;
    end Draw_Quad;
 
    procedure Setup is
       use GL.Objects.Buffers;
       use GL.Objects.Shaders;
       use Program_Loader;
+      --  Texture_ID   : constant GL.Uniforms.Uniform :=
+      --   GL.Objects.Programs.Uniform_Location (Render_Program, "sampler");
    begin
       Quad_Vertex_Array.Initialize_Id;
       Quad_Vertex_Array.Bind;
@@ -53,6 +55,7 @@ procedure Main_Loop (Main_Window : in out Glfw.Windows.Window) is
          Src ("src/shaders/quad_fragment_shader.glsl", Fragment_Shader)]);
 
       Draw_Utilities.Load_Texture ("src/sample.bmp");
+      --  GL.Uniforms.Set_Int (Texture_ID, 0);
 
    exception
       when others =>
@@ -77,4 +80,5 @@ exception
         Put_Line ("An exceptiom occurred in Main_Loop.");
         Put_Line (Exception_Information (anError));
         raise;
+
 end Main_Loop;
