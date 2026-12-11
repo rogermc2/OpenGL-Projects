@@ -18,11 +18,12 @@ with Program_Loader;
 with Utilities;
 with Vertex_Data;
 
-procedure Main_Loop (Main_Window :  in out Glfw.Windows.Window) is
+procedure Main_Loop (Main_Window : in out Glfw.Windows.Window) is
 
    Quad_Vertex_Array   : GL.Objects.Vertex_Arrays.Vertex_Array_Object;
    Quad_Vertex_Buffer  : GL.Objects.Buffers.Buffer;
    Render_Program      : GL.Objects.Programs.Program;
+   --  aTexture            : GL.Objects.Textures.Texture;
 
    procedure Draw_Quad is
     begin
