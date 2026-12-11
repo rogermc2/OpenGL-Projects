@@ -5,6 +5,5 @@ out vec4 colour;
 
 void main()
 {
-	// Output colour = white
-	colour = vec4 (1.0, 1.0, 1.0, 1.0);
+	colour = vec4 (0.0, 1.0, 0.0, 1.0);
 }
