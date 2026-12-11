@@ -3,7 +3,6 @@ with Ada.Exceptions; use Ada.Exceptions;
 with Ada.Text_IO; use Ada.Text_IO;
 
 with GL.Attributes;
-with GL.Objects.Textures;
 with GL.Objects.Textures.Targets;
 with GL.Objects.Vertex_Arrays;
 with GL.Types; use GL.Types;
@@ -17,7 +16,9 @@ package body Draw_Utilities is
    --  type Data is array (GL.Types.Int range <>) of GL.Types.Single;
  
    procedure Draw_Quad
-    (Render_Program : GL.Objects.Programs.Program; Quad_Vertex_Buffer : GL.Objects.Buffers.Buffer) is
+    (Render_Program : GL.Objects.Programs.Program;
+     Quad_Vertex_Buffer : GL.Objects.Buffers.Buffer;
+     aTexture  : GL.Objects.Textures.Texture) is
       begin
          GL.Objects.Programs.Use_Program (Render_Program);
  
@@ -28,6 +29,9 @@ package body Draw_Utilities is
          --  with the 2D Vector2_Array rows
          GL.Attributes.Set_Vertex_Attrib_Pointer
             (0, 2, Single_Type, False, 0, 0);
+
+         GL.Objects.Textures.Set_Active_Unit (0);
+         GL.Objects.Textures.Targets.Texture_2D.Bind (aTexture);
          GL.Objects.Vertex_Arrays.Draw_Arrays (Triangle_Strip, 0, 4);
          GL.Attributes.Disable_Vertex_Attrib_Array (0);
 
@@ -38,15 +42,16 @@ package body Draw_Utilities is
             raise;
    end Draw_Quad;
 
-   procedure Load_Texture (File_Name : String) is
+   procedure Load_Texture (File_Name : String;
+      aTexture : out GL.Objects.Textures.Texture) is
       --  Render_Program : GL.Objects.Programs.Program; Sampler : String) is
       use GL.Objects.Textures;
       use GL.Objects.Textures.Targets;
       --  Texture_ID   : constant GL.Uniforms.Uniform :=
       --   GL.Objects.Programs.Uniform_Location
-      --              (Render_Program, Sampler);;
-      aTexture     : Texture := Load_BMP.Load_BMP_Texture (File_Name);
+      --              (Render_Program, Sampler);
    begin
+      aTexture := Load_BMP.Load_BMP_Texture (File_Name);
       aTexture.Initialize_Id;
       Texture_2D.Bind (aTexture);
       GL.Objects.Textures.Targets.Texture_2D.Set_Minifying_Filter

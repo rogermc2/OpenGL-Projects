@@ -5,6 +5,8 @@ with Ada.Text_IO; use Ada.Text_IO;
 with GL.Objects.Buffers;
 with GL.Objects.Programs;
 with GL.Objects.Shaders;
+with GL.Objects.Textures;
+with GL.Objects.Textures.Targets;
 with GL.Objects.Vertex_Arrays;
 --  with GL.Uniforms;
 
@@ -23,10 +25,12 @@ procedure Main_Loop (Main_Window : in out Glfw.Windows.Window) is
    Quad_Vertex_Array   : GL.Objects.Vertex_Arrays.Vertex_Array_Object;
    Quad_Vertex_Buffer  : GL.Objects.Buffers.Buffer;
    Render_Program      : GL.Objects.Programs.Program;
-   --  aTexture            : GL.Objects.Textures.Texture;
+   aTexture            : GL.Objects.Textures.Texture;
 procedure Draw_Quad is
    begin
-      Draw_Utilities.Draw_Quad (Render_Program, Quad_Vertex_Buffer);
+      GL.Objects.Textures.Set_Active_Unit (0);
+      GL.Objects.Textures.Targets.Texture_2D.Bind (aTexture);
+      Draw_Utilities.Draw_Quad (Render_Program, Quad_Vertex_Buffer, aTexture);
 
    exception
      when anError : others =>
@@ -54,7 +58,7 @@ procedure Draw_Quad is
          ([Src ("src/shaders/quad_vertex_shader.glsl", Vertex_Shader),
          Src ("src/shaders/quad_fragment_shader.glsl", Fragment_Shader)]);
 
-      Draw_Utilities.Load_Texture ("src/sample.bmp");
+      Draw_Utilities.Load_Texture ("src/sample.bmp", aTexture);
       --  GL.Uniforms.Set_Int (Texture_ID, 0);
 
    exception
