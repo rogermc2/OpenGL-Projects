@@ -3,18 +3,17 @@
 with Ada.Exceptions; use Ada.Exceptions;
 with Ada.Text_IO; use Ada.Text_IO;
 
-with GL.Attributes;
 with GL.Objects.Buffers;
 with GL.Objects.Programs;
 with GL.Objects.Shaders;
 with GL.Objects.Vertex_Arrays;
-with GL.Types;
 
 with Glfw;
 with Glfw.Input;
 with Glfw.Input.Keys;
 with Glfw.Windows.Context;
 
+with Draw_Utilities;
 with Program_Loader;
 with Utilities;
 with Vertex_Data;
@@ -26,20 +25,8 @@ procedure Main_Loop (Main_Window :  in out Glfw.Windows.Window) is
    Render_Program      : GL.Objects.Programs.Program;
 
    procedure Draw_Quad is
-      use GL.Types;
-      use GL.Objects.Buffers;
     begin
-      GL.Objects.Programs.Use_Program (Render_Program);
-
-      GL.Attributes.Enable_Vertex_Attrib_Array (0);
-      Array_Buffer.Bind (Quad_Vertex_Buffer);
-
-      --  Setting Size = 2 aligns OpenGL's vertex attribute stride
-      --  with the 2D Vector2_Array
-      GL.Attributes.Set_Vertex_Attrib_Pointer
-         (0, 2, Single_Type, False, 0, 0);
-      GL.Objects.Vertex_Arrays.Draw_Arrays (Triangle_Strip, 0, 4);
-      GL.Attributes.Disable_Vertex_Attrib_Array (0);
+      Draw_Utilities.Draw_Quad (Render_Program, Quad_Vertex_Buffer);
 
    exception
       when anError : others =>
