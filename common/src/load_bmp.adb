@@ -61,7 +61,7 @@ package body Load_BMP is
       Important_Colors  at 16#32# range 0 .. 31;
    end record;
 
-   function Load_BMP_Texture (File_Path : String)
+   function Load_BMP_Texture (File_Name : String)
       return GL.Objects.Textures.Texture
    is
       File    : File_Type;
@@ -73,10 +73,10 @@ package body Load_BMP is
       Data_Size       : Positive;
       GL_Format       : GL.Pixels.Data_Format;
    begin
-      Open (File, In_File, File_Path);
+      Open (File, In_File, File_Name);
       Stream := Ada.Streams.Stream_IO.Stream (File);
 
-      --  1. Read and validate the 54-byte header
+      --  Read and validate 54-byte header
       BMP_Header'Read (Stream, Header);
 
       if Header.Signature /= ('B', 'M') then
@@ -103,13 +103,13 @@ package body Load_BMP is
       end case;
 
       --  Calculate 4-byte padded row stride and total buffer size
-      --     Formula: ((Width * BPP + 31) / 32) * 4
+      --  Formula: ((Width * BPP + 31) / 32) * 4
       Row_Stride :=
         ((Positive (Header.Image_Width) * Positive (Header.Bits_Per_Pixel) + 31)
          / 32) * 4;
       Data_Size := Row_Stride * Positive (abs Header.Image_Height);
 
-      --  4. Seek to Pixel_Data_Offset (Stream_IO indices are 1-based)
+      --  Seek to Pixel_Data_Offset (Stream_IO indices are 1-based)
       Set_Index (File, Positive_Count (Header.Pixel_Data_Offset) + 1);
 
       declare
@@ -122,7 +122,8 @@ package body Load_BMP is
          Tex.Initialize_Id;
          GL.Objects.Textures.Targets.Texture_2D.Bind (Tex);
 
-         --  Ensure OpenGL unpack alignment matches BMP's 4-byte row padding
+         --  Ensure that OpenGL unpack alignment matches
+         --  BMP's 4-byte row padding
          GL.Pixels.Set_Unpack_Alignment (GL.Pixels.Even_Bytes);
 
          GL.Objects.Textures.Targets.Texture_2D.Load_From_Data
