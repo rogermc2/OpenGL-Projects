@@ -9,6 +9,7 @@ with GL.Objects.Shaders;
 with GL.Objects.Textures;
 with GL.Objects.Textures.Targets;
 with GL.Objects.Vertex_Arrays;
+with GL.Types.Colors;
 with GL.Uniforms;
 
 with Glfw;
@@ -24,6 +25,8 @@ with Utilities;
 with Vertex_Data;
 
 procedure Main_Loop (Main_Window : in out Glfw.Windows.Window) is
+   Background_Colour : constant GL.Types.Colors.Color :=
+                                    [0.5, 0.5, 0.5, 1.0];
    Quad_Vertex_Array   : GL.Objects.Vertex_Arrays.Vertex_Array_Object;
    Quad_Vertex_Buffer  : GL.Objects.Buffers.Buffer;
    Render_Program      : GL.Objects.Programs.Program;
@@ -31,6 +34,8 @@ procedure Main_Loop (Main_Window : in out Glfw.Windows.Window) is
    Texture_ID          : GL.Uniforms.Uniform;
 procedure Draw_Quad is
    begin
+      Utilities.Clear_Background_Colour (Background_Colour);
+      
       GL.Objects.Programs.Use_Program (Render_Program);
       GL.Objects.Textures.Set_Active_Unit (0);
 
