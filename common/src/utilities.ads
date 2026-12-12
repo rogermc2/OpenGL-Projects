@@ -1,7 +1,7 @@
 
 with GL.Objects.Buffers;
 with GL.Objects.Programs;
-with GL.Types;
+with GL.Types; use GL.Types;
 with GL.Types.Colors;
 with GL.Uniforms;
 
@@ -14,6 +14,9 @@ package Utilities is
    type Byte_Array is array (GL.Types.Int range <>) of aliased GL.Types.UByte;
    type Singles_Array is array (GL.Types.Int range <>) of aliased GL.Types.Single;
 
+   function Calculate_Aspect_Scale
+      (Image_Width, Image_Height   : Single;
+        Window_Width, Window_Height : Single) return Singles.Vector2;
    procedure Clear_All (Colour : GL.Types.Colors.Color);
    procedure Clear_Background_Colour (Colour : GL.Types.Colors.Color);
    procedure Clear_Background_Colour_And_Depth (Colour : GL.Types.Colors.Color);

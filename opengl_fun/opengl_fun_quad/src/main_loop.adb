@@ -27,16 +27,25 @@ with Vertex_Data;
 procedure Main_Loop (Main_Window : in out Glfw.Windows.Window) is
    Background_Colour : constant GL.Types.Colors.Color :=
                                     [0.5, 0.5, 0.5, 1.0];
-   Quad_Vertex_Array   : GL.Objects.Vertex_Arrays.Vertex_Array_Object;
-   Quad_Vertex_Buffer  : GL.Objects.Buffers.Buffer;
-   Render_Program      : GL.Objects.Programs.Program;
-   Quad_Texture        : GL.Objects.Textures.Texture;
-   Texture_ID          : GL.Uniforms.Uniform;
+   Quad_Vertex_Array  : GL.Objects.Vertex_Arrays.Vertex_Array_Object;
+   Quad_Vertex_Buffer : GL.Objects.Buffers.Buffer;
+   Render_Program     : GL.Objects.Programs.Program;
+   Aspect_Scale       : Singles.Vector2;
+   Quad_Texture       : GL.Objects.Textures.Texture;
+   Scale_ID           : GL.Uniforms.Uniform;
+   Texture_ID         : GL.Uniforms.Uniform;
 procedure Draw_Quad is
    begin
       Utilities.Clear_Background_Colour (Background_Colour);
       
       GL.Objects.Programs.Use_Program (Render_Program);
+      Aspect_Scale := Utilities.Calculate_Aspect_Scale
+         (Image_Width   => Single (640.0),   -- 640.0
+         Image_Height  => Single (426.0),  -- 426.0
+         Window_Width  => Single (800.0),  -- 800.0
+         Window_Height => Single (600.0));  -- 600.0
+      GL.Uniforms.Set_Single (Scale_ID, Aspect_Scale);
+
       GL.Objects.Textures.Set_Active_Unit (0);
 
       GL.Attributes.Enable_Vertex_Attrib_Array (0);
@@ -79,6 +88,8 @@ procedure Draw_Quad is
       --  Utilities.Show_Shader_Program_Data (Render_Program);
       Texture_ID :=
        GL.Objects.Programs.Uniform_Location (Render_Program, "sampler");
+      Scale_ID :=
+       GL.Objects.Programs.Uniform_Location (Render_Program, "uScale");
       Quad_Texture := Load_BMP_Texture ("src/sample.bmp");
 
       GL.Objects.Textures.Targets.Texture_2D.Set_Minifying_Filter

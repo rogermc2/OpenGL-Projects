@@ -63,6 +63,23 @@ package body Utilities is
 
    --  ---------------------------------------------------------------
 
+   function Calculate_Aspect_Scale
+   (Image_Width, Image_Height   : Single;
+      Window_Width, Window_Height : Single) return Singles.Vector2
+   is
+      Image_Aspect  : constant Single := Image_Width / Image_Height;
+      Window_Aspect : constant Single := Window_Width / Window_Height;
+   begin
+      if Image_Aspect > Window_Aspect then
+         -- Image is wider than window: fit width (1.0), shrink height (letterbox)
+         return [1.0, Window_Aspect / Image_Aspect];
+      else
+         -- Image is taller than window: fit height (1.0), shrink width (pillarbox)
+         return [Image_Aspect / Window_Aspect, 1.0];
+      end if;
+
+   end Calculate_Aspect_Scale;
+
    --  Set_Color_Clear_Value sets the value to which a buffer should be set
    --  when cleared.
    --  Clear "clears" selected values to the previously selected value set by
@@ -129,7 +146,6 @@ package body Utilities is
 
    procedure Print_Byte_Array (Name : String; anArray : Byte_Array;
                                Start, Finish : GL.Types.UInt) is
-      use GL.Types;
       Count : Integer := 1;
    begin
       Put_Line (Name & ": ");
@@ -207,7 +223,6 @@ package body Utilities is
    --  ------------------------------------------------------------------------
 
    procedure Print_GL_Int_Array (Name : String; anArray : GL.Types.Int_Array) is
-      use GL.Types;
    begin
       Put_Line (Name & ": ");
       for Index in anArray'First .. anArray'Last loop
@@ -219,7 +234,6 @@ package body Utilities is
    --  ------------------------------------------------------------------------
 
    procedure Print_GL_UInt_Array (Name : String; anArray : GL.Types.UInt_Array) is
-      use GL.Types;
    begin
       Put_Line (Name & ": ");
       for Index in anArray'First .. anArray'Last loop
@@ -260,9 +274,8 @@ package body Utilities is
 
    --  ------------------------------------------------------------------------
 
-   procedure Print_Singles_Array (Name          : String; anArray : Singles_Array;
-                                  Start, Finish : GL.Types.Int) is
-      use GL.Types;
+   procedure Print_Singles_Array (Name : String; anArray : Singles_Array;
+                                 Start, Finish : GL.Types.Int) is
       Count : Integer := 1;
    begin
       Put_Line (Name & ": ");
