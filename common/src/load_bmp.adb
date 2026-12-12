@@ -3,7 +3,7 @@ with System;
 with Interfaces; use Interfaces;
 
 with Ada.Streams.Stream_IO; use Ada.Streams.Stream_IO;
-with Ada.Text_IO;
+--  with Ada.Text_IO;
 
 with GL.Pixels;
 with GL.Objects.Textures.Targets; use GL.Objects.Textures.Targets;
@@ -69,7 +69,7 @@ package body Load_BMP is
       Stream          : Stream_Access;
       Header          : BMP_Header;
       Tex             : GL.Objects.Textures.Texture;
-      Bytes_Per_Pixel : Positive;
+      --  Bytes_Per_Pixel : Positive;
       Row_Stride      : Positive;
       Data_Size       : Positive;
       GL_Format       : GL.Pixels.Data_Format;
@@ -87,21 +87,19 @@ package body Load_BMP is
          raise Constraint_Error with "Compressed BMPs are not supported";
       end if;
 
-      Ada.Text_IO.Put_Line ("Line 91: Bytes_Per_Pixel: " & Bytes_Per_Pixel'Image);
       --  Determine pixel format (BMP stores channels in BGR/BGRA order)
       case Header.Bits_Per_Pixel is
          when 24 =>
-            Bytes_Per_Pixel := 3;
+            --  Bytes_Per_Pixel := 3;
             GL_Format       := GL.Pixels.BGR;
          when 32 =>
-            Bytes_Per_Pixel := 4;
+            --  Bytes_Per_Pixel := 4;
             GL_Format       := GL.Pixels.BGRA;
          when others =>
             Close (File);
             raise Constraint_Error with "Only 24-bit and 32-bit BMPs supported";
       end case;
-      Ada.Text_IO.Put_Line ("Line 104: Bytes_Per_Pixel: " & Bytes_Per_Pixel'Image);
-
+     
       --  Calculate 4-byte padded row stride and total buffer size
       --  Formula: ((Width * BPP + 31) / 32) * 4
       Row_Stride := ((Positive (Header.Image_Width) *
@@ -117,7 +115,6 @@ package body Load_BMP is
          Byte_Array'Read (Stream, Pixel_Data);
          Close (File);
 
-         --  Initialize and upload to OpenGL
          Tex.Initialize_Id;
          GL.Objects.Textures.Targets.Texture_2D.Bind (Tex);
 

@@ -9,9 +9,7 @@ with GL.Objects.Shaders;
 with GL.Objects.Textures;
 with GL.Objects.Textures.Targets;
 with GL.Objects.Vertex_Arrays;
-with GL.Toggles;
 with GL.Uniforms;
-with GL.Window;
 
 with Glfw;
 with Glfw.Input;
@@ -47,7 +45,7 @@ procedure Draw_Quad is
       GL.Attributes.Set_Vertex_Attrib_Pointer
           (0, 2, Single_Type, False, 0, 0);
 
-      GL.Objects.Vertex_Arrays.Draw_Arrays (Triangle_Strip, 0, 4);
+      GL.Objects.Vertex_Arrays.Draw_Arrays (Triangles, 0, 6);
       GL.Attributes.Disable_Vertex_Attrib_Array (0);
 
    exception
@@ -61,18 +59,7 @@ procedure Draw_Quad is
       use GL.Objects.Buffers;
       use GL.Objects.Shaders;
       use Program_Loader;
-      Window_Width  : Glfw.Size;
-      Window_Height : Glfw.Size;
    begin
-      GL.Toggles.Disable (GL.Toggles.Cull_Face);
-      -- Get_Framebuffer_Size returns (1280, 852) on Retina for a 640x426 window
-      Glfw.Windows.Get_Framebuffer_Size 
-         (Main_Window'Access, Window_Width, Window_Height);
-      GL.Window.Set_Viewport
-          (0, 0, GL.Types.Size (Window_Width), GL.Types.Size (Window_Height));
-      Put_Line ("Framebuffer size: " & Window_Width'Image & " x " &
-         Window_Height'Image);
-
       Quad_Vertex_Array.Initialize_Id;
       Quad_Vertex_Array.Bind;
 
