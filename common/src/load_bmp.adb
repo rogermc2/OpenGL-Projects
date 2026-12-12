@@ -3,9 +3,10 @@ with System;
 with Interfaces; use Interfaces;
 
 with Ada.Streams.Stream_IO; use Ada.Streams.Stream_IO;
+with Ada.Text_IO;
 
 with GL.Pixels;
-with GL.Objects.Textures.Targets;
+with GL.Objects.Textures.Targets; use GL.Objects.Textures.Targets;
 with GL.Types; use GL.Types;
 
 package body Load_BMP is
@@ -64,11 +65,11 @@ package body Load_BMP is
    function Load_BMP_Texture (File_Name : String)
       return GL.Objects.Textures.Texture
    is
-      File    : File_Type;
-      Stream  : Stream_Access;
-      Header  : BMP_Header;
-      Tex     : GL.Objects.Textures.Texture;
-      --  Bytes_Per_Pixel : Positive;
+      File            : File_Type;
+      Stream          : Stream_Access;
+      Header          : BMP_Header;
+      Tex             : GL.Objects.Textures.Texture;
+      Bytes_Per_Pixel : Positive;
       Row_Stride      : Positive;
       Data_Size       : Positive;
       GL_Format       : GL.Pixels.Data_Format;
@@ -86,24 +87,25 @@ package body Load_BMP is
          raise Constraint_Error with "Compressed BMPs are not supported";
       end if;
 
+      Ada.Text_IO.Put_Line ("Line 91: Bytes_Per_Pixel: " & Bytes_Per_Pixel'Image);
       --  Determine pixel format (BMP stores channels in BGR/BGRA order)
       case Header.Bits_Per_Pixel is
          when 24 =>
-            --  Bytes_Per_Pixel := 3;
+            Bytes_Per_Pixel := 3;
             GL_Format       := GL.Pixels.BGR;
          when 32 =>
-            --  Bytes_Per_Pixel := 4;
+            Bytes_Per_Pixel := 4;
             GL_Format       := GL.Pixels.BGRA;
          when others =>
             Close (File);
             raise Constraint_Error with "Only 24-bit and 32-bit BMPs supported";
       end case;
+      Ada.Text_IO.Put_Line ("Line 104: Bytes_Per_Pixel: " & Bytes_Per_Pixel'Image);
 
       --  Calculate 4-byte padded row stride and total buffer size
       --  Formula: ((Width * BPP + 31) / 32) * 4
-      Row_Stride :=
-        ((Positive (Header.Image_Width) * Positive (Header.Bits_Per_Pixel) + 31)
-         / 32) * 4;
+      Row_Stride := ((Positive (Header.Image_Width) *
+         Positive (Header.Bits_Per_Pixel) + 31) / 32) * 4;
       Data_Size := Row_Stride * Positive (abs Header.Image_Height);
 
       --  Seek to Pixel_Data_Offset (Stream_IO indices are 1-based)
@@ -123,22 +125,26 @@ package body Load_BMP is
          --  BMP's 4-byte row padding
          GL.Pixels.Set_Unpack_Alignment (GL.Pixels.Even_Bytes);
 
+         --  Set standard filtering parameters (required before rendering)
+         GL.Objects.Textures.Targets.Texture_2D.Set_Minifying_Filter
+         (GL.Objects.Textures.Linear);
+         GL.Objects.Textures.Targets.Texture_2D.Set_Magnifying_Filter
+         (GL.Objects.Textures.Linear);
+         GL.Objects.Textures.Targets.Texture_2D.Set_X_Wrapping
+          (GL.Objects.Textures.Clamp_To_Edge);
+         GL.Objects.Textures.Targets.Texture_2D.Set_Y_Wrapping
+          (GL.Objects.Textures.Clamp_To_Edge);
+
          GL.Objects.Textures.Targets.Texture_2D.Load_From_Data
            (Level           => 0,
             Internal_Format => GL.Pixels.RGBA8,
             Width           => GL.Types.Size (Header.Image_Width),
-            Height          => GL.Types.Size (abs Header.Image_Height),
+            Height          => GL.Types.Size (Header.Image_Height),
             Source_Format   => GL_Format,
             Source_Type     => GL.Pixels.Unsigned_Byte,
             Source          => GL.Objects.Textures.Image_Source
                                  (Pixel_Data (1)'Address));
-
-         --  Set standard filtering parameters (required before rendering)
-         GL.Objects.Textures.Targets.Texture_2D.Set_Minifying_Filter
-           (GL.Objects.Textures.Linear);
-         GL.Objects.Textures.Targets.Texture_2D.Set_Magnifying_Filter
-           (GL.Objects.Textures.Linear);
-      end;
+         end;  --  declare block
 
       return Tex;
 

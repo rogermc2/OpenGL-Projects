@@ -9,14 +9,16 @@ with GL.Objects.Shaders;
 with GL.Objects.Textures;
 with GL.Objects.Textures.Targets;
 with GL.Objects.Vertex_Arrays;
+with GL.Toggles;
 with GL.Uniforms;
+with GL.Window;
 
 with Glfw;
 with Glfw.Input;
 with Glfw.Input.Keys;
+with Glfw.Windows;
 with Glfw.Windows.Context;
 
---  with Draw_Utilities;
 with GL.Types; use GL.Types;
 with Load_BMP; use Load_BMP;
 with Program_Loader;
@@ -47,7 +49,6 @@ procedure Draw_Quad is
 
       GL.Objects.Vertex_Arrays.Draw_Arrays (Triangle_Strip, 0, 4);
       GL.Attributes.Disable_Vertex_Attrib_Array (0);
-      --  Draw_Utilities.Draw_Quad (Render_Program, Quad_Vertex_Buffer, Quad_Texture);
 
    exception
      when anError : others =>
@@ -60,7 +61,18 @@ procedure Draw_Quad is
       use GL.Objects.Buffers;
       use GL.Objects.Shaders;
       use Program_Loader;
+      Window_Width  : Glfw.Size;
+      Window_Height : Glfw.Size;
    begin
+      GL.Toggles.Disable (GL.Toggles.Cull_Face);
+      -- Get_Framebuffer_Size returns (1280, 852) on Retina for a 640x426 window
+      Glfw.Windows.Get_Framebuffer_Size 
+         (Main_Window'Access, Window_Width, Window_Height);
+      GL.Window.Set_Viewport
+          (0, 0, GL.Types.Size (Window_Width), GL.Types.Size (Window_Height));
+      Put_Line ("Framebuffer size: " & Window_Width'Image & " x " &
+         Window_Height'Image);
+
       Quad_Vertex_Array.Initialize_Id;
       Quad_Vertex_Array.Bind;
 
@@ -76,6 +88,11 @@ procedure Draw_Quad is
       Texture_ID :=
        GL.Objects.Programs.Uniform_Location (Render_Program, "sampler");
       Quad_Texture := Load_BMP_Texture ("src/sample.bmp");
+
+      GL.Objects.Textures.Targets.Texture_2D.Set_Minifying_Filter
+         (GL.Objects.Textures.Nearest);
+      GL.Objects.Textures.Targets.Texture_2D.Set_Magnifying_Filter
+         (GL.Objects.Textures.Nearest);
       
    exception
       when others =>

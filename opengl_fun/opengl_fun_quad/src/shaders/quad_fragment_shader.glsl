@@ -1,9 +1,10 @@
 #version 410 core
 
 uniform sampler2D sampler;
+in vec2 TexCoord;
 out vec4 colour;
 
 void main()
 {
-	colour = texture(sampler, gl_FragCoord.xy / textureSize(sampler, 0));
+	colour = texture (sampler, TexCoord);
 }

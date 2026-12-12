@@ -1,11 +1,12 @@
 #version 410 core
 
-// Input vertex data, different for all executions of this shader.
-layout(location = 0) in vec3 vertexPosition_modelspace;
+layout(location = 0) in vec2 vertex_Position;
+out vec2 TexCoord;
 
 void main()
 {
-    gl_Position.xyz = vertexPosition_modelspace;
-    gl_Position.w = 1.0;
+    gl_Position = vec4(vertex_Position, 0.0, 1.0);
+    // Map [-1.0, 1.0] screen positions directly to [0.0, 1.0] full image UVs
+    TexCoord = vertex_Position * 0.5 + 0.5;
 }
 
