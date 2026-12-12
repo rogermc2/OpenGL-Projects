@@ -6,9 +6,6 @@ with GL.Attributes;
 with GL.Objects.Textures.Targets;
 with GL.Objects.Vertex_Arrays;
 with GL.Types; use GL.Types;
---  with GL.Uniforms;
-
-with Load_BMP;
 
 package body Draw_Utilities is
    use GL.Objects.Buffers;
@@ -41,26 +38,5 @@ package body Draw_Utilities is
             Put_Line (Exception_Information (anError));
             raise;
    end Draw_Quad;
-
-   procedure Load_Texture (File_Name : String;
-      aTexture : out GL.Objects.Textures.Texture) is
-      --  Render_Program : GL.Objects.Programs.Program; Sampler : String) is
-      use GL.Objects.Textures;
-      use GL.Objects.Textures.Targets;
-      --  Texture_ID   : constant GL.Uniforms.Uniform :=
-      --   GL.Objects.Programs.Uniform_Location
-      --              (Render_Program, Sampler);
-   begin
-      aTexture := Load_BMP.Load_BMP_Texture (File_Name);
-      aTexture.Initialize_Id;
-      Texture_2D.Bind (aTexture);
-      GL.Objects.Textures.Targets.Texture_2D.Set_Minifying_Filter
-         (GL.Objects.Textures.Nearest);
-      GL.Objects.Textures.Targets.Texture_2D.Set_Magnifying_Filter
-         (GL.Objects.Textures.Nearest);
-
-      Put_Line ("Texture loaded from: " & File_Name);
-
-   end Load_Texture;
 
 end Draw_Utilities;

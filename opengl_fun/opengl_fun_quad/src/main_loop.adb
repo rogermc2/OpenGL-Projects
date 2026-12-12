@@ -2,13 +2,14 @@
 with Ada.Exceptions; use Ada.Exceptions;
 with Ada.Text_IO; use Ada.Text_IO;
 
+with GL.Attributes;
 with GL.Objects.Buffers;
 with GL.Objects.Programs;
 with GL.Objects.Shaders;
 with GL.Objects.Textures;
 with GL.Objects.Textures.Targets;
 with GL.Objects.Vertex_Arrays;
---  with GL.Uniforms;
+with GL.Uniforms;
 
 with Glfw;
 with Glfw.Input;
@@ -16,20 +17,30 @@ with Glfw.Input.Keys;
 with Glfw.Windows.Context;
 
 with Draw_Utilities;
+with GL.Types; use GL.Types;
+with Load_BMP; use Load_BMP;
 with Program_Loader;
 with Utilities;
 with Vertex_Data;
 
 procedure Main_Loop (Main_Window : in out Glfw.Windows.Window) is
-
    Quad_Vertex_Array   : GL.Objects.Vertex_Arrays.Vertex_Array_Object;
    Quad_Vertex_Buffer  : GL.Objects.Buffers.Buffer;
    Render_Program      : GL.Objects.Programs.Program;
    aTexture            : GL.Objects.Textures.Texture;
+   Texture_ID          : GL.Uniforms.Uniform;
 procedure Draw_Quad is
    begin
       GL.Objects.Textures.Set_Active_Unit (0);
       GL.Objects.Textures.Targets.Texture_2D.Bind (aTexture);
+      --  Set myTextureSampler sampler to use Texture Unit 0
+      GL.Uniforms.Set_Int (Texture_ID, 0);
+
+      GL.Attributes.Enable_Vertex_Attrib_Array (0);
+      GL.Objects.Buffers.Array_Buffer.Bind (Quad_Vertex_Buffer);
+        GL.Attributes.Set_Vertex_Attrib_Pointer
+          (0, 3, Single_Type, False, 0, 0);
+
       Draw_Utilities.Draw_Quad (Render_Program, Quad_Vertex_Buffer, aTexture);
 
    exception
@@ -43,8 +54,6 @@ procedure Draw_Quad is
       use GL.Objects.Buffers;
       use GL.Objects.Shaders;
       use Program_Loader;
-      --  Texture_ID   : constant GL.Uniforms.Uniform :=
-      --   GL.Objects.Programs.Uniform_Location (Render_Program, "sampler");
    begin
       Quad_Vertex_Array.Initialize_Id;
       Quad_Vertex_Array.Bind;
@@ -57,10 +66,11 @@ procedure Draw_Quad is
       Render_Program := Program_From
          ([Src ("src/shaders/quad_vertex_shader.glsl", Vertex_Shader),
          Src ("src/shaders/quad_fragment_shader.glsl", Fragment_Shader)]);
-
-      Draw_Utilities.Load_Texture ("src/sample.bmp", aTexture);
-      --  GL.Uniforms.Set_Int (Texture_ID, 0);
-
+      Utilities.Show_Shader_Program_Data (Render_Program);
+      Texture_ID :=
+       GL.Objects.Programs.Uniform_Location (Render_Program, "sampler");
+      aTexture := Load_BMP_Texture ("src/sample.bmp");
+      
    exception
       when others =>
          Put_Line ("An exceptiom occurred in Setup.");
