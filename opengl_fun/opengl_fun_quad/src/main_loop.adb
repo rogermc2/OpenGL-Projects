@@ -29,38 +29,40 @@ procedure Main_Loop (Main_Window : in out Glfw.Windows.Window) is
                                     [0.5, 0.5, 0.5, 1.0];
    Quad_Vertex_Array  : GL.Objects.Vertex_Arrays.Vertex_Array_Object;
    Quad_Vertex_Buffer : GL.Objects.Buffers.Buffer;
+   Quad_UV_Array      : GL.Objects.Vertex_Arrays.Vertex_Array_Object;
+   Quad_UV_Buffer     : GL.Objects.Buffers.Buffer;
    Render_Program     : GL.Objects.Programs.Program;
-   Aspect_Scale       : Singles.Vector2;
    Quad_Texture       : GL.Objects.Textures.Texture;
-   Scale_ID           : GL.Uniforms.Uniform;
    Texture_ID         : GL.Uniforms.Uniform;
 procedure Draw_Quad is
    begin
       Utilities.Clear_Background_Colour (Background_Colour);
       
       GL.Objects.Programs.Use_Program (Render_Program);
-      Aspect_Scale := Utilities.Calculate_Aspect_Scale
-         (Image_Width   => Single (640.0),   -- 640.0
-         Image_Height  => Single (426.0),  -- 426.0
-         Window_Width  => Single (800.0),  -- 800.0
-         Window_Height => Single (600.0));  -- 600.0
-      GL.Uniforms.Set_Single (Scale_ID, Aspect_Scale);
 
       GL.Objects.Textures.Set_Active_Unit (0);
-
-      GL.Attributes.Enable_Vertex_Attrib_Array (0);
       GL.Objects.Textures.Targets.Texture_2D.Bind (Quad_Texture);
+
       --  Set sampler to use Texture Unit 0
       GL.Uniforms.Set_Int (Texture_ID, 0);
 
+      --  First attribute buffer : vertices
+      GL.Attributes.Enable_Vertex_Attrib_Array (0);
       GL.Objects.Buffers.Array_Buffer.Bind (Quad_Vertex_Buffer);
       --  Set Size = 2 to align OpenGL's vertex attribute stride
       --  with the 2D Vector2_Array rows
       GL.Attributes.Set_Vertex_Attrib_Pointer
           (0, 2, Single_Type, False, 0, 0);
 
-      GL.Objects.Vertex_Arrays.Draw_Arrays (Triangles, 0, 6);
+      --  Second attribute buffer : UV coordinates
+      GL.Attributes.Enable_Vertex_Attrib_Array (1);
+      GL.Objects.Buffers.Array_Buffer.Bind (Quad_UV_Buffer);
+      GL.Attributes.Set_Vertex_Attrib_Pointer
+          (1, 2, Single_Type, False, 0, 0);
+
+      GL.Objects.Vertex_Arrays.Draw_Arrays (Triangles, 0, 6 * 2);
       GL.Attributes.Disable_Vertex_Attrib_Array (0);
+      GL.Attributes.Disable_Vertex_Attrib_Array (1);
 
    exception
      when anError : others =>
@@ -82,14 +84,20 @@ procedure Draw_Quad is
       Utilities.Load_Vertex_Buffer
           (Array_Buffer, Vertex_Data.Quad_Vertex_Data, Static_Draw);
 
+      Quad_UV_Array.Initialize_Id;
+      Quad_UV_Array.Bind;
+
+      Quad_UV_Buffer.Initialize_Id;
+      Array_Buffer.Bind (Quad_UV_Buffer);
+      Utilities.Load_Vertex_Buffer
+          (Array_Buffer, Vertex_Data.Quad_UV_Data, Static_Draw);
+
       Render_Program := Program_From
          ([Src ("src/shaders/quad_vertex_shader.glsl", Vertex_Shader),
          Src ("src/shaders/quad_fragment_shader.glsl", Fragment_Shader)]);
       --  Utilities.Show_Shader_Program_Data (Render_Program);
       Texture_ID :=
        GL.Objects.Programs.Uniform_Location (Render_Program, "sampler");
-      Scale_ID :=
-       GL.Objects.Programs.Uniform_Location (Render_Program, "uScale");
       Quad_Texture := Load_BMP_Texture ("src/sample.bmp");
 
       GL.Objects.Textures.Targets.Texture_2D.Set_Minifying_Filter
