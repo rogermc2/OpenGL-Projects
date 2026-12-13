@@ -1,5 +1,4 @@
 
-with GL.Low_Level;
 with GL.Types; use GL.Types;
 
 with Sprite_Types; use Sprite_Types;
@@ -11,12 +10,8 @@ package body Sprite_Functions is
    Is_Sprite_Sheet : Boolean;
    Position        : Point;
    Sprites         : Sprite_List;
-
-   procedure Add_Texture (File_Name : String;
-      Use_Transparancy : Boolean := True) is
-   begin
-      null;
-   end Add_Texture;
+   Sprite_Record   : Robot_Sprites;
+   Robot_Textures  : Robot_Sprites;
 
    function Get_Current_Frame (Sprite_ID : GL.Types.UInt) return GL.Objects.Textures.Texture is
       use GL.Objects.Textures;

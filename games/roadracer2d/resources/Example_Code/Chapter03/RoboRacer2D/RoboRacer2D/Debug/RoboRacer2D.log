@@ -1,0 +1,9 @@
+﻿  Sprite.cpp
+  RoboRacer2D.cpp
+c:\users\madse\dropbox\opengl book code review\chapter03\roboracer2d\roboracer2d\roboracer2d.cpp(151): warning C4838: conversion from 'const int' to 'BYTE' requires a narrowing conversion
+  Generating Code...
+SOIL.lib(image_DXT.obj) : warning LNK4099: PDB 'vc100.pdb' was not found with 'SOIL.lib(image_DXT.obj)' or at 'C:\Users\madse\Dropbox\OpenGL Book Code Review\Chapter03\RoboRacer2D\Debug\vc100.pdb'; linking object as if no debug info
+SOIL.lib(image_helper.obj) : warning LNK4099: PDB 'vc100.pdb' was not found with 'SOIL.lib(image_helper.obj)' or at 'C:\Users\madse\Dropbox\OpenGL Book Code Review\Chapter03\RoboRacer2D\Debug\vc100.pdb'; linking object as if no debug info
+SOIL.lib(SOIL.obj) : warning LNK4099: PDB 'vc100.pdb' was not found with 'SOIL.lib(SOIL.obj)' or at 'C:\Users\madse\Dropbox\OpenGL Book Code Review\Chapter03\RoboRacer2D\Debug\vc100.pdb'; linking object as if no debug info
+SOIL.lib(stb_image_aug.obj) : warning LNK4099: PDB 'vc100.pdb' was not found with 'SOIL.lib(stb_image_aug.obj)' or at 'C:\Users\madse\Dropbox\OpenGL Book Code Review\Chapter03\RoboRacer2D\Debug\vc100.pdb'; linking object as if no debug info
+  RoboRacer2D.vcxproj -> C:\Users\madse\Dropbox\OpenGL Book Code Review\Chapter03\RoboRacer2D\Debug\RoboRacer2D.exe

@@ -49,4 +49,13 @@ package Sprite_Types is
       Ada.Containers.Vectors  (UInt, Sprite_Data);
    subtype Sprite_List is Sprites_Container.Vector;
 
+   type Robot_Sprites is record
+      Robot_Left        : Sprite_Data;
+      Robot_Right       : Sprite_Data;
+      Robot_Right_Strip : Sprite_Data;
+      Robot_Left_Strip  : Sprite_Data;
+      Background        : Sprite_Data;
+      Player            : Sprite_Data;
+   end record;
+   
 end Sprite_Types;
