@@ -28,17 +28,21 @@ package Sprite_Types is
    subtype Texture_List is Textures_Container.Vector;
 
    type Sprite_Data is record
-      Textures        : Texture_List;
-      Num_Frames      : UInt := 0;
-      Current_Frame   : UInt;
-      Frame_Size      : Sprite_Size;
-      Position        : Point;
-      Velocity        : Single := 0.0;
-      Is_Active       : Boolean := False;
-      Is_Collidable   : Boolean := False;
-      Is_Visable      : Boolean := False;
-      Flip_Horizontal : Boolean := False;
-      Flip_Vertical   : Boolean := False;
+      Textures           : Texture_List;
+      Texture_Index      : UInt := 0;
+      Current_Frame      : UInt := 0;
+      Num_Frames         : UInt := 0;
+      Animation_On_Delay : Single := 0.25;
+      Animation_Elapsed  : Single := 0.0;
+      Position           : Point := (0.0, 0.0);
+      Frame_Size         : Sprite_Size := (0.0, 0.0);
+      Velocity           : Single := 0.0;
+      Is_Collidable      : Boolean := True;
+      Flip_Horizontal    : Boolean := False;
+      Flip_Vertical      : Boolean := False;
+      Is_Visable         : Boolean := False;
+      Is_Active          : Boolean := False;
+      Is_Sprite_Sheet    : Boolean := False;
    end record;
 
    package Sprites_Container is new   
