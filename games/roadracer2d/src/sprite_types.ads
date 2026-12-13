@@ -7,20 +7,20 @@ with GL.Types; use GL.Types;
 package Sprite_Types is
 
    type Point is record
-      X : Single;
-      Y : Single;
+      X : Single := 0.0;
+      Y : Single := 0.0;
    end record;
 
    type Sprite_Size is record
-      Width  : Single;
-      Height : Single;
+      Width  : Single := 0.0;
+      Height : Single := 0.0;
    end record;
 
    type Rect is record
-      Top    : Single;
-      Bottom : Single;
-      Left   : Single;
-      Right  : Single;
+      Top    : Single := 0.0;
+      Bottom : Single := 0.0;
+      Left   : Single := 0.0;
+      Right  : Single := 0.0;
    end record;
 
    package Textures_Container is new   
@@ -28,10 +28,17 @@ package Sprite_Types is
    subtype Texture_List is Textures_Container.Vector;
 
    type Sprite_Data is record
-      Current_Frame : UInt;
-      Position      : Point;
-      Size          : Size;
-      Textures      : Texture_List;
+      Textures        : Texture_List;
+      Num_Frames      : UInt := 0;
+      Current_Frame   : UInt;
+      Frame_Size      : Sprite_Size;
+      Position        : Point;
+      Velocity        : Single := 0.0;
+      Is_Active       : Boolean := False;
+      Is_Collidable   : Boolean := False;
+      Is_Visable      : Boolean := False;
+      Flip_Horizontal : Boolean := False;
+      Flip_Vertical   : Boolean := False;
    end record;
 
    package Sprites_Container is new   

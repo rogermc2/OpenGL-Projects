@@ -1,4 +1,5 @@
 
+with GL.Low_Level;
 with GL.Types; use GL.Types;
 
 with Sprite_Types; use Sprite_Types;
@@ -17,7 +18,7 @@ package body Sprite_Functions is
       null;
    end Add_Texture;
 
-   function Get_Current_Frame (Sprite_ID : GL.Types.UInt) return  GL.Objects.Textures.Texture is
+   function Get_Current_Frame (Sprite_ID : GL.Types.UInt) return GL.Objects.Textures.Texture is
       use GL.Objects.Textures;
       aSprite : constant Sprite_Data := Sprites (Sprite_ID);
       theTexture : Texture;
@@ -38,25 +39,93 @@ package body Sprite_Functions is
       return Sprites (Sprite_ID).Position;
    end Get_Position;
 
-
-   function Get_Size (Sprite_ID : UInt) return Point is
-      aSprite : Sprite_Data := Sprites (Sprite_ID);
+   procedure Flip_Horizontal (Sprite_ID : UInt; Value : Boolean) is
    begin
-      return Sprites (Sprite_ID).Size;
-   end Get_Position;
+      Sprites (Sprite_ID).Flip_Horizontal := Value;
+
+   end Flip_Horizontal;
+
+   procedure Flip_Vertical (Sprite_ID : UInt; Value : Boolean) is
+   begin
+      Sprites (Sprite_ID).Flip_Vertical := Value;
+   end Flip_Vertical;
+
+   procedure Is_Active (Sprite_ID : UInt; Value : Boolean) is
+   begin
+      Sprites (Sprite_ID).I
+      s_Active := Value;
+   end Is_Active;
+
+   function Is_Active (Sprite_ID : UInt) return Boolean is
+   begin
+      return Sprites (Sprite_ID).Is_Active;
+   end Is_Active;
+
+   procedure Is_Collidable (Sprite_ID : UInt; Value : Boolean) is
+   begin
+      Sprites (Sprite_ID).Is_Collidable := Value;
+   end Is_Collidable;
+
+   function Is_Collidable (Sprite_ID : UInt) return Boolean is
+   begin
+      return Sprites (Sprite_ID).Is_Collidable;
+   end Is_Collidable;
+
+   procedure Is_Visible (Sprite_ID : UInt; Value : Boolean) is
+   begin
+      Sprites (Sprite_ID).Is_Visable := Value;
+   end Is_Visible;
+
+   function Is_Visible (Sprite_ID : UInt) return Boolean is
+   begin
+      return Sprites (Sprite_ID).Is_Visable;
+   end Is_Visible;
+
+   function Get_Size (Sprite_ID : UInt) return Size is
+   begin
+      return Sprites (Sprite_ID).Frame_Size;
+   end Get_Size;
+
+   function Get_Velocity (Sprite_ID : UInt) return Single is
+   begin
+      return Sprites (Sprite_ID).Velocity;
+   end Get_Velocity;
 
    procedure Render is
    begin
       null;
    end Render;
 
-   procedure Set_Position (Sprite_ID : UInt; X, Y : Single) is
-      aSprite : Sprite_Data := Sprites (Sprite_ID);
+   procedure Set_Frame_Size (Sprite_ID : UInt; Width, Height : Single) is
    begin
-      aSprite.Position.X := X;
-      aSprite.Position.Y := Y;
-      Sprites (Sprite_ID) := aSprite;
+      Sprites (Sprite_ID).Frame_Size.Width := Width;
+      Sprites (Sprite_ID).Frame_Size.Height := Height;
+   end Set_Frame_Size;
+
+   procedure Set_Number_Of_Frames (Sprite_ID : UInt; Value : UInt) is
+   begin
+      Sprites (Sprite_ID).Num_Frames := Value;
+   end Set_Size;
+
+   procedure Set_Position (Sprite_ID : UInt; X, Y : Single) is
+      --  aSprite : Sprite_Data := Sprites (Sprite_ID);
+   begin
+      --  aSprite.Position.X := X;
+      --  aSprite.Position.Y := Y;
+      --  Sprites (Sprite_ID) := aSprite;
+      Sprites (Sprite_ID).Position.X := X;
+      Sprites (Sprite_ID).Position.Y := Y;
    end Set_Position;
+
+   procedure Set_Size (Sprite_ID : UInt; Value : Sprite_Size) is
+   begin
+      Sprites (Sprite_ID).Frame_Size := Value;
+   end Set_Size;
+
+   procedure Set_Velocity (Sprite_ID : UInt; Value : Single)  is
+   begin
+      Sprites (Sprite_ID).Velocity := Value;
+   end Set_Velocity;
 
    procedure Update (Delta_Time : Float) is
    begin
