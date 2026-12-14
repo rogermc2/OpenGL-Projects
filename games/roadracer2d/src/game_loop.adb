@@ -11,7 +11,7 @@ with Utilities;
 
 --  ------------------------------------------------------------------------
 
-procedure Main_Loop (Main_Window : in out Glfw.Windows.Window) is
+procedure Game_Loop (Main_Window : in out Glfw.Windows.Window) is
 
    procedure Render is
       Back_Colour : constant GL.Types.Colors.Color := (1.0, 1.0, 1.0, 1.0);
@@ -40,7 +40,7 @@ begin
 
 exception
    when others =>
-      Put_Line ("An exception occurred in Main_Loop.");
+      Put_Line ("An exception occurred in Game_Loop.");
       raise;
       
-end Main_Loop;
+end Game_Loop;

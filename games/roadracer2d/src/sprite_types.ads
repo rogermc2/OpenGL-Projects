@@ -31,7 +31,7 @@ package Sprite_Types is
 
    type Sprite_Data is record
       Textures           : Texture_List;
-      Texture_Index      : UInt := 0;
+      Texture_Index      : Textures_Container.Extended_Index := 0;
       Current_Frame      : UInt := 0;
       Num_Frames         : UInt := 0;
       Animation_On_Delay : Single := 0.25;
@@ -45,6 +45,7 @@ package Sprite_Types is
       Is_Visable         : Boolean := False;
       Is_Active          : Boolean := False;
       Is_Sprite_Sheet    : Boolean := False;
+      Use_Transparency   : Boolean := False;
    end record;
 
    package Sprites_Container is new   

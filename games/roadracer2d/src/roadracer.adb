@@ -4,7 +4,7 @@ with Ada.Text_IO; use Ada.Text_IO;
 
 with Game; use Game;
 with Initialize;
-with Main_Loop;
+with Game_Loop;
 
 with Glfw.Windows;
 
@@ -18,7 +18,7 @@ begin
    Glfw.Init;
    Initialize (Main_Window, Window_Title);
    Start_Game (Main_Window, Sprites, Player);
-   Main_Loop (Main_Window);
+   Game_Loop (Main_Window);
    End_Game;
    Glfw.Shutdown;
 

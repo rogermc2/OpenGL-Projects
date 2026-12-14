@@ -1,4 +1,6 @@
 
+with Ada.Containers;
+
 with Glfw;
 
 with GL.Images;
@@ -9,7 +11,8 @@ with GL.Types; use GL.Types;
 
 package body Texture_Functions is
 
-   procedure Add_Texture (Sprite : in out Sprite_Data; File_Name : String) is
+   procedure Add_Texture (Sprite : in out Sprite_Data; File_Name : String; Use_Transparency : Boolean := False) is
+      use Ada.Containers;
       use GL.Objects.Textures.Targets;
       Sprite_Texture : GL.Objects.Textures.Texture;
    begin
@@ -26,7 +29,11 @@ package body Texture_Functions is
       (GL.Objects.Textures.Nearest);
 
       Sprite.Textures.Append (Sprite_Texture);
-      
+      Sprite.Texture_Index := Sprite.Textures.Last_Index;
+      Sprite.Is_Sprite_Sheet := Sprite.Textures.Length = 1 and then 
+           Sprite.Num_Frames > 1;
+      Sprite.Use_Transparency := Use_Transparency;
+
    end Add_Texture;
 
    procedure Load_Textures  (Main_Window : Glfw.Windows.Window; Sprites : in out Sprite_List; Player : out Sprite_Data) is
