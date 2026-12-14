@@ -1,5 +1,5 @@
 with "/System/Volumes/Data/Ada_Source/OpenGLAda/opengl-glfw/opengl-glfw.gpr";
-with "/System/Volumes/Data/Ada_Source/OpenGLAda/opengl/opengl.gpr";
+with "opengl.gpr";
 
 library project Common is
 

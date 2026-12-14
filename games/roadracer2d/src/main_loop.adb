@@ -14,7 +14,7 @@ with Utilities;
 procedure Main_Loop (Main_Window : in out Glfw.Windows.Window) is
 
    procedure Render is
-      Back_Colour : constant GL.Types.Colors.Color := [1.0, 1.0, 1.0, 1.0];
+      Back_Colour : constant GL.Types.Colors.Color := (1.0, 1.0, 1.0, 1.0);
    begin
       Utilities.Clear_Background_Colour_And_Depth (Back_Colour);
 
