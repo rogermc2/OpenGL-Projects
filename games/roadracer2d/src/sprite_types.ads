@@ -1,7 +1,7 @@
 
 with Ada.Containers.Vectors;
 
-with GL.Objects.Textures;
+with GL.Objects.Textures; use GL.Objects.Textures;
 with GL.Types; use GL.Types;
 
 package Sprite_Types is
@@ -24,8 +24,10 @@ package Sprite_Types is
    end record;
 
    package Textures_Container is new   
-      Ada.Containers.Vectors (UInt, GL.Objects.Textures.Texture);
+      Ada.Containers.Vectors (Positive, Texture);
    subtype Texture_List is Textures_Container.Vector;
+
+   function "=" (L, R : Texture) return Boolean;
 
    type Sprite_Data is record
       Textures           : Texture_List;
@@ -46,7 +48,7 @@ package Sprite_Types is
    end record;
 
    package Sprites_Container is new   
-      Ada.Containers.Vectors  (UInt, Sprite_Data);
+      Ada.Containers.Vectors  (Positive, Sprite_Data);
    subtype Sprite_List is Sprites_Container.Vector;
 
    --  type Robot_Sprites is record
