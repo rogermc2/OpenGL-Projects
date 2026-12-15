@@ -1,15 +1,16 @@
 
 with Ada.Text_IO; use Ada.Text_IO;
 
+--  with GL.Objects.Shaders;
 with GL.Types.Colors;
 
 with Glfw.Input;
 with Glfw.Input.Keys;
 with Glfw.Windows.Context;
 
+--  with Program_Loader;
+with Sprite_Functions;
 with Utilities;
-
---  ------------------------------------------------------------------------
 
 procedure Game_Loop (Main_Window : in out Glfw.Windows.Window) is
 
@@ -26,11 +27,10 @@ procedure Game_Loop (Main_Window : in out Glfw.Windows.Window) is
          raise;
    end Render;
 
-   --  ------------------------------------------------------------------------
-
    use Glfw.Input;
    Running : Boolean := True;
 begin
+   Sprite_Functions.Setup;
    while Running loop
       Render;
       Glfw.Windows.Context.Swap_Buffers (Main_Window'Access);

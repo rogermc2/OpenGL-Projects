@@ -13,7 +13,7 @@ package body Game is
        Sprites : in out Sprite_List; Player : out Sprite_Data) is
    begin
       Load_Textures  (Main_Window, Sprites, Player);
-      
+
    end Start_Game;
 
 end Game;

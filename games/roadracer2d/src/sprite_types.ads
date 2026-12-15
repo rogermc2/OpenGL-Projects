@@ -7,20 +7,20 @@ with GL.Types; use GL.Types;
 package Sprite_Types is
 
    type Point is record
-      X : Single := 0.0;
-      Y : Single := 0.0;
+      X : Integer := 0;
+      Y : Integer := 0;
    end record;
 
    type Sprite_Size is record
-      Width  : Single := 0.0;
-      Height : Single := 0.0;
+      Width  : Natural := 0;
+      Height : Natural := 0;
    end record;
 
    type Rect is record
-      Top    : Single := 0.0;
-      Bottom : Single := 0.0;
-      Left   : Single := 0.0;
-      Right  : Single := 0.0;
+      Top    : Natural := 0;
+      Bottom : Natural := 0;
+      Left   : Natural := 0;
+      Right  : Natural := 0;
    end record;
 
    package Textures_Container is new
@@ -36,8 +36,8 @@ package Sprite_Types is
       Num_Frames         : UInt := 0;
       Animation_On_Delay : Single := 0.25;
       Animation_Elapsed  : Single := 0.0;
-      Position           : Point := (0.0, 0.0);
-      Frame_Size         : Sprite_Size := (0.0, 0.0);
+      Position           : Point := (0, 0);
+      Frame_Size         : Sprite_Size := (0, 0);
       Velocity           : Single := 0.0;
       Is_Collidable      : Boolean := True;
       Flip_Horizontal    : Boolean := False;
@@ -51,5 +51,5 @@ package Sprite_Types is
    package Sprites_Container is new
       Ada.Containers.Vectors  (Positive, Sprite_Data);
    subtype Sprite_List is Sprites_Container.Vector;
- 
+
 end Sprite_Types;

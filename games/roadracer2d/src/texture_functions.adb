@@ -43,12 +43,18 @@ package body Texture_Functions is
       theWindow : aliased Glfw.Windows.Window := Main_Window;
       aSprite   : Sprite_Data;
       --  Data    : Robot_Sprites;
-      Height    : Glfw.Size;
-      Width     : Glfw.Size;
-      Pos       : constant Point := (0.0, Single (Height) - 130.0);
+      FB_Height : Glfw.Size;
+      FB_Width  : Glfw.Size;
+      Height    : Natural;
+      --  Width     : Natural;
+      Pos       :  Point;
    begin
-      theWindow.Get_Framebuffer_Size (Width, Height);
-      aSprite.Frame_Size := (1877.0, 600.0);
+      theWindow.Get_Framebuffer_Size (FB_Width, FB_Height);
+      Height    := Natural (FB_Height);
+      --  Width     := Natural (FB_Width);
+      Pos := (0, Height - 130);
+
+      aSprite.Frame_Size := (1877, 600);
       aSprite.Num_Frames := 1;
       Add_Texture (aSprite, "resources/background.png");
       aSprite.Is_Visable := True;
@@ -56,7 +62,7 @@ package body Texture_Functions is
       aSprite.Velocity := -Vel;
       Sprites.Append (aSprite);
 
-      aSprite.Frame_Size := (100.0, 125.0);
+      aSprite.Frame_Size := (100, 125);
       aSprite.Num_Frames := 4;
       aSprite.Position := Pos;
       Add_Texture (aSprite, "resources/Robot_Right_00.png");
@@ -70,7 +76,7 @@ package body Texture_Functions is
 
       Player := aSprite;
 
-      aSprite.Frame_Size := (100.0, 125.0);
+      aSprite.Frame_Size := (100, 125);
       aSprite.Num_Frames := 4;
       aSprite.Position := Pos;
       Add_Texture (aSprite, "resources/Robot_Left_00.png");
@@ -79,13 +85,13 @@ package body Texture_Functions is
       Add_Texture (aSprite, "resources/Robot_Left_03.png");
       Sprites.Append (aSprite);
 
-      aSprite.Frame_Size := (125.0, 100.0);
+      aSprite.Frame_Size := (125, 100);
       aSprite.Num_Frames := 4;
       aSprite.Position := Pos;
       Add_Texture (aSprite, "resources/Robot_Right_Strip.png");
       Sprites.Append (aSprite);
 
-      aSprite.Frame_Size := (125.0, 100.0);
+      aSprite.Frame_Size := (125, 100);
       aSprite.Num_Frames := 4;
       aSprite.Position := Pos;
       Add_Texture (aSprite, "resources/Robot_Left_Strip.png");
