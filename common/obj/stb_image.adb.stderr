@@ -1,0 +1,41 @@
+stb_image.adb:71:43: warning: formal parameter "X" is not referenced
+stb_image.adb:71:46: warning: formal parameter "Y" is not referenced
+stb_image.adb:71:49: warning: formal parameter "N" is not referenced
+stb_image.adb:130:30: warning: formal parameter "Req_Comp" is not referenced
+stb_image.adb:133:08: warning: variable "Comp" is not referenced
+stb_image.adb:134:08: warning: variable "Filter" is not referenced
+stb_image.adb:135:08: warning: variable "First" is not referenced
+stb_image.adb:136:08: warning: variable "K" is not referenced
+stb_image.adb:137:08: warning: variable "Interlace" is not referenced
+stb_image.adb:138:08: warning: variable "ColoUr" is not referenced
+stb_image.adb:139:08: warning: variable "Depth" is not referenced
+stb_image.adb:140:08: warning: variable "Is_Iphone" is not referenced
+stb_image.adb:142:08: warning: "Continue" is not modified, could be declared constant
+stb_image.adb:150:23: warning: variable "Continue" is not modified in loop body
+stb_image.adb:150:23: warning: possible infinite loop
+stb_image.adb:164:47: warning: formal parameter "X" is not referenced
+stb_image.adb:164:50: warning: formal parameter "Y" is not referenced
+stb_image.adb:164:53: warning: formal parameter "Comp" is not referenced
+stb_image.adb:164:59: warning: formal parameter "Req_Comp" is not referenced
+stb_image.adb:166:08: warning: variable "P" is assigned but never read
+stb_image.adb:186:25: warning: formal parameter "File_Name" is not referenced
+stb_image.adb:186:45: warning: formal parameter "X" is not referenced
+stb_image.adb:186:48: warning: formal parameter "Y" is not referenced
+stb_image.adb:186:51: warning: formal parameter "Comp" is not referenced
+stb_image.adb:186:57: warning: formal parameter "Req_Comp" is not referenced
+stb_image.adb:194:30: warning: formal parameter "Context" is not referenced
+stb_image.adb:195:30: warning: formal parameter "X" is not referenced
+stb_image.adb:195:33: warning: formal parameter "Y" is not referenced
+stb_image.adb:195:36: warning: formal parameter "Comp" is not referenced
+stb_image.adb:195:42: warning: formal parameter "Req_Comp" is not referenced
+stb_image.adb:203:55: warning: formal parameter "X" is not referenced
+stb_image.adb:203:58: warning: formal parameter "Y" is not referenced
+stb_image.adb:204:35: warning: formal parameter "Comp" is not referenced
+stb_image.adb:204:41: warning: formal parameter "Req_Comp" is not referenced
+stb_image.adb:205:16: warning: "Streams" is already use-visible through previous use_clause at line 3
+stb_image.adb:207:09: warning: variable "Input_Stream" is assigned but never read
+stb_image.adb:208:09: warning: variable "Context" is not referenced
+stb_image.adb:228:16: "Unbound_String" is undefined
+stb_image.adb:230:14: (style) bad casing of "PNG_Test" declared at line 175
+stb_image.adb:230:23: actual for "Context" must be a variable
+stb_image.adb:231:18: "Data_Png_Load" is undefined

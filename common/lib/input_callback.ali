@@ -1,0 +1,307 @@
+V "GNAT Lib v2021"
+A -gnatA
+A -gnat12
+A -fstack-check=specific
+A -gnato
+A -gnatVD
+A -gnatwa
+A -gnatwl
+A -gnatyN
+A -gnatyM100
+A -gnatya
+A -gnatyb
+A -gnatyc
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyk
+A -gnatyl
+A -gnatyp
+A -gnatyr
+A -gnatyt
+A -mmacosx-version-min=10.15.0
+A -mtune=core2
+A -fPIC
+P SS ZX
+
+RN
+RV NO_DISPATCHING_CALLS
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTION_PROPAGATION
+RV NO_EXCEPTIONS
+RV NO_FLOATING_POINT
+RV NO_IMPLICIT_CONDITIONALS
+RV NO_LOCAL_ALLOCATORS
+RV NO_NESTED_FINALIZATION
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_IMPLICIT_LOOPS
+RV NO_ELABORATION_CODE
+
+U input_callback%b	input_callback.adb	38e9d031 OO PK
+Z ada.exceptions%s	a-except.adb		a-except.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+Z ada.tags%s		a-tags.adb		a-tags.ali
+Z system%s		system.ads		system.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.standard_library%s  s-stalib.adb	s-stalib.ali
+
+U input_callback%s	input_callback.ads	e419f55d EE OO PF PK
+W ada%s			ada.ads			ada.ali
+Z ada.exceptions%s	a-except.adb		a-except.ali
+Z ada.streams%s		a-stream.adb		a-stream.ali
+W ada.strings%s		a-string.ads		a-string.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada.strings.unbounded%s  a-strunb.adb		a-strunb.ali
+Z ada.tags%s		a-tags.adb		a-tags.ali
+W glfw%s		glfw.adb		glfw.ali
+W glfw.input%s		glfw-input.adb		glfw-input.ali
+W glfw.input.keys%s	glfw-input-keys.ads	glfw-input-keys.ali
+W glfw.input.mouse%s	glfw-input-mouse.adb	glfw-input-mouse.ali
+W glfw.windows%s	glfw-windows.adb	glfw-windows.ali
+Z system%s		system.ads		system.ali
+Z system.exception_table%s  s-exctab.adb	s-exctab.ali
+Z system.finalization_masters%s  s-finmas.adb	s-finmas.ali
+Z system.put_images%s	s-putima.adb		s-putima.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.standard_library%s  s-stalib.adb	s-stalib.ali
+Z system.storage_elements%s  s-stoele.adb	s-stoele.ali
+
+D ada.ads		20210520051131 76789da1 ada%s
+D a-charac.ads		20210520051128 2d3ec45b ada.characters%s
+D a-chlat1.ads		20210520051128 66457d31 ada.characters.latin_1%s
+D a-except.ads		20210520051128 946f3014 ada.exceptions%s
+D a-finali.ads		20210520051128 bf4f806b ada.finalization%s
+D a-stream.ads		20210520051129 119b8fb3 ada.streams%s
+D a-string.ads		20210520051129 90ac6797 ada.strings%s
+D a-strmap.ads		20210520051129 5a88892a ada.strings.maps%s
+D a-sttebu.ads		20210520051129 18209c64 ada.strings.text_buffers%s
+D a-strunb.ads		20210520051129 03325227 ada.strings.unbounded%s
+D a-stuten.ads		20210520051129 808c40ad ada.strings.utf_encoding%s
+D a-tags.ads		20210520051130 9eaa38c6 ada.tags%s
+D a-unccon.ads		20210520051130 0e9b276f ada.unchecked_conversion%s
+D glfw.ads		20220223093014 ada68d8e glfw%s
+D glfw-input.ads	20220223093014 cc20d32a glfw.input%s
+D glfw-input-keys.ads	20220223093014 b0d52173 glfw.input.keys%s
+D glfw-input-mouse.ads	20220223093014 2de9509d glfw.input.mouse%s
+D glfw-monitors.ads	20220223093014 8a5ba4bb glfw.monitors%s
+D glfw-windows.ads	20220223093014 3c539a88 glfw.windows%s
+D input_callback.ads	20220223234246 ebe2c192 input_callback%s
+D input_callback.adb	20220223234246 d30b11a3 input_callback%b
+D interfac.ads		20210520051132 edec285f interfaces%s
+D i-c.ads		20210520051132 d9beded9 interfaces.c%s
+D system.ads		20210520051135 5e074051 system%s
+D s-atocou.ads		20210520051132 b45c2d8d system.atomic_counters%s
+D s-exctab.ads		20210520051132 54135002 system.exception_table%s
+D s-finmas.ads		20210520051132 1ab4dba8 system.finalization_masters%s
+D s-finroo.ads		20210520051132 4ff27390 system.finalization_root%s
+D s-memory.ads		20210520051133 597d6634 system.memory%s
+D s-parame.ads		20210520051134 4752c4cb system.parameters%s
+D s-pooglo.ads		20210520051134 ede33ef8 system.pool_global%s
+D s-putima.ads		20210520051134 4e095881 system.put_images%s
+D s-secsta.ads		20210520051134 9b3ab94b system.secondary_stack%s
+D s-soflin.ads		20210520051134 a7318a92 system.soft_links%s
+D s-stache.ads		20210520051134 a37c21ec system.stack_checking%s
+D s-stalib.ads		20210520051134 472fbca8 system.standard_library%s
+D s-stalib.adb		20210520051134 977290bf system.standard_library%b
+D s-stoele.ads		20210520051134 2dc34a04 system.storage_elements%s
+D s-stoele.adb		20210520051134 ed88f8fb system.storage_elements%b
+D s-stopoo.ads		20210520051134 e9fa2dd8 system.storage_pools%s
+D s-stratt.ads		20210520051134 7bdda3fa system.stream_attributes%s
+D s-traent.ads		20210520051134 26a8d361 system.traceback_entries%s
+D s-unstyp.ads		20210520051134 2b077493 system.unsigned_types%s
+D unchconv.ads		20210520051135 ca2f9e18 unchecked_conversion%s
+G a e
+G c Z s b [mouse_button_changed input_callback 21 14 none]
+G c Z s b [clear_all_keys input_callback 25 14 none]
+G c Z s b [is_key_down input_callback 26 13 none]
+G c Z s b [is_button_down input_callback 27 13 none]
+G c Z s b [joystick_connected input_callback 28 13 none]
+G c Z s b [key_changed input_callback 31 14 none]
+G c Z s b [key_name input_callback 37 13 none]
+G c Z s b [key_pressed input_callback 38 13 none]
+G c Z s b [last_key_down input_callback 39 13 none]
+G c Z s b [lock_all_keys input_callback 40 14 none]
+G c Z s b [set_key_pressed input_callback 41 14 none]
+G c Z s s [callback_windowDA input_callback 13 9 none]
+G c Z s s [callback_windowDF input_callback 13 9 none]
+G c Z s s [callback_windowIP input_callback 13 9 none]
+G c Z s s [key_stringIP input_callback 14 9 none]
+G c Z s s [key_stringDI input_callback 14 9 none]
+G c Z s s [key_stringDA input_callback 14 9 none]
+G c Z s s [key_stringDF input_callback 14 9 none]
+G c Z b b [Tkey_stateBIP input_callback 5 5 none]
+G c Z b b [Tbutton_stateBIP input_callback 6 5 none]
+G c Z b b [joystick_axes_stateIP input_callback 7 10 none]
+G c Z b b [joystick_stateIP input_callback 8 10 none]
+G c Z b b [character_arrayIP input_callback 9 10 none]
+G c Z b b [integer_arrayIP input_callback 10 10 none]
+G c Z b b [input_state_dataDI input_callback 12 10 none]
+G c Z b b [input_state_dataDA input_callback 12 10 none]
+G c Z b b [input_state_dataDF input_callback 12 10 none]
+G c Z b b [input_state_dataIP input_callback 12 10 none]
+G r c none [key_changed input_callback 31 14 none] [set_should_close glfw__windows 88 14 none]
+G r s window [callback_windowIP input_callback 13 9 none] [windowIP glfw__windows 133 9 none]
+X 1 ada.ads
+16K9*Ada 20e8 20|2r6 2r33
+X 5 a-finali.ads
+46U14*Initialize<28|44p14>
+47U14*Adjust<28|42p14>
+48U14*Finalize<28|43p14>
+X 7 a-string.ads
+16K13*Strings 35e16 20|2r10 2r37
+X 10 a-strunb.ads
+83K21*Unbounded 765e26 20|2w18 2r45
+88R9*Unbounded_String<5|43R9> 744e15 20|14r51 37r47 21|130r48
+104V13*To_Unbounded_String{88R9} 21|15s55
+X 14 glfw.ads
+6K9*Glfw 43e9 20|4w6 5r6 6r6 7r6 13r32 22r47 23r46 24r46 26r33 27r39 32r38
+. 33r38 34r38 35r38 39r34 21|3r9 6r33 23r42 49r47 50r47 51r47 52r13 79r40
+. 104r39 105r39 106r39 107r39 108r18 109r18 111r18
+X 15 glfw-input.ads
+4K14*Input 23e15 20|5r11 6r11 22r52 23r51 24r51 26r38 27r44 32r43 33r43 34r43
+. 35r43 39r39 21|3r14 6r38 23r47 49r52 50r52 51r52 52r18 79r45 104r44 105r44
+. 106r44 107r44 108r23 109r23 111r23
+5E9*Button_State 5e44 20|23r57 21|50r58
+5n26*Released{5E9} 21|61r23
+5n36*Pressed{5E9} 21|54r20
+X 16 glfw-input-keys.ads
+4K20*Keys 278e20 20|5w17 24r57 26r44 32r49 33r49 34r49 35r49 39r45 21|3r20
+. 51r58 104r50 105r50 106r50 107r50 108r29 109r29 111r29
+5E9*Action 5e43 20|34r54 21|106r55 109r34
+5n20*Release{5E9} 21|121r24
+5n29*Press{5E9} 21|114r21
+7E9*Key 126e22 20|26r49 32r54 39r50 21|5r30 16r42 89r34 104r55 108r34 144r35
+7n17*Unknown{7E9} 21|16r49
+58n17*Escape{7E9} 21|111r34
+128R9*Modifiers 133e14 20|24r62 35r54 21|51r63 107r55
+135I9*Scancode<23|35I9> 20|33r54 21|105r55
+X 17 glfw-input-mouse.ads
+4K20*Mouse 32e21 20|6w17 22r58 27r50 21|6r44 23r53 49r58 79r51
+6I9*Button<23|35I9> 20|22r64 27r56 21|6r50 23r59 49r64 79r57
+X 19 glfw-windows.ads
+12K14*Windows 139e17 20|7w11 13r37
+14R9*Window<5|43R9> 135e14 20|13r45
+30U14*Init
+35V13*Initialized{boolean}
+36U14*Destroy
+38U14*Show
+39U14*Hide
+41U14*Set_Title
+43U14*Get_OpenGL_Version
+46V13*Key_State{15|5E9}
+49V13*Mouse_Button_State{15|5E9}
+53U14*Set_Input_Toggle
+57V13*Get_Cursor_Mode{17|10E9}
+59U14*Set_Cursor_Mode
+62U14*Set_Raw_Mouse_Motion
+65U14*Get_Cursor_Pos
+67U14*Set_Cursor_Pos
+70U14*Get_Position
+72U14*Set_Position
+75U14*Get_Size
+77U14*Set_Size
+80U14*Get_Framebuffer_Size
+83V13*Visible{boolean}
+84V13*Iconified{boolean}
+85V13*Focused{boolean}
+87V13*Should_Close{boolean}
+88U14*Set_Should_Close 21|112s20
+95U14*Enable_Callback
+98U14*Disable_Callback
+102U14*Position_Changed
+104U14*Size_Changed
+106U14*Close_Requested
+107U14*Refresh
+108U14*Focus_Changed
+110U14*Iconification_Changed
+112U14*Framebuffer_Size_Changed
+118U14*Mouse_Position_Changed
+120U14*Mouse_Scrolled
+122U14*Mouse_Entered
+129U14*Character_Entered
+X 20 input_callback.ads
+9K9*Input_Callback 46l5 46e19 21|2b14 200l5 200t19
+13R9*Callback_Window<19|14R9> 5|46P14 47P14 48P14 19|30p14 35p13 36p14 38p14
+. 39p14 41p14 43p14 46p13 49p13 53p14 57p13 59p14 62p14 65p14 67p14 70p14
+. 72p14 75p14 77p14 80p14 83p13 84p13 85p13 87p13 88p14 95p14 98p14 102p14
+. 104p14 106p14 107p14 108p14 110p14 112p14 118p14 120p14 122p14 129p14 20|13e68
+. 21P14 21r63 31P14 31r54 21|48r63 103r55
+14A9*Key_String(10|88R9)<integer> 21|14r42
+16i4*Max_Keys{integer} 21|14r59
+18X4*Input_Callback_Exception
+21U14*Mouse_Button_Changed<19|114p14> 21^36 22>36 23>36 24>36 21|48b15 66l9
+. 66t29
+21p36 Object(13R9) 21|48b37
+22i36 Button{17|6I9} 21|49b37 55r47 56r42 58r44 59r49 62r38 63r40
+23e36 State{15|5E9} 21|50b37 54r12 61r15
+24r36 Mods{16|128R9} 21|51b37
+25U14*Clear_All_Keys 21|70b15 75l9 75t23
+26V13*Is_Key_Down{boolean} 26>26 21|89b14 92l9 92t20
+26e26 aKey{16|7E9} 21|89b27 91r39
+27V13*Is_Button_Down{boolean} 27>29 21|79b14 85l9 85t23
+27i29 aButton{17|6I9} 21|79b30 84r41
+28V13*Joystick_Connected{boolean} 21|96b14 99l9 99t27
+31U14*Key_Changed<19|124p14> 31^27 32>27 33>27 34>27 35>27 21|103b15 126l9
+. 126t20
+31p27 Object(13R9) 21|103b28 112r13
+32e27 Key{16|7E9} 21|104b28 111r12 115r45 116r40 118r42 119r46 122r36 123r38
+33i27 Scancode{16|135I9} 21|105b28
+34e27 Action{16|5E9} 21|106b28 114r12 121r15
+35r27 Mods{16|128R9} 21|107b28
+37V13*Key_Name{10|88R9} 37>23 21|130b14 133l9 133t17
+37i23 Index{integer} 21|130b24 132r39
+38V13*Key_Pressed{boolean} 21|137b14 140l9 140t20
+39V13*Last_Key_Down{16|7E9} 21|144b14 147l9 147t22
+40U14*Lock_All_Keys 21|151b15 158l9 158t22
+41U14*Set_Key_Pressed 41>31 21|162b15 165l9 165t24
+41b31 Pressed{boolean} 21|162b32 164r36
+X 21 input_callback.adb
+5A10 Key_State(boolean)<16|7E9> 18r42 19r42
+6A10 Button_State(boolean)<17|6I9> 21r42 22r42
+7A10 Joystick_Axes_State(float)<integer> 26r42
+8A10 Joystick_State(boolean)<integer> 30r42 33r42
+9A10 Character_Array(character)<integer> 32r42
+10A10 Integer_Array(integer)<integer> 35r42
+12R10 Input_State_Data 39e15 41r19
+14a9*Key_Names{20|14A9} 132r28
+16e9*Last_Key_Down{16|7E9} 119m29 146r28
+17b9*Key_Pressed{boolean} 117m29 139r28 164m21
+18a9*Keys_Down{5A10} 72r34 73m25 91r28 116m29 122m25 153r34 154r28
+19a9*Keys_Locked{5A10} 115r32 118m29 123m25 155m29
+20b9*Button_Pressed{boolean} 57m29
+21a9*Button_Down{6A10} 56m29 62m25 84r28
+22a9*Button_Locked{6A10} 55r32 58m29 63m25
+23i9*Last_Button_Down{17|6I9} 59m29
+25i9*Num_Connected_Joysticks{integer}
+26a9*Joystick_Axes{7A10}
+28i9*Num_Joy_Axes{integer}
+29i9*Num_Joy_Buttons{integer}
+30a9*Joystick_Axis_Locked{8A10}
+32a9*Joystick_Axis_Locked_Sign{9A10}
+33a9*Joystick_Buttons_Locked{8A10}
+35a9*Joystick_Buttons{10A10}
+37b9*Joystick_Connected{boolean} 98r28
+38b9*Mouse_Cursor_Hidden{boolean}
+41r5 Input_State{12R10} 55r20 56m17 57m17 58m17 59m17 62m13 63m13 72r22 73m13
+. 73r13 84r16 91r16 98r16 115r20 116m17 116r17 117m17 118m17 118r17 119m17
+. 122m13 122r13 123m13 123r13 132r16 139r16 146r16 153r22 154r16 155m17 155r17
+. 164m9
+72e13 index{16|7E9} 73r36
+153e13 index{16|7E9} 154r39 155r42
+X 23 i-c.ads
+35I9*int<integer>
+X 24 system.ads
+67M9*Address
+X 29 s-memory.ads
+53V13*Alloc{24|67M9} 103i<c,__gnat_malloc>22
+68U14*Free 104i<c,__gnat_free>22
+76V13*Realloc{24|67M9} 105i<c,__gnat_realloc>22
+X 37 s-stalib.adb
+89U14 Break_Start 90i<c,__gnat_break_start>22
+

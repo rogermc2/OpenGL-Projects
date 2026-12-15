@@ -1,0 +1,165 @@
+V "GNAT Lib v2021"
+A -gnatA
+A -gnat12
+A -fstack-check=specific
+A -gnato
+A -gnatVD
+A -gnatwa
+A -gnatwl
+A -gnatyN
+A -gnatyM100
+A -gnatya
+A -gnatyb
+A -gnatyc
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyk
+A -gnatyl
+A -gnatyp
+A -gnatyr
+A -gnatyt
+A -mmacosx-version-min=10.15.0
+A -mtune=core2
+A -fPIC
+P ZX
+
+RN
+RV NO_DIRECT_BOOLEAN_OPERATORS
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTIONS
+RV NO_FLOATING_POINT
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U quaternions%b		quaternions.adb		6ef05429 NE OO PK GE
+W ada%s			ada.ads			ada.ali
+W ada.numerics%s	a-numeri.ads		a-numeri.ali
+Z ada.numerics.aux_float%s  a-nuaufl.ads	a-nuaufl.ali
+Z ada.numerics.aux_generic_float%s
+Z ada.numerics.aux_long_float%s  a-nalofl.ads	a-nalofl.ali
+Z ada.numerics.aux_long_long_float%s  a-nallfl.ads  a-nallfl.ali
+Z ada.numerics.aux_short_float%s  a-nashfl.ads	a-nashfl.ali
+W ada.numerics.generic_elementary_functions%s
+
+U quaternions%s		quaternions.ads		a893d19f BN EB NE OO PK GE
+W gl%s			gl.adb			gl.ali
+W gl.types%s		gl-types.ads		gl-types.ali
+
+D ada.ads		20210520051131 76789da1 ada%s
+D a-numeri.ads		20210520051129 84bea7a3 ada.numerics%s
+D a-nuaufl.ads		20210520051129 020cac40 ada.numerics.aux_float%s
+D a-nagefl.ads		20210520051129 53f456a7 ada.numerics.aux_generic_float%s
+D a-naliop.ads		20210520051129 6b421e5f ada.numerics.aux_linker_options%s
+D a-nalofl.ads		20210520051129 6d8e51a4 ada.numerics.aux_long_float%s
+D a-nallfl.ads		20210520051129 6ccf65a3 ada.numerics.aux_long_long_float%s
+D a-nashfl.ads		20210520051129 b54ed4fb ada.numerics.aux_short_float%s
+D a-ngelfu.ads		20210520051129 e6ec3af5 ada.numerics.generic_elementary_functions%s
+D a-ngelfu.adb		20210520051129 2940142d ada.numerics.generic_elementary_functions%b
+D a-unccon.ads		20210520051130 0e9b276f ada.unchecked_conversion%s
+D gl.ads		20220223093014 b5cd5543 gl%s
+D gl-algebra.ads	20220223093014 41bc17e5 gl.algebra%s
+D gl-matrices.ads	20220223093014 7eb1e31d gl.matrices%s
+D gl-types.ads		20220223093014 0a16d3b3 gl.types%s
+D gl-vectors.ads	20220223093014 236bf575 gl.vectors%s
+D interfac.ads		20210520051132 edec285f interfaces%s
+D i-c.ads		20210520051132 d9beded9 interfaces.c%s
+D i-cpoint.ads		20210520051132 ee8a93ec interfaces.c.pointers%s
+D quaternions.ads	20190318064434 a285022c quaternions%s
+D quaternions.adb	20220223234246 2a996cf0 quaternions%b
+D system.ads		20210520051135 5e074051 system%s
+D s-exctab.ads		20210520051132 54135002 system.exception_table%s
+D s-parame.ads		20210520051134 4752c4cb system.parameters%s
+D s-stalib.ads		20210520051134 472fbca8 system.standard_library%s
+G a e
+G c Z s b [quaternions standard 7 9 none]
+X 1 ada.ads
+16K9*Ada 20e8 21|2r6 6r10
+X 2 a-numeri.ads
+16K13*Numerics 35e17 21|2r10 6r14
+X 9 a-ngelfu.ads
+39k22*Generic_Elementary_Functions 207e46 21|2w19 6r23
+52V13 Sqrt 21|11s14[5] 85s15[5]
+X 12 gl.ads
+6K9*GL 46e7 20|2r6 22r45 23r25 21|59r45 60r11 66r25 67r11
+25n31*X{25E9} 21|61r49 68r48
+25n34*Y{25E9} 21|61r67 68r65
+25n37*Z{25E9} 21|61r85 68r82
+X 13 gl-algebra.ads
+10+9 Element_Type
+12V19 "+"{10+9} 14|7i19 16|7i19
+13V19 "-"{10+9} 14|8i19 16|8i19
+14V19 "-"{10+9} 14|9i19 16|9i19
+15V19 "*"{10+9} 14|10i19 16|10i19
+16V19 "/"{10+9} 16|11i19
+33A9*Vector3<16|15A9[27[15|105]]>(16|6F9[27[15|105]])<12|25E9> 20|22r62[15|105]
+. 23r42[15|105] 21|59r62[15|105] 66r42[15|105]
+X 15 gl-types.ads
+8K12*Types 180e13 20|2w9 22r48 23r28 21|59r48 66r28
+31F9*Single<18|71F9>
+105K12*Singles[13|18] 20|22r54 23r34 21|59r54 66r34
+X 16 gl-vectors.ads
+15A9*Vector(15|31F9)<12|25E9>
+X 18 i-c.ads
+71F9*C_float<float>
+X 20 quaternions.ads
+5F9 Real 11r20 14r46 19r45 20r25 21|6r53 9r46 38r45 45r25 61r36 61r54 61r72
+. 68r36 68r53 68r70 75r14 76r9 77r9 78r9 82r21
+7k9*Quaternions 5z9 27l5 27e16 21|4b14 95l5 95t16
+10R9*Quaternion 12e14 14r27 15r26 15r45 16r25 16r44 17r32 17r51 18r32 18r51
+. 19r25 19r58 20r39 20r58 21r32 21r51 22r25 22r78 23r59 23r78 24r27 25r32
+. 25r51 21|9r27 14r26 14r45 19r25 19r44 24r32 24r51 31r32 31r51 38r25 38r58
+. 45r39 45r58 50r32 50r51 59r25 59r78 61r21 66r59 66r78 68r21 73r27 81r32
+. 81r51 83r21
+11*7 A{5F9} 21|11r25 16m15 16r25 21m15 21r26 27m10 27r20 27r30 34m10 34r20
+. 34r30 41m10 41r20 53m10 53r20 53r30 54r20 54r49 55r20 55r68 56r20 56r87
+. 75r31 85r26 85r35 87m10 87r20
+11*10 B{5F9} 21|11r39 16m28 16r39 21m29 21r40 27m33 27r43 27r53 34m33 34r43
+. 34r53 41m31 41r41 53r39 53r49 54m10 54r30 54r39 55r39 55r87 56r39 56r68
+. 76r26 85r44 85r53 88m10 88r20
+11*13 C{5F9} 21|11r53 16m42 16r53 21m43 21r54 28m10 28r20 28r30 35m10 35r20
+. 35r30 42m10 42r20 53r58 53r68 54r58 54r87 55m10 55r30 55r58 56r49 56r58
+. 77r26 86r28 86r37 89m10 89r20
+11*16 D{5F9} 21|11r67 16m56 16r67 21m57 21r68 28m33 28r43 28r53 35m33 35r43
+. 35r53 42m31 42r41 53r77 53r87 54r68 54r77 55r49 55r77 56m10 56r30 56r77
+. 78r26 86r46 86r55 90m10 90r20
+14V14*"abs"{5F9} 14>20 21|9b14 12l9 12t13
+14r20 Left{10R9} 21|9b20 11r20 11r34 11r48 11r62
+15V13*Conj{10R9} 15>19 21|14b13 17l8 17t12
+15r19 Left{10R9} 21|14b19 16r20 16r34 16r48 16r62
+16V14*"-"{10R9} 16>18 21|19b14 22l9 22t11
+16r18 Left{10R9} 21|19b18 21r21 21r35 21r49 21r63
+17V14*"+"{10R9} 17>18 17>24 21|24b14 29l9 29t11
+17r18 Left{10R9} 21|24b18 27r15 27r38 28r15 28r38
+17r24 Right{10R9} 21|24b24 27r24 27r47 28r24 28r47
+18V14*"-"{10R9} 18>18 18>24 21|31b14 36l9 36t11
+18r18 Left{10R9} 21|31b18 34r15 34r38 35r15 35r38
+18r24 Right{10R9} 21|31b24 34r24 34r47 35r24 35r47
+19V14*"*"{10R9} 19>18 19>37 21|38b14 43l9 43t11 47s20
+19r18 Left{10R9} 21|38b18 41r15 41r36 42r15 42r36
+19*37 Right{5F9} 21|38b37 41r24 41r45 42r24 42r45
+20V14*"*"{10R9} 20>18 20>31 21|45b14 48l9 48t11
+20*18 Left{5F9} 21|45b18 47r22
+20r31 Right{10R9} 21|45b31 47r14
+21V14*"*"{10R9} 21>18 21>24 21|50b14 57l9 57t11 63s19 70s17
+21r18 Left{10R9} 21|50b18 53r15 53r34 53r53 53r72 54r15 54r34 54r53 54r72
+. 55r15 55r34 55r53 55r72 56r15 56r34 56r53 56r72
+21r24 Right{10R9} 21|50b24 53r24 53r43 53r62 53r81 54r24 54r43 54r62 54r81
+. 55r24 55r43 55r62 55r81 56r24 56r43 56r62 56r81
+22V14*"*"{10R9} 22>18 22>37 21|59b14 64l9 64t11
+22r18 Left{10R9} 21|59b18 63r14
+22a37 Right{13|33A9[15|105]} 21|59b37 61r42 61r60 61r78
+23V14*"*"{10R9} 23>18 23>51 21|66b14 71l9 71t11
+23a18 Left{13|33A9[15|105]} 21|66b18 68r42 68r59 68r76
+23r51 Right{10R9} 21|66b51 70r19
+24V13*Image{string} 24>20 21|73b13 79l8 79t13
+24r20 Left{10R9} 21|73b20 75r26 76r21 77r21 78r21
+25V13*Normalized{10R9} 25>25 21|81b13 93l8 93t18
+25r25 Left{10R9} 21|81b25 85r21 85r30 85r39 85r48 86r23 86r32 86r41 86r50
+. 87r15 88r15 89r15 90r15
+X 21 quaternions.adb
+5K12 Elementary_Functions[9|39] 7r8
+61r7 Q4{20|10R9} 63r21
+68r7 Q4{20|10R9} 70r14
+82*7 Norm{20|5F9} 85m7 87r24 88r24 89r24 90r24
+83r7 NQ{20|10R9} 87m7 88m7 89m7 90m7 92r14
+

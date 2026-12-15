@@ -1,0 +1,14 @@
+20200629052311
+-c
+-x
+ada
+-gnatA
+-gnat12
+-gnatwa
+-gnatwl
+-gnatwe
+-fstack-check
+-gnaty3abcefhiklmNprt
+-E
+-g
+-O0

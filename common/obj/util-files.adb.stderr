@@ -1,0 +1,10 @@
+util-files.adb:25:06: file "util.ads" not found
+util-files.ads:19:06: file "util.ads" not found
+util-files.ads:19:06: "Util.Files (body)" depends on "Util.Files (spec)"
+util-files.ads:19:06: "Util.Files (spec)" depends on "Util (spec)"
+util-files.ads:20:06: file "util.ads" not found
+util-files.ads:20:06: "Util.Files (body)" depends on "Util.Files (spec)"
+util-files.ads:20:06: "Util.Files (spec)" depends on "Util (spec)"
+util-files.ads:21:13: file "util.ads" not found
+util-files.ads:21:13: "Util.Files (body)" depends on "Util.Files (spec)"
+util-files.ads:21:13: "Util.Files (spec)" depends on "Util (spec)"

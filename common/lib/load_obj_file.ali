@@ -1,0 +1,705 @@
+V "GNAT Lib v2021"
+A -gnatA
+A -gnat12
+A -fstack-check=specific
+A -gnato
+A -gnatVD
+A -gnatwa
+A -gnatwl
+A -gnatyN
+A -gnatyM100
+A -gnatya
+A -gnatyb
+A -gnatyc
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyk
+A -gnatyl
+A -gnatyp
+A -gnatyr
+A -gnatyt
+A -mmacosx-version-min=10.15.0
+A -mtune=core2
+A -fPIC
+P SS ZX
+
+RN
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTION_PROPAGATION
+RV NO_EXCEPTIONS
+RV NO_FLOATING_POINT
+RV NO_IO
+RV NO_NESTED_FINALIZATION
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_ELABORATION_CODE
+
+U load_obj_file%b	load_obj_file.adb	4253153a NE OO PK
+W ada%s			ada.ads			ada.ali
+Z ada.exceptions%s	a-except.adb		a-except.ali
+W ada.float_text_io%s	a-flteio.ads		a-flteio.ali
+W ada.integer_text_io%s	a-inteio.ads		a-inteio.ali
+W ada.io_exceptions%s	a-ioexce.ads		a-ioexce.ali
+W ada.strings%s		a-string.ads		a-string.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada.strings.unbounded%s  a-strunb.adb		a-strunb.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+W ada.text_io.unbounded_io%s  a-tiunio.ads	a-tiunio.ali
+Z system.concat_3%s	s-conca3.adb		s-conca3.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.standard_library%s  s-stalib.adb	s-stalib.ali
+
+U load_obj_file%s	load_obj_file.ads	af238cb3 EE OO PF PK
+W ada%s			ada.ads			ada.ali
+W ada.containers%s	a-contai.ads		a-contai.ali
+Z ada.containers.generic_array_sort%s
+Z ada.containers.helpers%s  a-conhel.adb	a-conhel.ali
+W ada.containers.vectors%s
+Z ada.exceptions%s	a-except.adb		a-except.ali
+Z ada.finalization%s	a-finali.ads		a-finali.ali
+Z ada.iterator_interfaces%s
+Z ada.streams%s		a-stream.adb		a-stream.ali
+W ada.strings%s		a-string.ads		a-string.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+Z ada.tags%s		a-tags.adb		a-tags.ali
+Z ada.unchecked_deallocation%s
+W gl%s			gl.adb			gl.ali
+W gl.types%s		gl-types.ads		gl-types.ali
+Z system%s		system.ads		system.ali
+Z system.finalization_masters%s  s-finmas.adb	s-finmas.ali
+Z system.img_flt%s	s-imgflt.ads		s-imgflt.ali
+Z system.put_images%s	s-putima.adb		s-putima.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.standard_library%s  s-stalib.adb	s-stalib.ali
+Z system.storage_elements%s  s-stoele.adb	s-stoele.ali
+Z system.storage_pools%s  s-stopoo.adb		s-stopoo.ali
+Z system.storage_pools.subpools%s  s-stposu.adb	s-stposu.ali
+Z system.stream_attributes%s  s-stratt.adb	s-stratt.ali
+Z system.wch_stw%s	s-wchstw.adb		s-wchstw.ali
+
+D ada.ads		20210520051131 76789da1 ada%s
+D a-charac.ads		20210520051128 2d3ec45b ada.characters%s
+D a-chlat1.ads		20210520051128 66457d31 ada.characters.latin_1%s
+D a-contai.ads		20210520051128 61e5e089 ada.containers%s
+D a-cgarso.ads		20210520051128 9129bfa8 ada.containers.generic_array_sort%s
+D a-conhel.ads		20210520051128 20298884 ada.containers.helpers%s
+D a-conhel.adb		20210520051128 fe7a6827 ada.containers.helpers%b
+D a-convec.ads		20210520051128 5d39d84a ada.containers.vectors%s
+D a-convec.adb		20210520051128 8dbd1ef5 ada.containers.vectors%b
+D a-except.ads		20210520051128 946f3014 ada.exceptions%s
+D a-finali.ads		20210520051128 bf4f806b ada.finalization%s
+D a-flteio.ads		20210520051128 e18a47a0 ada.float_text_io%s
+D a-inteio.ads		20210520051128 f64b89a4 ada.integer_text_io%s
+D a-ioexce.ads		20210520051128 e4a01f64 ada.io_exceptions%s
+D a-iteint.ads		20210520051128 49a8bee2 ada.iterator_interfaces%s
+D a-stream.ads		20210520051129 119b8fb3 ada.streams%s
+D a-string.ads		20210520051129 90ac6797 ada.strings%s
+D a-strmap.ads		20210520051129 5a88892a ada.strings.maps%s
+D a-sttebu.ads		20210520051129 18209c64 ada.strings.text_buffers%s
+D a-strunb.ads		20210520051129 03325227 ada.strings.unbounded%s
+D a-suteio.ads		20210520051130 26d8e9aa ada.strings.unbounded.text_io%s
+D a-stuten.ads		20210520051129 808c40ad ada.strings.utf_encoding%s
+D a-tags.ads		20210520051130 9eaa38c6 ada.tags%s
+D a-textio.ads		20210520051130 aef4d56d ada.text_io%s
+D a-tiflio.ads		20210520051130 fcca4daa ada.text_io.float_io%s
+D a-tiinio.ads		20210520051130 390edddb ada.text_io.integer_io%s
+D a-tiunio.ads		20210520051130 759c6b0c ada.text_io.unbounded_io%s
+D a-unccon.ads		20210520051130 0e9b276f ada.unchecked_conversion%s
+D a-uncdea.ads		20210520051130 c3a8ac65 ada.unchecked_deallocation%s
+D gl.ads		20220223093014 b5cd5543 gl%s
+D gl-algebra.ads	20220223093014 41bc17e5 gl.algebra%s
+D gl-matrices.ads	20220223093014 7eb1e31d gl.matrices%s
+D gl-types.ads		20220223093014 0a16d3b3 gl.types%s
+D gl-vectors.ads	20220223093014 236bf575 gl.vectors%s
+D interfac.ads		20210520051132 edec285f interfaces%s
+D i-c.ads		20210520051132 d9beded9 interfaces.c%s
+D i-cpoint.ads		20210520051132 ee8a93ec interfaces.c.pointers%s
+D i-cstrea.ads		20210520051132 e53d8b8e interfaces.c_streams%s
+D load_obj_file.ads	20220223234246 f80c874a load_obj_file%s
+D load_obj_file.adb	20220223234246 9164af56 load_obj_file%b
+D system.ads		20210520051135 5e074051 system%s
+D s-atocou.ads		20210520051132 b45c2d8d system.atomic_counters%s
+D s-atocou.adb		20210520051132 b65612c0 system.atomic_counters%b
+D s-conca3.ads		20210520051132 0b705ca5 system.concat_3%s
+D s-crtl.ads		20210520051132 0ebbdb71 system.crtl%s
+D s-exctab.ads		20210520051132 54135002 system.exception_table%s
+D s-ficobl.ads		20210520051132 078245e4 system.file_control_block%s
+D s-finmas.ads		20210520051132 1ab4dba8 system.finalization_masters%s
+D s-finroo.ads		20210520051132 4ff27390 system.finalization_root%s
+D s-imager.ads		20210520051133 500b11a9 system.image_r%s
+D s-imageu.ads		20210520051133 525c30c6 system.image_u%s
+D s-imgflt.ads		20210520051133 78689de8 system.img_flt%s
+D s-imguns.ads		20210520051133 0e4da2ac system.img_uns%s
+D s-memory.ads		20210520051133 597d6634 system.memory%s
+D s-parame.ads		20210520051134 4752c4cb system.parameters%s
+D s-powflt.ads		20210520051134 46f7a1b9 system.powten_flt%s
+D s-putima.ads		20210520051134 4e095881 system.put_images%s
+D s-secsta.ads		20210520051134 9b3ab94b system.secondary_stack%s
+D s-soflin.ads		20210520051134 a7318a92 system.soft_links%s
+D s-stache.ads		20210520051134 a37c21ec system.stack_checking%s
+D s-stalib.ads		20210520051134 472fbca8 system.standard_library%s
+D s-stalib.adb		20210520051134 977290bf system.standard_library%b
+D s-stoele.ads		20210520051134 2dc34a04 system.storage_elements%s
+D s-stoele.adb		20210520051134 ed88f8fb system.storage_elements%b
+D s-stopoo.ads		20210520051134 e9fa2dd8 system.storage_pools%s
+D s-stposu.ads		20210520051134 e251976f system.storage_pools.subpools%s
+D s-stratt.ads		20210520051134 7bdda3fa system.stream_attributes%s
+D s-traent.ads		20210520051134 26a8d361 system.traceback_entries%s
+D s-unstyp.ads		20210520051134 2b077493 system.unsigned_types%s
+D s-wchcon.ads		20210520051135 1b7d22d2 system.wch_con%s
+D s-wchstw.ads		20210520051135 2d112c01 system.wch_stw%s
+D unchconv.ads		20210520051135 ca2f9e18 unchecked_conversion%s
+G a e
+G c Z s s [has_element load_obj_file__obj_index_package 115 13 9_5]
+G c Z s s [empty load_obj_file__obj_index_package 125 13 9_5]
+G c Z s s [Oeq load_obj_file__obj_index_package 127 24 9_5]
+G c Z s s [to_vector load_obj_file__obj_index_package 136 13 9_5]
+G c Z s s [to_vector load_obj_file__obj_index_package 139 13 9_5]
+G c Z s s [Oconcat load_obj_file__obj_index_package 145 13 9_5]
+G c Z s s [Oconcat load_obj_file__obj_index_package 149 13 9_5]
+G c Z s s [Oconcat load_obj_file__obj_index_package 153 13 9_5]
+G c Z s s [Oconcat load_obj_file__obj_index_package 157 13 9_5]
+G c Z s s [capacity load_obj_file__obj_index_package 161 13 9_5]
+G c Z s s [reserve_capacity load_obj_file__obj_index_package 164 14 9_5]
+G c Z s s [length load_obj_file__obj_index_package 175 13 9_5]
+G c Z s s [set_length load_obj_file__obj_index_package 178 14 9_5]
+G c Z s s [is_empty load_obj_file__obj_index_package 187 13 9_5]
+G c Z s s [clear load_obj_file__obj_index_package 190 14 9_5]
+G c Z s s [to_cursor load_obj_file__obj_index_package 194 13 9_5]
+G c Z s s [to_index load_obj_file__obj_index_package 201 13 9_5]
+G c Z s s [element load_obj_file__obj_index_package 206 13 9_5]
+G c Z s s [element load_obj_file__obj_index_package 213 13 9_5]
+G c Z s s [replace_element load_obj_file__obj_index_package 217 14 9_5]
+G c Z s s [replace_element load_obj_file__obj_index_package 228 14 9_5]
+G c Z s s [query_element load_obj_file__obj_index_package 239 14 9_5]
+G c Z s s [query_element load_obj_file__obj_index_package 250 14 9_5]
+G c Z s s [update_element load_obj_file__obj_index_package 259 14 9_5]
+G c Z s s [update_element load_obj_file__obj_index_package 276 14 9_5]
+G c Z s s [constant_reference load_obj_file__obj_index_package 303 13 9_5]
+G c Z s s [reference load_obj_file__obj_index_package 308 13 9_5]
+G c Z s s [constant_reference load_obj_file__obj_index_package 313 13 9_5]
+G c Z s s [reference load_obj_file__obj_index_package 318 13 9_5]
+G c Z s s [assign load_obj_file__obj_index_package 323 14 9_5]
+G c Z s s [copy load_obj_file__obj_index_package 325 13 9_5]
+G c Z s s [move load_obj_file__obj_index_package 327 14 9_5]
+G c Z s s [new_vector load_obj_file__obj_index_package 333 13 9_5]
+G c Z s s [insert_vector load_obj_file__obj_index_package 337 14 9_5]
+G c Z s s [insert_vector load_obj_file__obj_index_package 361 14 9_5]
+G c Z s s [insert_vector load_obj_file__obj_index_package 378 14 9_5]
+G c Z s s [insert load_obj_file__obj_index_package 396 14 9_5]
+G c Z s s [insert load_obj_file__obj_index_package 404 14 9_5]
+G c Z s s [insert load_obj_file__obj_index_package 412 14 9_5]
+G c Z s s [insert load_obj_file__obj_index_package 421 14 9_5]
+G c Z s s [insert load_obj_file__obj_index_package 438 14 9_5]
+G c Z s s [prepend_vector load_obj_file__obj_index_package 449 14 9_5]
+G c Z s s [prepend load_obj_file__obj_index_package 459 14 9_5]
+G c Z s s [append_vector load_obj_file__obj_index_package 466 14 9_5]
+G c Z s s [append load_obj_file__obj_index_package 476 14 9_5]
+G c Z s s [append load_obj_file__obj_index_package 483 14 9_5]
+G c Z s s [insert_space load_obj_file__obj_index_package 486 14 9_5]
+G c Z s s [insert_space load_obj_file__obj_index_package 503 14 9_5]
+G c Z s s [delete load_obj_file__obj_index_package 514 14 9_5]
+G c Z s s [delete load_obj_file__obj_index_package 524 14 9_5]
+G c Z s s [delete_first load_obj_file__obj_index_package 533 14 9_5]
+G c Z s s [delete_last load_obj_file__obj_index_package 538 14 9_5]
+G c Z s s [reverse_elements load_obj_file__obj_index_package 546 14 9_5]
+G c Z s s [swap load_obj_file__obj_index_package 549 14 9_5]
+G c Z s s [swap load_obj_file__obj_index_package 554 14 9_5]
+G c Z s s [first_index load_obj_file__obj_index_package 560 13 9_5]
+G c Z s s [first load_obj_file__obj_index_package 563 13 9_5]
+G c Z s s [first_element load_obj_file__obj_index_package 567 13 9_5]
+G c Z s s [last_index load_obj_file__obj_index_package 570 13 9_5]
+G c Z s s [last load_obj_file__obj_index_package 574 13 9_5]
+G c Z s s [last_element load_obj_file__obj_index_package 578 13 9_5]
+G c Z s s [next load_obj_file__obj_index_package 581 13 9_5]
+G c Z s s [next load_obj_file__obj_index_package 587 14 9_5]
+G c Z s s [previous load_obj_file__obj_index_package 590 13 9_5]
+G c Z s s [previous load_obj_file__obj_index_package 596 14 9_5]
+G c Z s s [find_index load_obj_file__obj_index_package 599 13 9_5]
+G c Z s s [find load_obj_file__obj_index_package 609 13 9_5]
+G c Z s s [reverse_find_index load_obj_file__obj_index_package 623 13 9_5]
+G c Z s s [reverse_find load_obj_file__obj_index_package 635 13 9_5]
+G c Z s s [contains load_obj_file__obj_index_package 649 13 9_5]
+G c Z s s [iterate load_obj_file__obj_index_package 654 14 9_5]
+G c Z s s [reverse_iterate load_obj_file__obj_index_package 662 14 9_5]
+G c Z s s [iterate load_obj_file__obj_index_package 669 13 9_5]
+G c Z s s [iterate load_obj_file__obj_index_package 672 13 9_5]
+G c Z s s [adjust load_obj_file__obj_index_package__implementation 90 28 726_4_9_5]
+G c Z s s [finalize load_obj_file__obj_index_package__implementation 93 28 726_4_9_5]
+G c Z s s [zero_counts load_obj_file__obj_index_package__implementation 96 17 726_4_9_5]
+G c Z s s [busy load_obj_file__obj_index_package__implementation 100 17 726_4_9_5]
+G c Z s s [unbusy load_obj_file__obj_index_package__implementation 104 17 726_4_9_5]
+G c Z s s [lock load_obj_file__obj_index_package__implementation 108 17 726_4_9_5]
+G c Z s s [unlock load_obj_file__obj_index_package__implementation 112 17 726_4_9_5]
+G c Z s s [tc_check load_obj_file__obj_index_package__implementation 116 17 726_4_9_5]
+G c Z s s [te_check load_obj_file__obj_index_package__implementation 120 17 726_4_9_5]
+G c Z s s [initialize load_obj_file__obj_index_package__implementation 139 28 726_4_9_5]
+G c Z s s [finalize load_obj_file__obj_index_package__implementation 140 28 726_4_9_5]
+G c Z s s [initialize load_obj_file__obj_index_package__implementation 145 28 726_4_9_5]
+G c Z s s [finalize load_obj_file__obj_index_package__implementation 146 28 726_4_9_5]
+G c Z s s [reference_control_typeDA load_obj_file__obj_index_package__implementation 84 12 726_4_9_5]
+G c Z s s [reference_control_typeDF load_obj_file__obj_index_package__implementation 84 12 726_4_9_5]
+G c Z s s [reference_control_typeIP load_obj_file__obj_index_package__implementation 84 12 726_4_9_5]
+G c Z s s [with_busyDF load_obj_file__obj_index_package__implementation 136 12 726_4_9_5]
+G c Z s s [with_busyIP load_obj_file__obj_index_package__implementation 136 12 726_4_9_5]
+G c Z s s [with_lockDF load_obj_file__obj_index_package__implementation 142 12 726_4_9_5]
+G c Z s s [with_lockIP load_obj_file__obj_index_package__implementation 142 12 726_4_9_5]
+G c Z s s [put_image load_obj_file__obj_index_package 747 14 9_5]
+G c Z s s [adjust load_obj_file__obj_index_package 750 25 9_5]
+G c Z s s [finalize load_obj_file__obj_index_package 751 25 9_5]
+G c Z s s [write load_obj_file__obj_index_package 753 14 9_5]
+G c Z s s [read load_obj_file__obj_index_package 759 14 9_5]
+G c Z s s [read load_obj_file__obj_index_package 773 14 9_5]
+G c Z s s [write load_obj_file__obj_index_package 779 14 9_5]
+G c Z s s [write load_obj_file__obj_index_package 798 14 9_5]
+G c Z s s [read load_obj_file__obj_index_package 804 14 9_5]
+G c Z s s [write load_obj_file__obj_index_package 820 14 9_5]
+G c Z s s [read load_obj_file__obj_index_package 826 14 9_5]
+G c Z s s [pseudo_reference load_obj_file__obj_index_package 837 13 9_5]
+G c Z s s [get_element_access load_obj_file__obj_index_package 846 13 9_5]
+G c Z s s [cursorIP load_obj_file__obj_index_package 768 9 9_5]
+G c Z s s [vectorDA load_obj_file__obj_index_package 741 9 9_5]
+G c Z s s [vectorDF load_obj_file__obj_index_package 741 9 9_5]
+G c Z s s [vectorIP load_obj_file__obj_index_package 741 9 9_5]
+G c Z s s [constant_reference_typeDI load_obj_file__obj_index_package 788 9 9_5]
+G c Z s s [constant_reference_typeDA load_obj_file__obj_index_package 788 9 9_5]
+G c Z s s [constant_reference_typeDF load_obj_file__obj_index_package 788 9 9_5]
+G c Z s s [constant_reference_typeIP load_obj_file__obj_index_package 788 9 9_5]
+G c Z s s [reference_typeDI load_obj_file__obj_index_package 810 9 9_5]
+G c Z s s [reference_typeDA load_obj_file__obj_index_package 810 9 9_5]
+G c Z s s [reference_typeDF load_obj_file__obj_index_package 810 9 9_5]
+G c Z s s [reference_typeIP load_obj_file__obj_index_package 810 9 9_5]
+G c Z s s [finalize load_obj_file__obj_index_package 862 25 9_5]
+G c Z s s [first load_obj_file__obj_index_package 864 24 9_5]
+G c Z s s [last load_obj_file__obj_index_package 865 24 9_5]
+G c Z s s [next load_obj_file__obj_index_package 867 24 9_5]
+G c Z s s [previous load_obj_file__obj_index_package 871 24 9_5]
+G c Z s s [elements_arrayIP load_obj_file__obj_index_package 729 9 9_5]
+G c Z s s [elements_typeIP load_obj_file__obj_index_package 732 9 9_5]
+G c Z s s [iteratorDF load_obj_file__obj_index_package 854 9 9_5]
+G c Z s s [iteratorIP load_obj_file__obj_index_package 854 9 9_5]
+G c Z s s [free load_obj_file__obj_index_package 44 14 9_5]
+G c Z s s [append_slow_path load_obj_file__obj_index_package 47 14 9_5]
+G c Z s s [has_element load_obj_file__obj_array2_package 115 13 13_5]
+G c Z s s [empty load_obj_file__obj_array2_package 125 13 13_5]
+G c Z s s [Oeq load_obj_file__obj_array2_package 127 24 13_5]
+G c Z s s [to_vector load_obj_file__obj_array2_package 136 13 13_5]
+G c Z s s [to_vector load_obj_file__obj_array2_package 139 13 13_5]
+G c Z s s [Oconcat load_obj_file__obj_array2_package 145 13 13_5]
+G c Z s s [Oconcat load_obj_file__obj_array2_package 149 13 13_5]
+G c Z s s [Oconcat load_obj_file__obj_array2_package 153 13 13_5]
+G c Z s s [Oconcat load_obj_file__obj_array2_package 157 13 13_5]
+G c Z s s [capacity load_obj_file__obj_array2_package 161 13 13_5]
+G c Z s s [reserve_capacity load_obj_file__obj_array2_package 164 14 13_5]
+G c Z s s [length load_obj_file__obj_array2_package 175 13 13_5]
+G c Z s s [set_length load_obj_file__obj_array2_package 178 14 13_5]
+G c Z s s [is_empty load_obj_file__obj_array2_package 187 13 13_5]
+G c Z s s [clear load_obj_file__obj_array2_package 190 14 13_5]
+G c Z s s [to_cursor load_obj_file__obj_array2_package 194 13 13_5]
+G c Z s s [to_index load_obj_file__obj_array2_package 201 13 13_5]
+G c Z s s [element load_obj_file__obj_array2_package 206 13 13_5]
+G c Z s s [element load_obj_file__obj_array2_package 213 13 13_5]
+G c Z s s [replace_element load_obj_file__obj_array2_package 217 14 13_5]
+G c Z s s [replace_element load_obj_file__obj_array2_package 228 14 13_5]
+G c Z s s [query_element load_obj_file__obj_array2_package 239 14 13_5]
+G c Z s s [query_element load_obj_file__obj_array2_package 250 14 13_5]
+G c Z s s [update_element load_obj_file__obj_array2_package 259 14 13_5]
+G c Z s s [update_element load_obj_file__obj_array2_package 276 14 13_5]
+G c Z s s [constant_reference load_obj_file__obj_array2_package 303 13 13_5]
+G c Z s s [reference load_obj_file__obj_array2_package 308 13 13_5]
+G c Z s s [constant_reference load_obj_file__obj_array2_package 313 13 13_5]
+G c Z s s [reference load_obj_file__obj_array2_package 318 13 13_5]
+G c Z s s [assign load_obj_file__obj_array2_package 323 14 13_5]
+G c Z s s [copy load_obj_file__obj_array2_package 325 13 13_5]
+G c Z s s [move load_obj_file__obj_array2_package 327 14 13_5]
+G c Z s s [new_vector load_obj_file__obj_array2_package 333 13 13_5]
+G c Z s s [insert_vector load_obj_file__obj_array2_package 337 14 13_5]
+G c Z s s [insert_vector load_obj_file__obj_array2_package 361 14 13_5]
+G c Z s s [insert_vector load_obj_file__obj_array2_package 378 14 13_5]
+G c Z s s [insert load_obj_file__obj_array2_package 396 14 13_5]
+G c Z s s [insert load_obj_file__obj_array2_package 404 14 13_5]
+G c Z s s [insert load_obj_file__obj_array2_package 412 14 13_5]
+G c Z s s [insert load_obj_file__obj_array2_package 421 14 13_5]
+G c Z s s [insert load_obj_file__obj_array2_package 438 14 13_5]
+G c Z s s [prepend_vector load_obj_file__obj_array2_package 449 14 13_5]
+G c Z s s [prepend load_obj_file__obj_array2_package 459 14 13_5]
+G c Z s s [append_vector load_obj_file__obj_array2_package 466 14 13_5]
+G c Z s s [append load_obj_file__obj_array2_package 476 14 13_5]
+G c Z s s [append load_obj_file__obj_array2_package 483 14 13_5]
+G c Z s s [insert_space load_obj_file__obj_array2_package 486 14 13_5]
+G c Z s s [insert_space load_obj_file__obj_array2_package 503 14 13_5]
+G c Z s s [delete load_obj_file__obj_array2_package 514 14 13_5]
+G c Z s s [delete load_obj_file__obj_array2_package 524 14 13_5]
+G c Z s s [delete_first load_obj_file__obj_array2_package 533 14 13_5]
+G c Z s s [delete_last load_obj_file__obj_array2_package 538 14 13_5]
+G c Z s s [reverse_elements load_obj_file__obj_array2_package 546 14 13_5]
+G c Z s s [swap load_obj_file__obj_array2_package 549 14 13_5]
+G c Z s s [swap load_obj_file__obj_array2_package 554 14 13_5]
+G c Z s s [first_index load_obj_file__obj_array2_package 560 13 13_5]
+G c Z s s [first load_obj_file__obj_array2_package 563 13 13_5]
+G c Z s s [first_element load_obj_file__obj_array2_package 567 13 13_5]
+G c Z s s [last_index load_obj_file__obj_array2_package 570 13 13_5]
+G c Z s s [last load_obj_file__obj_array2_package 574 13 13_5]
+G c Z s s [last_element load_obj_file__obj_array2_package 578 13 13_5]
+G c Z s s [next load_obj_file__obj_array2_package 581 13 13_5]
+G c Z s s [next load_obj_file__obj_array2_package 587 14 13_5]
+G c Z s s [previous load_obj_file__obj_array2_package 590 13 13_5]
+G c Z s s [previous load_obj_file__obj_array2_package 596 14 13_5]
+G c Z s s [find_index load_obj_file__obj_array2_package 599 13 13_5]
+G c Z s s [find load_obj_file__obj_array2_package 609 13 13_5]
+G c Z s s [reverse_find_index load_obj_file__obj_array2_package 623 13 13_5]
+G c Z s s [reverse_find load_obj_file__obj_array2_package 635 13 13_5]
+G c Z s s [contains load_obj_file__obj_array2_package 649 13 13_5]
+G c Z s s [iterate load_obj_file__obj_array2_package 654 14 13_5]
+G c Z s s [reverse_iterate load_obj_file__obj_array2_package 662 14 13_5]
+G c Z s s [iterate load_obj_file__obj_array2_package 669 13 13_5]
+G c Z s s [iterate load_obj_file__obj_array2_package 672 13 13_5]
+G c Z s s [adjust load_obj_file__obj_array2_package__implementation 90 28 726_4_13_5]
+G c Z s s [finalize load_obj_file__obj_array2_package__implementation 93 28 726_4_13_5]
+G c Z s s [zero_counts load_obj_file__obj_array2_package__implementation 96 17 726_4_13_5]
+G c Z s s [busy load_obj_file__obj_array2_package__implementation 100 17 726_4_13_5]
+G c Z s s [unbusy load_obj_file__obj_array2_package__implementation 104 17 726_4_13_5]
+G c Z s s [lock load_obj_file__obj_array2_package__implementation 108 17 726_4_13_5]
+G c Z s s [unlock load_obj_file__obj_array2_package__implementation 112 17 726_4_13_5]
+G c Z s s [tc_check load_obj_file__obj_array2_package__implementation 116 17 726_4_13_5]
+G c Z s s [te_check load_obj_file__obj_array2_package__implementation 120 17 726_4_13_5]
+G c Z s s [initialize load_obj_file__obj_array2_package__implementation 139 28 726_4_13_5]
+G c Z s s [finalize load_obj_file__obj_array2_package__implementation 140 28 726_4_13_5]
+G c Z s s [initialize load_obj_file__obj_array2_package__implementation 145 28 726_4_13_5]
+G c Z s s [finalize load_obj_file__obj_array2_package__implementation 146 28 726_4_13_5]
+G c Z s s [reference_control_typeDA load_obj_file__obj_array2_package__implementation 84 12 726_4_13_5]
+G c Z s s [reference_control_typeDF load_obj_file__obj_array2_package__implementation 84 12 726_4_13_5]
+G c Z s s [reference_control_typeIP load_obj_file__obj_array2_package__implementation 84 12 726_4_13_5]
+G c Z s s [with_busyDF load_obj_file__obj_array2_package__implementation 136 12 726_4_13_5]
+G c Z s s [with_busyIP load_obj_file__obj_array2_package__implementation 136 12 726_4_13_5]
+G c Z s s [with_lockDF load_obj_file__obj_array2_package__implementation 142 12 726_4_13_5]
+G c Z s s [with_lockIP load_obj_file__obj_array2_package__implementation 142 12 726_4_13_5]
+G c Z s s [put_image load_obj_file__obj_array2_package 747 14 13_5]
+G c Z s s [adjust load_obj_file__obj_array2_package 750 25 13_5]
+G c Z s s [finalize load_obj_file__obj_array2_package 751 25 13_5]
+G c Z s s [write load_obj_file__obj_array2_package 753 14 13_5]
+G c Z s s [read load_obj_file__obj_array2_package 759 14 13_5]
+G c Z s s [read load_obj_file__obj_array2_package 773 14 13_5]
+G c Z s s [write load_obj_file__obj_array2_package 779 14 13_5]
+G c Z s s [write load_obj_file__obj_array2_package 798 14 13_5]
+G c Z s s [read load_obj_file__obj_array2_package 804 14 13_5]
+G c Z s s [write load_obj_file__obj_array2_package 820 14 13_5]
+G c Z s s [read load_obj_file__obj_array2_package 826 14 13_5]
+G c Z s s [pseudo_reference load_obj_file__obj_array2_package 837 13 13_5]
+G c Z s s [get_element_access load_obj_file__obj_array2_package 846 13 13_5]
+G c Z s s [cursorIP load_obj_file__obj_array2_package 768 9 13_5]
+G c Z s s [vectorDA load_obj_file__obj_array2_package 741 9 13_5]
+G c Z s s [vectorDF load_obj_file__obj_array2_package 741 9 13_5]
+G c Z s s [vectorIP load_obj_file__obj_array2_package 741 9 13_5]
+G c Z s s [constant_reference_typeDI load_obj_file__obj_array2_package 788 9 13_5]
+G c Z s s [constant_reference_typeDA load_obj_file__obj_array2_package 788 9 13_5]
+G c Z s s [constant_reference_typeDF load_obj_file__obj_array2_package 788 9 13_5]
+G c Z s s [constant_reference_typeIP load_obj_file__obj_array2_package 788 9 13_5]
+G c Z s s [reference_typeDI load_obj_file__obj_array2_package 810 9 13_5]
+G c Z s s [reference_typeDA load_obj_file__obj_array2_package 810 9 13_5]
+G c Z s s [reference_typeDF load_obj_file__obj_array2_package 810 9 13_5]
+G c Z s s [reference_typeIP load_obj_file__obj_array2_package 810 9 13_5]
+G c Z s s [finalize load_obj_file__obj_array2_package 862 25 13_5]
+G c Z s s [first load_obj_file__obj_array2_package 864 24 13_5]
+G c Z s s [last load_obj_file__obj_array2_package 865 24 13_5]
+G c Z s s [next load_obj_file__obj_array2_package 867 24 13_5]
+G c Z s s [previous load_obj_file__obj_array2_package 871 24 13_5]
+G c Z s s [elements_arrayIP load_obj_file__obj_array2_package 729 9 13_5]
+G c Z s s [elements_typeIP load_obj_file__obj_array2_package 732 9 13_5]
+G c Z s s [iteratorDF load_obj_file__obj_array2_package 854 9 13_5]
+G c Z s s [iteratorIP load_obj_file__obj_array2_package 854 9 13_5]
+G c Z s s [free load_obj_file__obj_array2_package 44 14 13_5]
+G c Z s s [append_slow_path load_obj_file__obj_array2_package 47 14 13_5]
+G c Z s s [has_element load_obj_file__obj_array3_package 115 13 17_5]
+G c Z s s [empty load_obj_file__obj_array3_package 125 13 17_5]
+G c Z s s [Oeq load_obj_file__obj_array3_package 127 24 17_5]
+G c Z s s [to_vector load_obj_file__obj_array3_package 136 13 17_5]
+G c Z s s [to_vector load_obj_file__obj_array3_package 139 13 17_5]
+G c Z s s [Oconcat load_obj_file__obj_array3_package 145 13 17_5]
+G c Z s s [Oconcat load_obj_file__obj_array3_package 149 13 17_5]
+G c Z s s [Oconcat load_obj_file__obj_array3_package 153 13 17_5]
+G c Z s s [Oconcat load_obj_file__obj_array3_package 157 13 17_5]
+G c Z s s [capacity load_obj_file__obj_array3_package 161 13 17_5]
+G c Z s s [reserve_capacity load_obj_file__obj_array3_package 164 14 17_5]
+G c Z s s [length load_obj_file__obj_array3_package 175 13 17_5]
+G c Z s s [set_length load_obj_file__obj_array3_package 178 14 17_5]
+G c Z s s [is_empty load_obj_file__obj_array3_package 187 13 17_5]
+G c Z s s [clear load_obj_file__obj_array3_package 190 14 17_5]
+G c Z s s [to_cursor load_obj_file__obj_array3_package 194 13 17_5]
+G c Z s s [to_index load_obj_file__obj_array3_package 201 13 17_5]
+G c Z s s [element load_obj_file__obj_array3_package 206 13 17_5]
+G c Z s s [element load_obj_file__obj_array3_package 213 13 17_5]
+G c Z s s [replace_element load_obj_file__obj_array3_package 217 14 17_5]
+G c Z s s [replace_element load_obj_file__obj_array3_package 228 14 17_5]
+G c Z s s [query_element load_obj_file__obj_array3_package 239 14 17_5]
+G c Z s s [query_element load_obj_file__obj_array3_package 250 14 17_5]
+G c Z s s [update_element load_obj_file__obj_array3_package 259 14 17_5]
+G c Z s s [update_element load_obj_file__obj_array3_package 276 14 17_5]
+G c Z s s [constant_reference load_obj_file__obj_array3_package 303 13 17_5]
+G c Z s s [reference load_obj_file__obj_array3_package 308 13 17_5]
+G c Z s s [constant_reference load_obj_file__obj_array3_package 313 13 17_5]
+G c Z s s [reference load_obj_file__obj_array3_package 318 13 17_5]
+G c Z s s [assign load_obj_file__obj_array3_package 323 14 17_5]
+G c Z s s [copy load_obj_file__obj_array3_package 325 13 17_5]
+G c Z s s [move load_obj_file__obj_array3_package 327 14 17_5]
+G c Z s s [new_vector load_obj_file__obj_array3_package 333 13 17_5]
+G c Z s s [insert_vector load_obj_file__obj_array3_package 337 14 17_5]
+G c Z s s [insert_vector load_obj_file__obj_array3_package 361 14 17_5]
+G c Z s s [insert_vector load_obj_file__obj_array3_package 378 14 17_5]
+G c Z s s [insert load_obj_file__obj_array3_package 396 14 17_5]
+G c Z s s [insert load_obj_file__obj_array3_package 404 14 17_5]
+G c Z s s [insert load_obj_file__obj_array3_package 412 14 17_5]
+G c Z s s [insert load_obj_file__obj_array3_package 421 14 17_5]
+G c Z s s [insert load_obj_file__obj_array3_package 438 14 17_5]
+G c Z s s [prepend_vector load_obj_file__obj_array3_package 449 14 17_5]
+G c Z s s [prepend load_obj_file__obj_array3_package 459 14 17_5]
+G c Z s s [append_vector load_obj_file__obj_array3_package 466 14 17_5]
+G c Z s s [append load_obj_file__obj_array3_package 476 14 17_5]
+G c Z s s [append load_obj_file__obj_array3_package 483 14 17_5]
+G c Z s s [insert_space load_obj_file__obj_array3_package 486 14 17_5]
+G c Z s s [insert_space load_obj_file__obj_array3_package 503 14 17_5]
+G c Z s s [delete load_obj_file__obj_array3_package 514 14 17_5]
+G c Z s s [delete load_obj_file__obj_array3_package 524 14 17_5]
+G c Z s s [delete_first load_obj_file__obj_array3_package 533 14 17_5]
+G c Z s s [delete_last load_obj_file__obj_array3_package 538 14 17_5]
+G c Z s s [reverse_elements load_obj_file__obj_array3_package 546 14 17_5]
+G c Z s s [swap load_obj_file__obj_array3_package 549 14 17_5]
+G c Z s s [swap load_obj_file__obj_array3_package 554 14 17_5]
+G c Z s s [first_index load_obj_file__obj_array3_package 560 13 17_5]
+G c Z s s [first load_obj_file__obj_array3_package 563 13 17_5]
+G c Z s s [first_element load_obj_file__obj_array3_package 567 13 17_5]
+G c Z s s [last_index load_obj_file__obj_array3_package 570 13 17_5]
+G c Z s s [last load_obj_file__obj_array3_package 574 13 17_5]
+G c Z s s [last_element load_obj_file__obj_array3_package 578 13 17_5]
+G c Z s s [next load_obj_file__obj_array3_package 581 13 17_5]
+G c Z s s [next load_obj_file__obj_array3_package 587 14 17_5]
+G c Z s s [previous load_obj_file__obj_array3_package 590 13 17_5]
+G c Z s s [previous load_obj_file__obj_array3_package 596 14 17_5]
+G c Z s s [find_index load_obj_file__obj_array3_package 599 13 17_5]
+G c Z s s [find load_obj_file__obj_array3_package 609 13 17_5]
+G c Z s s [reverse_find_index load_obj_file__obj_array3_package 623 13 17_5]
+G c Z s s [reverse_find load_obj_file__obj_array3_package 635 13 17_5]
+G c Z s s [contains load_obj_file__obj_array3_package 649 13 17_5]
+G c Z s s [iterate load_obj_file__obj_array3_package 654 14 17_5]
+G c Z s s [reverse_iterate load_obj_file__obj_array3_package 662 14 17_5]
+G c Z s s [iterate load_obj_file__obj_array3_package 669 13 17_5]
+G c Z s s [iterate load_obj_file__obj_array3_package 672 13 17_5]
+G c Z s s [adjust load_obj_file__obj_array3_package__implementation 90 28 726_4_17_5]
+G c Z s s [finalize load_obj_file__obj_array3_package__implementation 93 28 726_4_17_5]
+G c Z s s [zero_counts load_obj_file__obj_array3_package__implementation 96 17 726_4_17_5]
+G c Z s s [busy load_obj_file__obj_array3_package__implementation 100 17 726_4_17_5]
+G c Z s s [unbusy load_obj_file__obj_array3_package__implementation 104 17 726_4_17_5]
+G c Z s s [lock load_obj_file__obj_array3_package__implementation 108 17 726_4_17_5]
+G c Z s s [unlock load_obj_file__obj_array3_package__implementation 112 17 726_4_17_5]
+G c Z s s [tc_check load_obj_file__obj_array3_package__implementation 116 17 726_4_17_5]
+G c Z s s [te_check load_obj_file__obj_array3_package__implementation 120 17 726_4_17_5]
+G c Z s s [initialize load_obj_file__obj_array3_package__implementation 139 28 726_4_17_5]
+G c Z s s [finalize load_obj_file__obj_array3_package__implementation 140 28 726_4_17_5]
+G c Z s s [initialize load_obj_file__obj_array3_package__implementation 145 28 726_4_17_5]
+G c Z s s [finalize load_obj_file__obj_array3_package__implementation 146 28 726_4_17_5]
+G c Z s s [reference_control_typeDA load_obj_file__obj_array3_package__implementation 84 12 726_4_17_5]
+G c Z s s [reference_control_typeDF load_obj_file__obj_array3_package__implementation 84 12 726_4_17_5]
+G c Z s s [reference_control_typeIP load_obj_file__obj_array3_package__implementation 84 12 726_4_17_5]
+G c Z s s [with_busyDF load_obj_file__obj_array3_package__implementation 136 12 726_4_17_5]
+G c Z s s [with_busyIP load_obj_file__obj_array3_package__implementation 136 12 726_4_17_5]
+G c Z s s [with_lockDF load_obj_file__obj_array3_package__implementation 142 12 726_4_17_5]
+G c Z s s [with_lockIP load_obj_file__obj_array3_package__implementation 142 12 726_4_17_5]
+G c Z s s [put_image load_obj_file__obj_array3_package 747 14 17_5]
+G c Z s s [adjust load_obj_file__obj_array3_package 750 25 17_5]
+G c Z s s [finalize load_obj_file__obj_array3_package 751 25 17_5]
+G c Z s s [write load_obj_file__obj_array3_package 753 14 17_5]
+G c Z s s [read load_obj_file__obj_array3_package 759 14 17_5]
+G c Z s s [read load_obj_file__obj_array3_package 773 14 17_5]
+G c Z s s [write load_obj_file__obj_array3_package 779 14 17_5]
+G c Z s s [write load_obj_file__obj_array3_package 798 14 17_5]
+G c Z s s [read load_obj_file__obj_array3_package 804 14 17_5]
+G c Z s s [write load_obj_file__obj_array3_package 820 14 17_5]
+G c Z s s [read load_obj_file__obj_array3_package 826 14 17_5]
+G c Z s s [pseudo_reference load_obj_file__obj_array3_package 837 13 17_5]
+G c Z s s [get_element_access load_obj_file__obj_array3_package 846 13 17_5]
+G c Z s s [cursorIP load_obj_file__obj_array3_package 768 9 17_5]
+G c Z s s [vectorDA load_obj_file__obj_array3_package 741 9 17_5]
+G c Z s s [vectorDF load_obj_file__obj_array3_package 741 9 17_5]
+G c Z s s [vectorIP load_obj_file__obj_array3_package 741 9 17_5]
+G c Z s s [constant_reference_typeDI load_obj_file__obj_array3_package 788 9 17_5]
+G c Z s s [constant_reference_typeDA load_obj_file__obj_array3_package 788 9 17_5]
+G c Z s s [constant_reference_typeDF load_obj_file__obj_array3_package 788 9 17_5]
+G c Z s s [constant_reference_typeIP load_obj_file__obj_array3_package 788 9 17_5]
+G c Z s s [reference_typeDI load_obj_file__obj_array3_package 810 9 17_5]
+G c Z s s [reference_typeDA load_obj_file__obj_array3_package 810 9 17_5]
+G c Z s s [reference_typeDF load_obj_file__obj_array3_package 810 9 17_5]
+G c Z s s [reference_typeIP load_obj_file__obj_array3_package 810 9 17_5]
+G c Z s s [finalize load_obj_file__obj_array3_package 862 25 17_5]
+G c Z s s [first load_obj_file__obj_array3_package 864 24 17_5]
+G c Z s s [last load_obj_file__obj_array3_package 865 24 17_5]
+G c Z s s [next load_obj_file__obj_array3_package 867 24 17_5]
+G c Z s s [previous load_obj_file__obj_array3_package 871 24 17_5]
+G c Z s s [elements_arrayIP load_obj_file__obj_array3_package 729 9 17_5]
+G c Z s s [elements_typeIP load_obj_file__obj_array3_package 732 9 17_5]
+G c Z s s [iteratorDF load_obj_file__obj_array3_package 854 9 17_5]
+G c Z s s [iteratorIP load_obj_file__obj_array3_package 854 9 17_5]
+G c Z s s [free load_obj_file__obj_array3_package 44 14 17_5]
+G c Z s s [append_slow_path load_obj_file__obj_array3_package 47 14 17_5]
+G c Z s b [load_object load_obj_file 21 15 none]
+G c Z b b [parse_face_data load_obj_file 11 14 none]
+G c Z b b [parse load_obj_file 14 14 none]
+G c Z b b [parse load_obj_file 16 14 none]
+G c Z b b [read_index load_obj_file 18 13 none]
+G c Z b b [load_data load_obj_file 23 14 none]
+X 1 ada.ads
+16K9*Ada 20e8 39|2r6 9r38 13r39 17r39 40|2r6 3r6 4r6 5r6 6r6 6r23 7r6 12r52
+. 14r33 16r37 18r33 24r38 28r11 34r10 68r24 78r12 122r52 141r34 144r11 151r7
+. 154r7 167r37 169r11 175r7 178r7 181r7 189r33 191r11 206r10
+X 4 a-contai.ads
+16K13*Containers 28e19 39|2r10 9r42 13r43 17r43
+X 8 a-convec.ads
+74k24*Vectors 875e27 39|2w21 9r53 13r54 17r54
+91R9*Vector<11|43R9> 39|11r49[9] 15r46[13] 19r46[17]
+483U14*Append 40|134s22[39|9] 135s18[39|9] 136s22[39|9] 161s16[39|13] 184s20[39|17]
+X 12 a-flteio.ads
+20K13*Float_Text_IO[25|46] 40|3w10 151r11 154r11 175r11 178r11 181r11
+X 13 a-inteio.ads
+18K13*Integer_Text_IO[26|46] 40|4w10 206r14
+X 14 a-ioexce.ads
+18K13*IO_Exceptions 30e22 40|2w10 78r16
+23X4*Name_Error 40|78r30
+X 15 a-iteint.ads
+24h9 Forward_Iterator
+32h9 Reversible_Iterator<24R9[8|119]>
+X 17 a-string.ads
+16K13*Strings 35e16 40|5r10 12r56 14r37 16r41 18r37 28r15 122r56 141r38 144r15
+. 167r41 169r15 189r37 191r15
+X 20 a-strunb.ads
+83K21*Unbounded 765e26 40|5w18 12r64 14r45 16r49 18r45 28r23 122r64 141r46
+. 144r23 167r49 169r23 189r45 191r23
+88R9*Unbounded_String<11|43R9> 744e15 40|12r74 14r55 16r59 18r55 29r28 30r28
+. 122r74 141r56 167r59 189r55
+93V13*Length{natural} 40|35s13 148s36 172s36 192s41
+117V13*To_String{string} 40|36s22 37s47 44s59 47s59 151s30 154s30 175s30
+. 178s30 181s30 207s13
+192V13*Element{character} 40|198s10 202s10
+217V13*Unbounded_Slice{88R9} 40|37s21 44s33 47s33
+X 24 a-textio.ads
+58K13*Text_IO 725e16 40|6w10 6r27 7r10 24r42 34r14 68r28
+65P9*File_Type 40|24r50 68r36
+67n23*In_File{67E9} 40|71r30
+112U14*Open 40|71s10
+127U14*Close 40|74s10
+310V13*End_Of_File{boolean} 40|33s17
+506U14*Put_Line 40|79s10 82s10
+X 25 a-tiflio.ads
+93U14*Get 40|151s25[12|20] 154s25[12|20] 175s25[12|20] 178s25[12|20] 181s25[12|20]
+X 26 a-tiinio.ads
+90U14*Get 40|206s30[13|18]
+X 27 a-tiunio.ads
+25K21*Unbounded_IO 61e29 40|7w18 34r22
+52U14*Get_Line=55:42 40|34s35
+X 30 gl.ads
+6K9*GL 46e7 39|3r6 7r9 8r9 10r18 14r18 18r18 40|19r57 125r19 126r19 127r19
+. 129r20 145r11 152r11 155r11 159r14 159r28 170r16 176r15 176r24 180r15 180r24
+. 182r15 182r24 190r57 195r21 208r19
+25n31*X{25E9} 40|152r14 176r18
+25n34*Y{25E9} 40|155r14 159r17 159r31 180r18
+25n37*Z{25E9} 40|182r18
+26E12*Index_3D{25E9} 40|129r23
+X 31 gl-algebra.ads
+10+9 Element_Type
+12V19 "+"{10+9} 32|7i19 34|7i19
+13V19 "-"{10+9} 32|8i19 34|8i19
+14V19 "-"{10+9} 32|9i19 34|9i19
+15V19 "*"{10+9} 32|10i19 34|10i19
+16V19 "/"{10+9} 34|11i19
+32A9*Vector2<34|15A9[25[33|105]]>(34|6F9[25[33|105]])<30|25E9> 39|14r35[33|105]
+. 40|146r24[33|105]
+33A9*Vector3<34|15A9[27[33|80]]>(34|6I9[27[33|80]])<30|25E9> 39|10r32[33|80]
+. 18r35[33|105] 40|125r33[33|80] 126r33[33|80] 127r33[33|80] 170r33[33|105]
+X 33 gl-types.ads
+8K12*Types 180e13 39|3w9 7r12 8r12 10r21 14r21 18r21 40|19r60 125r22 126r22
+. 127r22 145r14 170r19 176r27 180r27 182r27 190r60 195r24 208r22
+19I9*Int<36|35I9> 40|19r66 190r66 195r30 208r28
+31F9*Single<36|71F9> 40|152r20 155r20 176r33 180r33 182r33
+80K12*Ints[31|18] 39|7r18 10r27 40|125r28 126r28 127r28
+105K12*Singles[31|18] 39|8r18 14r27 18r27 40|146r16 170r25
+X 34 gl-vectors.ads
+15A9*Vector(33|31F9)<30|25E9>
+X 36 i-c.ads
+35I9*int<integer>
+71F9*C_float<float>
+X 39 load_obj_file.ads
+5K9*Load_Obj_File 26l5 26e18 40|9b14 217l5 217t18
+9K13*Obj_Index_Package[8|74] 11r31
+11R13*Obj_Int3_Array{8|91R9[9]} 24r57 40|13r59 27r45 67r56 123r59
+13K13*Obj_Array2_Package[8|74] 15r27
+15R13*Obj_Array2{8|91R9[13]} 23r18 40|15r40 25r45 66r56 142r41
+17K13*Obj_Array3_Package[8|74] 19r27
+19R13*Obj_Array3{8|91R9[17]} 22r52 40|17r44 24r82 25r82 65r88 168r44
+21U15*Load_Object 22>8 22<28 22<38 23<8 24<8 24<24 24<40 40|64b14 84l8 84t19
+22a8 File_Name{string} 40|65b7 71r39 79r57
+22r28 Vertices{19R13} 40|65b60 72m35
+22r38 Normals{19R13} 40|65b70 72m50
+23r8 UVs{15R13} 40|66b7 72m45
+24r8 Vertex_Indices{11R13} 40|67b7 73m21
+24r24 Normal_Indices{11R13} 40|67b23 73m49
+24r40 UV_Indices{11R13} 40|67b39 73m37
+X 40 load_obj_file.adb
+11U14 Parse_Face_Data 12>7 13=7 13=23 13=35 54s19 121b14 137l8 137t23
+12r7 Face_String{20|88R9} 122b7 130r43 131r43 132r43
+13r7 Vertex_Indices{39|11R13} 123b7 134m7 134r7
+13r23 UV_Indices{39|11R13} 123b23 135m7 135r7
+13r35 Normal_Indices{39|11R13} 123b35 136m7 136r7
+14U14 Parse 14>21 15=21 15>52 45s25 141b14 163l8 163t13
+14r21 UV_String{20|88R9} 141b21 148r44 151r41 154r41
+15r21 UV_Array{39|15R13} 142b21 161m7 161r7
+15b52 DDS_Format{boolean} 143b21 158r10
+16U14 Parse 16>21 17=21 42s25 48s25 167b14 185l8 185t13
+16r21 Vertex_String{20|88R9} 167b21 172r44 175r41 178r41 181r41
+17r21 Vertex_Array{39|19R13} 168b21 184m7 184r7
+18V13 Read_Index{33|19I9} 18>25 19=25 130s31 131s31 132s31 189b13 213l8 213t18
+18r25 Data{20|88R9} 189b25 192r49 198r19 202r19 207r24
+19i25 Start{positive} 190b25 193r33 198r25 203m10 209m10
+23U14 Load_Data 23b14 24>7 24=61 25=7 25=57 26=7 27=7 27=20 60l8 60t17 72s10
+24p7 File_ID{24|65P9} 33r30 34r45
+24r61 Vertices{39|19R13} 42m38
+25r7 UVs{39|15R13} 45m38
+25r57 Normals{39|19R13} 48m38
+26r7 Vertex_Indicies{39|11R13} 54m42
+27r7 UV_Indicies{39|11R13} 54m59
+27r20 Normal_Indicies{39|11R13} 55m36
+29r7 Line{20|88R9} 34m54 35r21 36r33 37r38 37r58 44r50 44r70 47r50 47r70
+30r7 Data{20|88R9} 37m13 42r32 44m25 45r32 47m25 48r32 54r36
+31a7 Label{string} 36m13 38r18 40r24
+68p7 Text_File_ID{24|65P9} 71m16 71r16 72r21 74m17 74r17
+124i7 Start{positive} 130m56 130r56 131m56 131r56 132m56 132r56
+125a7 V_Indices{31|33A9[33|80]} 130m10 134r30
+126a7 U_Indices{31|33A9[33|80]} 131m10 135r26
+127a7 N_Indices{31|33A9[33|80]} 132m10 136r30
+129e11 index{30|26E12} 130r21 131r21 132r21
+146a7 UV{31|32A9[33|105]} 152m7 155m7 159m10 159r24 161r24
+147i7 Next{natural} 151r53 151m75 153m7 153r15 154r53 154m75
+148i7 Size{natural} 151r61 154r61
+149f7 Value{float} 151m68 152r28 154m68 155r28
+170a7 Vertex{31|33A9[33|105]} 176m7 180m7 182m7 184r28
+171i7 Next{natural} 175r57 175m79 177m7 177r15 178r57 178m79 179m7 179r15
+. 181r57 181m79
+172i7 Size{natural} 175r65 178r65 181r65
+173f7 Value{float} 175m72 176r41 178m72 180r41 181m72 182r41
+192i7 String_Size{natural} 207r38
+193i7 Pos{positive} 199m10 199r17 202r25 203r19 207r31
+194i7 Last_Pos{positive} 207m59 209r19
+195i7 Index{33|19I9} 204m10 208m10 212r14
+196i7 Value{integer} 207m52 208r33
+X 41 system.ads
+67M9*Address
+X 54 s-memory.ads
+53V13*Alloc{41|67M9} 103i<c,__gnat_malloc>22
+68U14*Free 104i<c,__gnat_free>22
+76V13*Realloc{41|67M9} 105i<c,__gnat_realloc>22
+X 62 s-stalib.adb
+89U14 Break_Start 90i<c,__gnat_break_start>22
+

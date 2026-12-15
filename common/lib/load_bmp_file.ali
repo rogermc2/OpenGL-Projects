@@ -1,0 +1,294 @@
+V "GNAT Lib v2021"
+A -gnatA
+A -gnat12
+A -fstack-check=specific
+A -gnato
+A -gnatVD
+A -gnatwa
+A -gnatwl
+A -gnatyN
+A -gnatyM100
+A -gnatya
+A -gnatyb
+A -gnatyc
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyk
+A -gnatyl
+A -gnatyp
+A -gnatyr
+A -gnatyt
+A -mmacosx-version-min=10.15.0
+A -mtune=core2
+A -fPIC
+P SS ZX
+
+RN
+RV NO_ENUMERATION_MAPS
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTION_PROPAGATION
+RV NO_EXCEPTIONS
+RV NO_IO
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_STREAMS
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_ELABORATION_CODE
+
+U load_bmp_file%b	load_bmp_file.adb	c841d649 NE OO PK
+W ada%s			ada.ads			ada.ali
+W ada.exceptions%s	a-except.adb		a-except.ali
+W ada.streams%s		a-stream.adb		a-stream.ali
+W ada.streams.stream_io%s  a-ststio.adb		a-ststio.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+W gl%s			gl.adb			gl.ali
+W gl.objects%s		gl-objects.adb		gl-objects.ali
+W gl.objects.textures%s	gl-objects-textures.adb	gl-objects-textures.ali
+W gl.objects.textures.targets%s  gl-objects-textures-targets.adb  gl-objects-textures-targets.ali
+W gl.pixels%s		gl-pixels.adb		gl-pixels.ali
+Z system%s		system.ads		system.ali
+Z system.concat_2%s	s-conca2.adb		s-conca2.ali
+Z system.concat_3%s	s-conca3.adb		s-conca3.ali
+Z system.concat_4%s	s-conca4.adb		s-conca4.ali
+Z system.img_uns%s	s-imguns.ads		s-imguns.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+Z system.stream_attributes%s  s-stratt.adb	s-stratt.ali
+Z system.strings.stream_ops%s  s-ststop.adb	s-ststop.ali
+Z system.unsigned_types%s  s-unstyp.ads		s-unstyp.ali
+
+U load_bmp_file%s	load_bmp_file.ads	3fe71127 EE OO PK
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W gl%s			gl.adb			gl.ali
+W gl.objects%s		gl-objects.adb		gl-objects.ali
+W gl.objects.textures%s	gl-objects-textures.adb	gl-objects-textures.ali
+W gl.types%s		gl-types.ads		gl-types.ali
+Z system%s		system.ads		system.ali
+Z system.exception_table%s  s-exctab.adb	s-exctab.ali
+Z system.standard_library%s  s-stalib.adb	s-stalib.ali
+
+D ada.ads		20210520051131 76789da1 ada%s
+D a-except.ads		20210520051128 946f3014 ada.exceptions%s
+D a-finali.ads		20210520051128 bf4f806b ada.finalization%s
+D a-ioexce.ads		20210520051128 e4a01f64 ada.io_exceptions%s
+D a-stream.ads		20210520051129 119b8fb3 ada.streams%s
+D a-ststio.ads		20210520051129 d6d358e8 ada.streams.stream_io%s
+D a-string.ads		20210520051129 90ac6797 ada.strings%s
+D a-sttebu.ads		20210520051129 18209c64 ada.strings.text_buffers%s
+D a-stuten.ads		20210520051129 808c40ad ada.strings.utf_encoding%s
+D a-tags.ads		20210520051130 9eaa38c6 ada.tags%s
+D a-textio.ads		20210520051130 aef4d56d ada.text_io%s
+D a-unccon.ads		20210520051130 0e9b276f ada.unchecked_conversion%s
+D a-uncdea.ads		20210520051130 c3a8ac65 ada.unchecked_deallocation%s
+D gl.ads		20220223093014 b5cd5543 gl%s
+D gl-algebra.ads	20220223093014 41bc17e5 gl.algebra%s
+D gl-low_level.ads	20220223093014 4e4382b6 gl.low_level%s
+D gl-low_level-enums.ads  20220223093014 161d18c3 gl.low_level.enums%s
+D gl-matrices.ads	20220223093014 7eb1e31d gl.matrices%s
+D gl-objects.ads	20220223093014 0f493599 gl.objects%s
+D gl-objects-textures.ads  20220223093014 7d05900d gl.objects.textures%s
+D gl-objects-textures-targets.ads  20220223093014 9820857c gl.objects.textures.targets%s
+D gl-objects-textures-with_1d_loader.ads  20220223093014 256e852d gl.objects.textures.with_1d_loader%s
+D gl-objects-textures-with_2d_loader.ads  20220223093014 5229c7ea gl.objects.textures.with_2d_loader%s
+D gl-objects-textures-with_3d_loader.ads  20220223093014 efdb0c4a gl.objects.textures.with_3d_loader%s
+D gl-pixels.ads		20220223093014 0629bde8 gl.pixels%s
+D gl-types.ads		20220223093014 0a16d3b3 gl.types%s
+D gl-types-colors.ads	20220223093014 323d62ec gl.types.colors%s
+D gl-vectors.ads	20220223093014 236bf575 gl.vectors%s
+D interfac.ads		20210520051132 edec285f interfaces%s
+D i-c.ads		20210520051132 d9beded9 interfaces.c%s
+D i-cpoint.ads		20210520051132 ee8a93ec interfaces.c.pointers%s
+D i-cstrea.ads		20210520051132 e53d8b8e interfaces.c_streams%s
+D load_bmp_file.ads	20220223234246 48f45299 load_bmp_file%s
+D load_bmp_file.adb	20220223234246 f2f401d5 load_bmp_file%b
+D system.ads		20210520051135 5e074051 system%s
+D s-conca2.ads		20210520051132 02a0d7d0 system.concat_2%s
+D s-conca3.ads		20210520051132 0b705ca5 system.concat_3%s
+D s-conca4.ads		20210520051132 7e642b20 system.concat_4%s
+D s-crtl.ads		20210520051132 0ebbdb71 system.crtl%s
+D s-exctab.ads		20210520051132 54135002 system.exception_table%s
+D s-ficobl.ads		20210520051132 078245e4 system.file_control_block%s
+D s-finroo.ads		20210520051132 4ff27390 system.finalization_root%s
+D s-imageu.ads		20210520051133 525c30c6 system.image_u%s
+D s-imguns.ads		20210520051133 0e4da2ac system.img_uns%s
+D s-parame.ads		20210520051134 4752c4cb system.parameters%s
+D s-putima.ads		20210520051134 4e095881 system.put_images%s
+D s-secsta.ads		20210520051134 9b3ab94b system.secondary_stack%s
+D s-soflin.ads		20210520051134 a7318a92 system.soft_links%s
+D s-stache.ads		20210520051134 a37c21ec system.stack_checking%s
+D s-stalib.ads		20210520051134 472fbca8 system.standard_library%s
+D s-stoele.ads		20210520051134 2dc34a04 system.storage_elements%s
+D s-stoele.adb		20210520051134 ed88f8fb system.storage_elements%b
+D s-stratt.ads		20210520051134 7bdda3fa system.stream_attributes%s
+D s-string.ads		20210520051134 8fe54fb7 system.strings%s
+D s-ststop.ads		20210520051134 5fbf1b38 system.strings.stream_ops%s
+D s-traent.ads		20210520051134 26a8d361 system.traceback_entries%s
+D s-unstyp.ads		20210520051134 2b077493 system.unsigned_types%s
+D s-wchcon.ads		20210520051135 1b7d22d2 system.wch_con%s
+D unchconv.ads		20210520051135 ca2f9e18 unchecked_conversion%s
+G a e
+G c Z s b [load_bmp_to_texture load_bmp_file 12 15 none]
+G c Z s b [print_bmp_header load_bmp_file 14 15 none]
+G c Z s s [bmp_headerIP load_bmp_file 17 10 none]
+G r c none [load_bmp_to_texture load_bmp_file 12 15 none] [initialize_id gl__objects 22 14 none]
+G r c none [load_bmp_to_texture load_bmp_file 12 15 none] [bind gl__objects__textures 180 14 none]
+G r c none [load_bmp_to_texture load_bmp_file 12 15 none] [load_from_data gl__objects__textures__targets__texture_2d_target 22 14 16_4]
+G r c none [load_bmp_to_texture load_bmp_file 12 15 none] [set_minifying_filter gl__objects__textures 111 14 none]
+G r c none [load_bmp_to_texture load_bmp_file 12 15 none] [set_magnifying_filter gl__objects__textures 116 14 none]
+G r c none [load_bmp_to_texture load_bmp_file 12 15 none] [set_x_wrapping gl__objects__textures 135 14 none]
+G r c none [load_bmp_to_texture load_bmp_file 12 15 none] [set_y_wrapping gl__objects__textures 138 14 none]
+G r c none [load_bmp_to_texture load_bmp_file 12 15 none] [generate_mipmap gl__objects__textures 169 14 none]
+X 1 ada.ads
+16K9*Ada 20e8 34|2r6 2r26 3r6 4r6 4r23 13r11 16r25 67r27
+X 2 a-except.ads
+44K13*Exceptions 289e19 34|2w10 2r30
+94V13*Exception_Information{string} 34|117s20
+X 5 a-stream.ads
+36K13*Streams 87e16 34|3r10 13r15 16r29 67r31
+44I9*Stream_Element_Offset<long_long_integer>
+X 6 a-ststio.ads
+39K21*Stream_IO 224e26 34|3w18 13r23 16r37 67r39
+42P9*Stream_Access(5|39R9) 34|18r25
+44P9*File_Type 34|16r47
+47n23*In_File{47E9} 34|24r22
+58I9*Count<5|44I9> 34|67r49
+61I12*Positive_Count{58I9}
+74U14*Open 34|24s7
+92V13*Stream{42P9} 34|25s22
+122U14*Set_Index 34|32s7 35s7 67s7
+124V13*Index{61I12} 34|32s27 35s27
+X 11 a-textio.ads
+58K13*Text_IO 725e16 34|4w10 4r27
+262U14*New_Line 34|145s7
+506U14*Put_Line 34|28s10 38s7 88s10 90s10 116s10 117s10 126s7 127s7 129s7
+. 131s7 133s7 135s7 137s7 139s7 141s7 143s7
+X 14 gl.ads
+6K9*GL 46e7 33|2r6 3r6 13r53 19r33 20r33 21r33 22r33 23r33 24r33 25r33 26r33
+. 27r33 28r33 29r33 30r33 31r33 34|6r6 7r6 12r52 14r11 15r11 21r25 22r25
+. 22r50 55r36 57r37 59r37 61r30 89r22 91r22 95r60 96r24 99r43 100r44 104r40
+. 105r40 107r40 108r40 124r11
+X 15 gl-algebra.ads
+10+9 Element_Type
+12V19 "+"{10+9} 18|7i19 28|7i19
+13V19 "-"{10+9} 18|8i19 28|8i19
+14V19 "-"{10+9} 18|9i19 28|9i19
+15V19 "*"{10+9} 18|10i19 28|10i19
+16V19 "/"{10+9} 28|11i19
+X 19 gl-objects.ads
+10K12*Objects 85e15 33|2r9 13r56 34|6r9 12r55 14r14 96r27 99r46 100r47 104r43
+. 105r43 107r43 108r43
+22U14*Initialize_Id 34|84s21
+X 20 gl-objects-textures.ads
+9K20*Textures 233e24 33|2w17 13r64 34|6r17 12r63 14r22 96r35 99r54 100r55
+. 104r51 105r51 107r51 108r51
+16n41*Linear{16E9} 34|100r64
+18n32*Linear_Mipmap_Linear{16E9} 34|99r63
+31n34*Repeat{31E9} 34|104r60 105r60
+31n59*Clamp_To_Edge{31E9} 34|107r60 108r60
+44I12*Mipmap_Level{26|19I9}
+49M9*Image_Source<35|67M9> 34|96r44
+111U14*Set_Minifying_Filter 34|99s21
+116U14*Set_Magnifying_Filter 34|100s21
+135U14*Set_X_Wrapping 34|104s24 107s24
+138U14*Set_Y_Wrapping 34|105s24 108s24
+169U14*Generate_Mipmap 34|111s21
+178R9*Texture<19|17R9> 222e50 33|13r73 34|12r72
+180U14*Bind 34|85s21
+X 21 gl-objects-textures-targets.ads
+8K29*Targets 143e32 34|6w26 14r31
+41r4*Texture_2D{23|20R9[16]} 34|85r10 92r10 99r10 100r10 104r13 105r13 107r13
+. 108r13 111r10
+X 22 gl-objects-textures-with_1d_loader.ads
+5R9 Base<20|60R9>
+X 23 gl-objects-textures-with_2d_loader.ads
+5R9 Base<20|60R9>
+9R9*Target<20|108R9>
+20R9*Fillable_Target<9R9[21|16]>
+22U14*Load_From_Data 34|92s21[21|16]
+23i33 Level{20|44I12} 34|93r13[21|16]
+24e7 Internal_Format{25|13E9} 34|93r25[21|16]
+25i7 Width{26|22I12} 34|94r13[21|16]
+25i14 Height{26|22I12} 34|94r42[21|16]
+26e7 Source_Format{25|80E9} 34|95r13[21|16]
+27e7 Source_Type{25|85E9} 34|95r45[21|16]
+28m7 Source{20|49M9} 34|96r13[21|16]
+X 24 gl-objects-textures-with_3d_loader.ads
+5R9 Base<20|60R9>
+9R9*Target<20|108R9>
+X 25 gl-pixels.ads
+8K12*Pixels 386e14 34|7w9 21r28 22r28 22r53 55r39 57r40 59r40 61r33 89r25
+. 91r25 95r63
+13E9*Internal_Format 75e64 34|21r35 89r32
+13n58*RGB{13E9} 34|57r47
+13n63*RGBA{13E9} 34|59r47
+13n69*Luminance{13E9} 34|55r46
+80E9*Data_Format 83e38 34|22r35 91r32
+81n25*RGB{80E9} 34|22r60
+81n30*RGBA{80E9} 34|61r40
+85n29*Unsigned_Byte{85E9} 34|95r70
+X 26 gl-types.ads
+8K12*Types 180e13 33|3w9 19r36 20r36 21r36 22r36 23r36 24r36 25r36 26r36
+. 27r36 28r36 29r36 30r36 31r36 34|15r14 124r14
+18I9*Short<30|36I9> 34|20r25 41r7 43r7
+19I9*Int<30|35I9> 34|94r22 94r52
+22I12*Size{19I9}
+26M9*UByte<30|49M9> 34|69r53 71r27 74r13
+28M9*UInt<30|44M9> 33|19r42 20r42 21r42 22r42 23r42 24r42 25r42 26r42 27r42
+. 28r42 29r42 30r42 31r42 34|19r25 33r7 36r7 37r7 39r19 39r47 42r35 44r32
+. 45r7 46r7 48r7 49r7 51r7 52r7 70r27 128r19 128r54 130r19 132r19 134r19
+. 136r19 138r19 140r19 142r19 144r19
+X 30 i-c.ads
+35I9*int<integer>
+36I9*short<short_integer>
+44M9*unsigned
+49M9*unsigned_char
+X 33 load_bmp_file.ads
+5K9*Load_BMP_File 17E10 33l5 33e18 34|9b14 150l5 150t18
+6X5*Image_Error 34|62r31
+8R10*BMP_Header 14r42 17c10 32e15 34|17r25 123r41
+10X5*Header_Error 34|29r16
+12U15*Load_BMP_To_Texture 12>36 12>57 13<36 34|11b14 119l8 119t27
+12a36 File_Name{string} 34|11b35 24r31 63r47
+12b57 Wrap{boolean} 34|11b56 103r13
+13r36 theTexture{20|178R9} 34|12b35 84m10 84r10 85r27
+14U15*Print_BMP_Header 14>33 34|123b14 146l8 146t24
+14r33 Header{8R10} 34|123b32 128r31 128r66 130r31 132r31 134r31 136r31 138r31
+. 140r31 142r31 144r31
+18a9*Magic{string} 34|26m40 27r17
+19m9*File_Size{26|28M9}
+20m9*Data_Offset{26|28M9} 34|33m38 67r63
+21m9*Width{26|28M9} 34|36m38 39r38 56r33 58r37 60r37 94r34 128r38
+22m9*Height{26|28M9} 34|37m38 39r66 56r48 58r52 60r52 94r64 128r73
+23m9*Num_Colour_Planes{26|28M9} 34|42m14 130r38
+24m9*Bits_Per_Pixel{26|28M9} 34|44m14 54r19 132r38
+25m9*Compression{26|28M9} 34|45m38 134r38
+26m9*Pixel_Data_Size{26|28M9} 34|46m38 136r38
+27m9*Horizontal_Resolution{26|28M9} 34|48m38 138r38
+28m9*Vertical_Resolution{26|28M9} 34|49m38 140r38
+29m9*Num_Palette_Colours{26|28M9} 34|51m38 142r38
+30m9*Important_Colours{26|28M9} 34|52m38 144r38
+31m9*Byte_Size{26|28M9}
+X 34 load_bmp_file.adb
+16p7 File_ID{6|44P9} 24m13 24r13 25r30 32r18 32r34 35r18 35r34 67r18
+17r7 Header{33|8R10} 26m33 26r33 27r10 33m31 33r31 36m31 36r31 37m31 37r31
+. 39r31 39r59 42m7 44m7 45m31 45r31 46m31 46r31 48m31 48r31 49m31 49r31 51m31
+. 51r31 52m31 52r31 54r12 56r26 56r41 58r30 58r45 60r30 60r45 67r56 94r27
+. 94r57
+18p7 Byte_Stream{6|42P9} 25m7 26r20 33r18 36r18 37r18 41r19 43r19 45r18 46r18
+. 48r18 49r18 51r18 52r18 74r25
+19m7 Data_Size{26|28M9} 56m13 58m13 60m13 69r39 77r29
+20i7 DB{26|18I9} 41m32 41r32 42r41 43m32 43r32 44r38
+21e7 Pixel_Format{25|13E9} 55m20 57m21 59m21 89r55 93r44
+22e7 Source_Format{25|80E9} 61m13 91r51 95r30
+69a10 Colour_Content(26|26M9) 73r28 74m38 74r38 78r20 79m13 79r45 80m13 96m58
+. 96r58
+70m10 Data_Index{26|28M9} 77r16 78r36 79r29 79r61 80r29 81m13 81r27
+71m10 Tmp{26|26M9} 78m13 80r48
+73m14 Byte_Index<30|44M9> 74r54
+115r12 anError{2|53R9} 117r43
+X 35 system.ads
+67M9*Address
+

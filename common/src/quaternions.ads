@@ -1,4 +1,6 @@
 
+with GL.Types;
+
 generic
    type Real is digits <>;
 
@@ -17,6 +19,8 @@ package Quaternions is
    function "*" (Left : Quaternion; Right : Real) return Quaternion;
    function "*" (Left : Real; Right : Quaternion) return Quaternion;
    function "*" (Left, Right : Quaternion) return Quaternion;
+   function "*" (Left : Quaternion; Right : GL.Types.Singles.Vector3) return Quaternion;
+   function "*" (Left : GL.Types.Singles.Vector3; Right : Quaternion) return Quaternion;
    function Image (Left : Quaternion) return String;
    function Normalized (Left : Quaternion) return Quaternion;
 

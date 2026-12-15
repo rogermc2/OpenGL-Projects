@@ -6,8 +6,7 @@ with GL.Blending;
 with GL.Objects.Buffers;
 with GL.Objects.Vertex_Arrays;
 with GL.Objects.Textures.Targets;
-with 
-GL.Text;
+with GL.Text;
 with GL.Toggles;
 
 with Maths;
@@ -29,17 +28,16 @@ package body Text_Management is
       use GL.Objects.Buffers;
 
       Square : constant GL.Types.Singles.Vector2_Array
-          := [[0.0, 0.0],
-              [1.0, 0.0],
-              [0.0, 1.0],
-              [1.0, 1.0]];
+          := ((0.0, 0.0),
+              (1.0, 0.0),
+              (0.0, 1.0),
+              (1.0, 1.0));
    begin
       Vertex_Array.Bind;
       Array_Buffer.Bind (Data_Buffer);
       GL.Attributes.Enable_Vertex_Attrib_Array (0);
       Load_Vertex_Buffer (Array_Buffer, Square, Static_Draw);
-      GL.Attributes.Set_Vertex_Attrib_Pointer (0, 2, GL.Types.Single_Type,
-                                               False, 0, 0);
+      GL.Attributes.Set_Vertex_Attrib_Pointer (0, 2, GL.Types.Single_Type, True, 0, 0);
    exception
       when others =>
          Put_Line ("An exception occurred in Texture_Management.Load_Data.");
@@ -80,8 +78,8 @@ package body Text_Management is
          GL.Objects.Textures.Set_Active_Unit (0);
          GL.Objects.Textures.Targets.Texture_2D.Bind (Text_Image);
 
-         MVP := (MVP_Matrix * Maths.Translation_Matrix ([X, Y, 0.0])) *
-                   Maths.Scaling_Matrix ([Scale, Scale, 1.0]);
+         MVP := (MVP_Matrix * Maths.Translation_Matrix ((X, Y, 0.0)) *
+                   Maths.Scaling_Matrix ((Scale, Scale, 1.0)));
 
          GL.Objects.Programs.Use_Program (Render_Program);
          GL.Uniforms.Set_Int (Texture_ID, 0);

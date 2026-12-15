@@ -1,0 +1,360 @@
+V "GNAT Lib v2020"
+A -gnatA
+A -gnat12
+A -gnatwa
+A -gnatwl
+A -gnatwe
+A -fstack-check=specific
+A -gnaty3
+A -gnatya
+A -gnatyb
+A -gnatyc
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyi
+A -gnatyk
+A -gnatyl
+A -gnatym
+A -gnatyN
+A -gnatyp
+A -gnatyr
+A -gnatyt
+A -mtune=core2
+A -mmacosx-version-min=10.15.0
+A -fPIC
+P SS ZX
+
+RN
+RV NO_ALLOCATORS
+RV NO_CALENDAR
+RV NO_DELAY
+RV NO_DIRECT_BOOLEAN_OPERATORS
+RV NO_DISPATCH
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTIONS
+RV NO_FIXED_POINT
+RV NO_FLOATING_POINT
+RV NO_IO
+RV NO_IMPLICIT_CONDITIONALS
+RV NO_LOCAL_ALLOCATORS
+RV NO_NESTED_FINALIZATION
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_UNCHECKED_DEALLOCATION
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_IMPLICIT_LOOPS
+
+U gid_image_loader%b	gid_image_loader.adb	02e55517 NE OO PK
+W ada%s			ada.ads			ada.ali
+W ada.calendar%s	a-calend.adb		a-calend.ali
+Z ada.exceptions%s	a-except.adb		a-except.ali
+W ada.streams%s		a-stream.adb		a-stream.ali
+W ada.streams.stream_io%s  a-ststio.adb		a-ststio.ali
+Z ada.tags%s		a-tags.adb		a-tags.ali
+W gid%s			gid.adb			gid.ali
+Z interfaces%s		interfac.ads		interfac.ali
+Z system%s		system.ads		system.ali
+Z system.concat_2%s	s-conca2.adb		s-conca2.ali
+Z system.concat_3%s	s-conca3.adb		s-conca3.ali
+Z system.concat_4%s	s-conca4.adb		s-conca4.ali
+Z system.fat_flt%s	s-fatflt.ads		s-fatflt.ali
+Z system.img_enum_new%s	s-imenne.adb		s-imenne.ali
+Z system.img_int%s	s-imgint.adb		s-imgint.ali
+Z system.img_uns%s	s-imguns.adb		s-imguns.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.standard_library%s  s-stalib.adb	s-stalib.ali
+Z system.unsigned_types%s  s-unstyp.ads		s-unstyp.ali
+
+U gid_image_loader%s	gid_image_loader.ads	d83f3f34 EE NE OO PK
+W ada%s			ada.ads			ada.ali
+W ada.streams%s		a-stream.adb		a-stream.ali
+W ada.unchecked_deallocation%s
+W gl%s			gl.adb			gl.ali
+W gl.types%s		gl-types.ads		gl-types.ali
+
+D ada.ads		20200228061809 76789da1 ada%s
+D a-calend.ads		20200228061809 474d9720 ada.calendar%s
+D a-charac.ads		20200228061809 2d3ec45b ada.characters%s
+D a-chlat1.ads		20200228061809 66457d31 ada.characters.latin_1%s
+D a-except.ads		20200228061809 a7106115 ada.exceptions%s
+D a-finali.ads		20200228061809 bf4f806b ada.finalization%s
+D a-inteio.ads		20200228061809 f64b89a4 ada.integer_text_io%s
+D a-ioexce.ads		20200228061809 e4a01f64 ada.io_exceptions%s
+D a-stream.ads		20200228061809 119b8fb3 ada.streams%s
+D a-ststio.ads		20200228061809 d6d358e8 ada.streams.stream_io%s
+D a-string.ads		20200228061809 90ac6797 ada.strings%s
+D a-strbou.ads		20200228061809 84c37afd ada.strings.bounded%s
+D a-strmap.ads		20200228061809 e8bb714a ada.strings.maps%s
+D a-strsup.ads		20200228061809 a27dcb33 ada.strings.superbounded%s
+D a-strunb.ads		20200304060543 1656705b ada.strings.unbounded%s
+D a-tags.ads		20200228061809 edddc8f0 ada.tags%s
+D a-textio.ads		20200228061809 aef4d56d ada.text_io%s
+D a-tiinio.ads		20200228061809 390edddb ada.text_io.integer_io%s
+D a-unccon.ads		20200228061809 0e9b276f ada.unchecked_conversion%s
+D a-uncdea.ads		20200228061809 eff36322 ada.unchecked_deallocation%s
+D gid.ads		20200620022306 2bf932af gid%s
+D gid.adb		20200620022306 a30ace39 gid%b
+D gid-buffering.ads	20200620022306 d303110e gid.buffering%s
+D gid-color_tables.ads	20200620022306 481cb79f gid.color_tables%s
+D gid-decoding_bmp.ads	20200620022306 e49e7fb0 gid.decoding_bmp%s
+D gid-decoding_bmp.adb	20200620022306 3b9adc97 gid.decoding_bmp%b
+D gid-decoding_gif.ads	20200620022306 896cf835 gid.decoding_gif%s
+D gid-decoding_gif.adb	20200620022306 afb6ebb8 gid.decoding_gif%b
+D gid-decoding_jpg.ads	20200620022306 e21ae9a1 gid.decoding_jpg%s
+D gid-decoding_jpg.adb	20200620022306 f9f33b01 gid.decoding_jpg%b
+D gid-decoding_png.ads	20200620022306 1e44e8b1 gid.decoding_png%s
+D gid-decoding_png.adb	20200620022306 cf21c22e gid.decoding_png%b
+D gid-decoding_png-huffman.ads  20200620022306 27c3aca5 gid.decoding_png.huffman%s
+D gid-decoding_pnm.ads	20200620022306 0a1ce445 gid.decoding_pnm%s
+D gid-decoding_pnm.adb	20200620022306 87f41b03 gid.decoding_pnm%b
+D gid-decoding_tga.ads	20200620022306 285a89d5 gid.decoding_tga%s
+D gid-decoding_tga.adb	20200620022306 6608a1c6 gid.decoding_tga%b
+D gid-headers.ads	20200620022306 4852ae70 gid.headers%s
+D gid_image_loader.ads	20210511223027 4d868e06 gid_image_loader%s
+D gid_image_loader.adb	20210511223027 f5042676 gid_image_loader%b
+D gl.ads		20200619120920 b5cd5543 gl%s
+D gl-algebra.ads	20200619120920 41bc17e5 gl.algebra%s
+D gl-matrices.ads	20200619120920 7eb1e31d gl.matrices%s
+D gl-types.ads		20200619120920 6bd15da3 gl.types%s
+D gl-vectors.ads	20200619120920 236bf575 gl.vectors%s
+D interfac.ads		20200228061809 5ab55268 interfaces%s
+D i-c.ads		20200228061809 c624fa43 interfaces.c%s
+D i-cpoint.ads		20200228061809 ee8a93ec interfaces.c.pointers%s
+D i-cstrea.ads		20200228061809 e53d8b8e interfaces.c_streams%s
+D system.ads		20200228061809 085b6ffb system%s
+D s-atocou.ads		20200228061809 b45c2d8d system.atomic_counters%s
+D s-conca2.ads		20200228061809 02a0d7d0 system.concat_2%s
+D s-conca3.ads		20200228061809 0b705ca5 system.concat_3%s
+D s-conca4.ads		20200228061809 7e642b20 system.concat_4%s
+D s-conca8.ads		20200228061809 e3074dd7 system.concat_8%s
+D s-crtl.ads		20200228061809 0ebbdb71 system.crtl%s
+D s-exctab.ads		20200228061809 54135002 system.exception_table%s
+D s-fatflt.ads		20200228061809 11beb392 system.fat_flt%s
+D s-fatgen.ads		20200228061809 49cbaf86 system.fat_gen%s
+D s-ficobl.ads		20200228061809 078245e4 system.file_control_block%s
+D s-finmas.ads		20200228061809 7811a767 system.finalization_masters%s
+D s-finroo.ads		20200228061809 4ff27390 system.finalization_root%s
+D s-imenne.ads		20200228061809 614c06c0 system.img_enum_new%s
+D s-imgint.ads		20200228061809 02dbe0c2 system.img_int%s
+D s-imguns.ads		20200228061809 9ff43cf7 system.img_uns%s
+D s-memory.ads		20200228061809 597d6634 system.memory%s
+D s-parame.ads		20200228061809 4752c4cb system.parameters%s
+D s-pooglo.ads		20200228061809 ede33ef8 system.pool_global%s
+D s-secsta.ads		20200327060539 9b3ab94b system.secondary_stack%s
+D s-soflin.ads		20200228061809 a7318a92 system.soft_links%s
+D s-stache.ads		20200228061809 a37c21ec system.stack_checking%s
+D s-stalib.ads		20200228061809 6b7a13f2 system.standard_library%s
+D s-stalib.adb		20200228061809 f2fe2716 system.standard_library%b
+D s-stoele.ads		20200228061809 2dc34a04 system.storage_elements%s
+D s-stopoo.ads		20200313060446 e9fa2dd8 system.storage_pools%s
+D s-stposu.ads		20200317060514 e251976f system.storage_pools.subpools%s
+D s-stratt.ads		20200424050625 9a2744e9 system.stream_attributes%s
+D s-string.ads		20200228061809 8fe54fb7 system.strings%s
+D s-ststop.ads		20200424050625 5fbf1b38 system.strings.stream_ops%s
+D s-traent.ads		20200228061809 005bf670 system.traceback_entries%s
+D s-unstyp.ads		20200319060539 5ecf7212 system.unsigned_types%s
+D s-valenu.ads		20200228061809 6201ebfb system.val_enum%s
+D s-valint.ads		20200228061809 b5ff6963 system.val_int%s
+D s-wchcon.ads		20200228061809 1b7d22d2 system.wch_con%s
+G a e
+G c Z s s [raw_dataIP gid_image_loader 10 10 none]
+G c Z s s [free_data gid_image_loader 13 15 none]
+G c Z s b [load_image gid_image_loader 18 15 none]
+G c Z s b [load_file_to_image gid_image_loader 26 15 none]
+G c Z b b [to_array gid_image_loader 9 17 none]
+G r s image_descriptor [load_image gid_image_loader 18 15 none] [image_descriptorIP gid 278 8 none]
+G r c none [load_image gid_image_loader 18 15 none] [load_image_header gid 63 13 none]
+G r c none [load_image gid_image_loader 18 15 none] [pixel_width gid 85 12 none]
+G r c none [load_image gid_image_loader 18 15 none] [pixel_height gid 86 12 none]
+G r i none [load_image gid_image_loader 18 15 none] [load_image_contents gid 130 13 none]
+G r i none [load_image gid_image_loader 18 15 none] [load gid__decoding_bmp 16 13 none]
+G r i none [load_image gid_image_loader 18 15 none] [load gid__decoding_gif 17 13 none]
+G r i none [load_image gid_image_loader 18 15 none] [load gid__decoding_jpg 84 13 none]
+G r i none [load_image gid_image_loader 18 15 none] [load gid__decoding_png 75 13 none]
+G r i none [load_image gid_image_loader 18 15 none] [load gid__decoding_pnm 20 13 none]
+G r i none [load_image gid_image_loader 18 15 none] [load gid__decoding_tga 16 13 none]
+G r c none [load_image gid_image_loader 18 15 none] [attach_stream gid__buffering 4 13 none]
+G r c none [load_image gid_image_loader 18 15 none] [get_byte gid__buffering 13 13 none]
+G r c none [load_image gid_image_loader 18 15 none] [read_intel gid__decoding_gif 36 13 none]
+G r c none [load_image gid_image_loader 18 15 none] [load_palette gid__color_tables 10 13 none]
+G r c none [load_image gid_image_loader 18 15 none] [read gid__decoding_jpg 59 13 none]
+G r c none [load_image gid_image_loader 18 15 none] [read_dqt gid__decoding_jpg 65 13 none]
+G r c none [load_image gid_image_loader 18 15 none] [read_dht gid__decoding_jpg 64 13 none]
+G r c none [load_image gid_image_loader 18 15 none] [read_dri gid__decoding_jpg 66 13 none]
+G r c none [load_image gid_image_loader 18 15 none] [read gid__decoding_png 60 13 none]
+G r c none [load_image gid_image_loader 18 15 none] [big_endian gid__decoding_png 45 13 none]
+G r c none [load_image gid_image_loader 18 15 none] [init gid__decoding_png__crc32 82 15 none]
+G r c none [load_image gid_image_loader 18 15 none] [update gid__decoding_png__crc32 86 15 none]
+G r c none [load_image gid_image_loader 18 15 none] [huft_build gid__decoding_png__huffman 75 13 none]
+G r c none [load_image gid_image_loader 18 15 none] [huft_free gid__decoding_png__huffman 72 13 none]
+G r c none [load_image gid_image_loader 18 15 none] [final gid__decoding_png__crc32 84 15 none]
+G r c none [load_image gid_image_loader 18 15 none] [get_integer gid__decoding_pnm 29 12 none]
+G r c none [load_image gid_image_loader 18 15 none] [convert gid__color_tables 16 13 none]
+G r s image_descriptor [load_file_to_image gid_image_loader 26 15 none] [image_descriptorIP gid 278 8 none]
+G r c none [load_file_to_image gid_image_loader 26 15 none] [load_image_header gid 63 13 none]
+G r c none [load_file_to_image gid_image_loader 26 15 none] [pixel_width gid 85 12 none]
+G r c none [load_file_to_image gid_image_loader 26 15 none] [pixel_height gid 86 12 none]
+G r i none [load_file_to_image gid_image_loader 26 15 none] [load_image_contents gid 130 13 none]
+G r i none [load_file_to_image gid_image_loader 26 15 none] [load gid__decoding_bmp 16 13 none]
+G r i none [load_file_to_image gid_image_loader 26 15 none] [load gid__decoding_gif 17 13 none]
+G r i none [load_file_to_image gid_image_loader 26 15 none] [load gid__decoding_jpg 84 13 none]
+G r i none [load_file_to_image gid_image_loader 26 15 none] [load gid__decoding_png 75 13 none]
+G r i none [load_file_to_image gid_image_loader 26 15 none] [load gid__decoding_pnm 20 13 none]
+G r i none [load_file_to_image gid_image_loader 26 15 none] [load gid__decoding_tga 16 13 none]
+G r c none [load_file_to_image gid_image_loader 26 15 none] [attach_stream gid__buffering 4 13 none]
+G r c none [load_file_to_image gid_image_loader 26 15 none] [get_byte gid__buffering 13 13 none]
+G r c none [load_file_to_image gid_image_loader 26 15 none] [read_intel gid__decoding_gif 36 13 none]
+G r c none [load_file_to_image gid_image_loader 26 15 none] [load_palette gid__color_tables 10 13 none]
+G r c none [load_file_to_image gid_image_loader 26 15 none] [read gid__decoding_jpg 59 13 none]
+G r c none [load_file_to_image gid_image_loader 26 15 none] [read_dqt gid__decoding_jpg 65 13 none]
+G r c none [load_file_to_image gid_image_loader 26 15 none] [read_dht gid__decoding_jpg 64 13 none]
+G r c none [load_file_to_image gid_image_loader 26 15 none] [read_dri gid__decoding_jpg 66 13 none]
+G r c none [load_file_to_image gid_image_loader 26 15 none] [read gid__decoding_png 60 13 none]
+G r c none [load_file_to_image gid_image_loader 26 15 none] [big_endian gid__decoding_png 45 13 none]
+G r c none [load_file_to_image gid_image_loader 26 15 none] [init gid__decoding_png__crc32 82 15 none]
+G r c none [load_file_to_image gid_image_loader 26 15 none] [update gid__decoding_png__crc32 86 15 none]
+G r c none [load_file_to_image gid_image_loader 26 15 none] [huft_build gid__decoding_png__huffman 75 13 none]
+G r c none [load_file_to_image gid_image_loader 26 15 none] [huft_free gid__decoding_png__huffman 72 13 none]
+G r c none [load_file_to_image gid_image_loader 26 15 none] [final gid__decoding_png__crc32 84 15 none]
+G r c none [load_file_to_image gid_image_loader 26 15 none] [get_integer gid__decoding_pnm 29 12 none]
+G r c none [load_file_to_image gid_image_loader 26 15 none] [convert gid__color_tables 16 13 none]
+G r i none [to_array gid_image_loader 9 17 none] [load_image_contents gid 130 13 none]
+G r i none [to_array gid_image_loader 9 17 none] [load gid__decoding_bmp 16 13 none]
+G r i none [to_array gid_image_loader 9 17 none] [load gid__decoding_gif 17 13 none]
+G r i none [to_array gid_image_loader 9 17 none] [load gid__decoding_jpg 84 13 none]
+G r i none [to_array gid_image_loader 9 17 none] [load gid__decoding_png 75 13 none]
+G r i none [to_array gid_image_loader 9 17 none] [load gid__decoding_pnm 20 13 none]
+G r i none [to_array gid_image_loader 9 17 none] [load gid__decoding_tga 16 13 none]
+G r c none [to_array gid_image_loader 9 17 none] [attach_stream gid__buffering 4 13 none]
+G r c none [to_array gid_image_loader 9 17 none] [get_byte gid__buffering 13 13 none]
+G r s image_descriptor [to_array gid_image_loader 9 17 none] [image_descriptorIP gid 278 8 none]
+G r c none [to_array gid_image_loader 9 17 none] [read_intel gid__decoding_gif 36 13 none]
+G r c none [to_array gid_image_loader 9 17 none] [load_palette gid__color_tables 10 13 none]
+G r c none [to_array gid_image_loader 9 17 none] [read gid__decoding_jpg 59 13 none]
+G r c none [to_array gid_image_loader 9 17 none] [read_dqt gid__decoding_jpg 65 13 none]
+G r c none [to_array gid_image_loader 9 17 none] [read_dht gid__decoding_jpg 64 13 none]
+G r c none [to_array gid_image_loader 9 17 none] [read_dri gid__decoding_jpg 66 13 none]
+G r c none [to_array gid_image_loader 9 17 none] [read gid__decoding_png 60 13 none]
+G r c none [to_array gid_image_loader 9 17 none] [big_endian gid__decoding_png 45 13 none]
+G r c none [to_array gid_image_loader 9 17 none] [init gid__decoding_png__crc32 82 15 none]
+G r c none [to_array gid_image_loader 9 17 none] [update gid__decoding_png__crc32 86 15 none]
+G r c none [to_array gid_image_loader 9 17 none] [huft_build gid__decoding_png__huffman 75 13 none]
+G r c none [to_array gid_image_loader 9 17 none] [huft_free gid__decoding_png__huffman 72 13 none]
+G r c none [to_array gid_image_loader 9 17 none] [final gid__decoding_png__crc32 84 15 none]
+G r c none [to_array gid_image_loader 9 17 none] [get_integer gid__decoding_pnm 29 12 none]
+G r c none [to_array gid_image_loader 9 17 none] [convert gid__color_tables 16 13 none]
+X 1 ada.ads
+16K9*Ada 20e8 39|2r6 3r6 14r7 18r43 40|1r6 2r6 41r23 48r42 68r11 72r7 76r7
+X 2 a-calend.ads
+36K13*Calendar 409e17 40|1w10 41r27
+54O12*Day_Duration{duration} 40|41r36
+X 9 a-stream.ads
+36K13*Streams 87e16 39|2w10 18r47 40|2r10 48r46 68r15 72r11 76r11
+39H9*Root_Stream_Type 70e64 39|18r55 40|48r54
+X 10 a-ststio.ads
+39K21*Stream_IO 224e26 40|2w18 68r23 72r19 76r19
+42P9*Stream_Access(9|39R9) 40|70r22
+44P9*File_Type 40|69r22
+47n23*In_File{47E9} 40|72r47
+74U14*Open 40|72s29
+80U14*Close 40|76s29
+92V13*Stream{42P9} 40|73s23
+X 20 a-uncdea.ads
+20u15*Unchecked_Deallocation 39|3w10 14r11
+X 21 gid.ads
+55K9*GID 323e8 40|5w6 9r43 39r42 40r54 54r25 56r7 57r37 58r38
+57R8*Image_descriptor<6|43R9> 297e13 40|9r47 54r29
+63U13*Load_image_header 40|56s11
+85V12*Pixel_width{positive} 40|57s41
+86V12*Pixel_height{positive} 40|58s42
+102n31*nice{102E8} 40|40r58
+130u13*Load_image_contents 40|39r46
+X 22 gid.adb
+135U15 BMP_Load[25|16] 26|5b13[40|39]
+138U15 GIF_Load[27|17] 28|42b13[40|39]
+141U15 JPG_Load[29|84] 30|449b13[40|39]
+144U15 PNG_Load[31|75] 32|148b13[40|39]
+147U15 PNM_Load[34|20] 35|11b13[40|39]
+150U15 TGA_Load[36|16] 37|10b13[40|39]
+X 39 gid_image_loader.ads
+7K9*GID_Image_Loader 32l5 32e21 40|7b14 79l5 79t21
+9M10*Component<44|26M9> 10r55 40|28r44 30r19 40r13
+10A10*Raw_Data(9M10)<44|19I9> 11r33 14r35 40|44r29
+11P10*Raw_Data_Ptr(10A10) 14r45 21r42 26r68 40|11r45 51r41 63r67
+13U15*Free_Data[20|20]
+18U15*Load_Image 18=27 19=27 19=40 20>27 21<27 22<27 23>27 40|48b14 61l8
+. 61t18 74s7
+18c27 Source<9|39R9> 40|48b26 56m38
+19i27 Pixel_Width{44|19I9} 40|49b26 57m7 59r25
+19i40 Pixel_Height{44|19I9} 40|49b39 58m7 59r38
+20i27 Num_Components{44|19I9} 40|50b26 59r52
+21p27 Data_Ptr{11P10} 40|51b26 59m68 60r22
+22i27 Data_Length{44|19I9} 40|52b26 60m7
+23b27 Try_TGA{boolean} 40|53b26 56r46
+26U15*Load_File_To_Image 26>35 26<50 27<35 28=35 28=48 29>35 30>35 40|63b14
+. 77l8 77t26
+26a35 Path{string} 40|63b34 72r56
+26p50 Data_Access{11P10} 40|63b49 75m19
+27i35 Data_Length{44|19I9} 40|64b34 75m32
+28i35 Pixel_Width{44|19I9} 40|65b34 74m37
+28i48 Pixel_Height{44|19I9} 40|65b47 74m50
+29i35 Num_Components{44|19I9} 40|66b34 74r64
+30b35 Try_TGA{boolean} 40|67b34 75r45
+X 40 gid_image_loader.adb
+9U17 To_Array 9b17 9=27 10>27 10>34 10>42 11<27 46l11 46t19 59s7
+9r27 Header{21|57R8} 45m26
+10i27 Width{44|19I9} 19r71 44r44
+10i34 Height{44|19I9} 44r52
+10i42 Num_Components{44|19I9} 19r15 32r28 35r34 44r61
+11p27 Data_Access{39|11P10} 33r16 44m10
+13i10 Cur_Pos{44|19I9} 18m13 33r29 35m13 35r24
+16U20 Set_X_Y 16b20 16>29 16>32 20l14 20t21 40r24
+16i29 X{natural} 19r47
+16i32 Y{natural} 19r66
+28U20 Put_Pixel 28b20 28>31 28>34 28>37 28>40 36l14 36t23 40r33
+28m31 R{39|9M10} 30r33
+28m34 G{39|9M10} 30r36
+28m37 B{39|9M10} 30r39
+28m40 A{39|9M10} 30r42
+29a13 Input(39|9M10) 33r45
+32i17 I<47|35I9> 33r39 33r52
+38U20 Feedback 38>30 40r44
+38i30 Percents{natural}
+39U20 Content_Loader[21|130] 22|130b13 40|45s10
+41o10 Next_Frame{2|54O12} 45m34
+54r7 Header{21|57R8} 56m30 57r54 58r56 59m17 59r17
+69p7 Input_File{10|44P9} 72m35 72r35 73r31 76m36 76r36
+70p7 Input_Stream{10|42P9} 73m7 74r19
+X 41 gl.ads
+6K9*GL 39|5r6 9r27 10r29 19r62 20r44 22r45 27r53 28r70 29r52 40|10r59 12r19
+. 13r20 19r33 19r52 29r37 29r57 49r61 50r43 52r44 57r23 58r24 64r52 65r69
+. 66r51 41|46e7
+X 42 gl-algebra.ads
+10+9 Element_Type
+12V19 "+"{10+9} 43|7i19 45|7i19
+13V19 "-"{10+9} 43|8i19 45|8i19
+14V19 "-"{10+9} 43|9i19 45|9i19
+15V19 "*"{10+9} 43|10i19 45|10i19
+16V19 "/"{10+9} 45|11i19
+X 44 gl-types.ads
+8K12*Types 39|5w9 9r30 10r32 19r65 20r47 22r48 27r56 28r73 29r55 40|10r62
+. 12r22 13r23 19r36 19r55 29r40 29r60 49r64 50r46 52r47 57r26 58r27 64r55
+. 65r72 66r54 44|178e13
+19I9*Int<47|35I9> 39|10r38 19r71 20r53 22r54 27r62 28r79 29r61 40|10r68 12r28
+. 13r29 19r42 19r61 29r46 29r66 49r70 50r52 52r53 57r32 58r33 64r61 65r78
+. 66r60
+26M9*UByte<47|49M9> 39|9r36
+X 47 i-c.ads
+35I9*int<integer>
+49M9*unsigned_char
+X 50 system.ads
+67M9*Address
+X 66 s-memory.ads
+53V13*Alloc{50|67M9} 103i<c,__gnat_malloc>22
+68U14*Free 104i<c,__gnat_free>22
+76V13*Realloc{50|67M9} 105i<c,__gnat_realloc>22
+X 73 s-stalib.adb
+93U14 Break_Start 94i<c,__gnat_break_start>22
+

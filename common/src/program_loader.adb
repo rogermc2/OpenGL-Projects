@@ -19,17 +19,14 @@ package body Program_Loader is
 
    --  ------------------------------------------------------------------------
 
-   function Program_From (List : Shader_Sources)
-                           return GL.Objects.Programs.Program is
-      Shader_Program : GL.Objects.Programs.Program;
+   procedure Program_Add (Shader_Program : GL.Objects.Programs.Program;
+                          List           : Shader_Sources) is
    begin
-      Shader_Program.Initialize_Id;
-
       for I in List'Range loop
          declare
             My_Shader : GL.Objects.Shaders.Shader (List (I).Kind);
             File_Path : constant String :=
-              Ada.Strings.Unbounded.To_String (List (I).Path);
+                          Ada.Strings.Unbounded.To_String (List (I).Path);
          begin
             if Ada.Directories.Exists (File_Path) then
                My_Shader.Initialize_Id;
@@ -39,10 +36,10 @@ package body Program_Loader is
             else
                Put_Line ("File " & File_Path & " not found.");
                raise Shader_Loading_Error;
-
             end if;
          end;
       end loop;
+
 
       Shader_Program.Link;
       if not Shader_Program.Link_Status then
@@ -51,6 +48,17 @@ package body Program_Loader is
          Put_Line (GL.Objects.Programs.Info_Log (Shader_Program));
          raise Shader_Loading_Error;
       end if;
+   end Program_Add;
+
+   --  ------------------------------------------------------------------------
+
+   function Program_From (List : Shader_Sources)
+                          return GL.Objects.Programs.Program is
+      Shader_Program : GL.Objects.Programs.Program;
+   begin
+      Shader_Program.Initialize_Id;
+
+      Program_Add (Shader_Program, List);
 
       GL.Objects.Shaders.Release_Shader_Compiler;
       return Shader_Program;
@@ -64,7 +72,7 @@ package body Program_Loader is
    --  ------------------------------------------------------------------------
 
    function Src (Path : String; Kind : GL.Objects.Shaders.Shader_Type)
-                  return Shader_Source is
+                 return Shader_Source is
    begin
       return Shader_Source'(
                             Path => Ada.Strings.Unbounded.To_Unbounded_String (Path),

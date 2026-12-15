@@ -1,0 +1,201 @@
+V "GNAT Lib v2020"
+A -O0
+A -gnatA
+A -gnat12
+A -gnatwa
+A -gnatwl
+A -gnatwe
+A -fstack-check=specific
+A -gnaty3
+A -gnatya
+A -gnatyb
+A -gnatyc
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyi
+A -gnatyk
+A -gnatyl
+A -gnatym
+A -gnatyN
+A -gnatyp
+A -gnatyr
+A -gnatyt
+A -g
+A -mtune=core2
+A -mmacosx-version-min=10.15.0
+A -fPIC
+A -feliminate-unused-debug-symbols
+P SS ZX
+
+RN
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTION_PROPAGATION
+RV NO_EXCEPTIONS
+RV NO_IO
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U initialize%b		initialize.adb		a1255177 NE OO SU
+W ada%s			ada.ads			ada.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+W gl%s			gl.adb			gl.ali
+W gl.toggles%s		gl-toggles.adb		gl-toggles.ali
+W glfw%s		glfw.adb		glfw.ali
+W glfw.input%s		glfw-input.adb		glfw-input.ali
+W glfw.input.mouse%s	glfw-input-mouse.ads	glfw-input-mouse.ali
+W glfw.windows%s	glfw-windows.adb	glfw-windows.ali
+W glfw.windows.context%s  glfw-windows-context.adb  glfw-windows-context.ali
+W glfw.windows.hints%s	glfw-windows-hints.adb	glfw-windows-hints.ali
+W utilities%s		utilities.adb		utilities.ali
+
+U initialize%s		initialize.ads		3b701138 EE NE OO SU
+W glfw%s		glfw.adb		glfw.ali
+W glfw.windows%s	glfw-windows.adb	glfw-windows.ali
+
+D ada.ads		20200228061809 76789da1 ada%s
+D a-except.ads		20200228061809 a7106115 ada.exceptions%s
+D a-finali.ads		20200228061809 bf4f806b ada.finalization%s
+D a-ioexce.ads		20200228061809 e4a01f64 ada.io_exceptions%s
+D a-numeri.ads		20200228061809 bb51c45a ada.numerics%s
+D a-ngelfu.ads		20200228061809 55716239 ada.numerics.generic_elementary_functions%s
+D a-stream.ads		20200228061809 119b8fb3 ada.streams%s
+D a-tags.ads		20200228061809 edddc8f0 ada.tags%s
+D a-textio.ads		20200228061809 aef4d56d ada.text_io%s
+D a-unccon.ads		20200228061809 0e9b276f ada.unchecked_conversion%s
+D gl.ads		20200619120920 b5cd5543 gl%s
+D gl-algebra.ads	20200619120920 41bc17e5 gl.algebra%s
+D gl-attributes.ads	20200619120920 2608f8cc gl.attributes%s
+D gl-buffers.ads	20200619120920 32f14426 gl.buffers%s
+D gl-culling.ads	20200619120920 1388c76d gl.culling%s
+D gl-low_level.ads	20200619120920 3e559055 gl.low_level%s
+D gl-low_level-enums.ads  20200620022306 04ba208e gl.low_level.enums%s
+D gl-matrices.ads	20200619120920 7eb1e31d gl.matrices%s
+D gl-objects.ads	20200619120920 0f493599 gl.objects%s
+D gl-objects-buffers.ads  20200620022306 45102380 gl.objects.buffers%s
+D gl-objects-lists.ads	20200619120920 96b9f2bc gl.objects.lists%s
+D gl-objects-programs.ads  20200620022306 793f7946 gl.objects.programs%s
+D gl-objects-shaders.ads  20200620022306 9f6d1d96 gl.objects.shaders%s
+D gl-objects-shaders-lists.ads  20200619120920 eb291c74 gl.objects.shaders.lists%s
+D gl-pixels.ads		20200619120920 0629bde8 gl.pixels%s
+D gl-toggles.ads	20200620022306 af19f39b gl.toggles%s
+D gl-types.ads		20200619120920 6bd15da3 gl.types%s
+D gl-types-colors.ads	20200619120920 323d62ec gl.types.colors%s
+D gl-uniforms.ads	20200619120920 463cde62 gl.uniforms%s
+D gl-vectors.ads	20200619120920 236bf575 gl.vectors%s
+D glfw.ads		20200619120920 ada68d8e glfw%s
+D glfw-input.ads	20200619120920 cc20d32a glfw.input%s
+D glfw-input-keys.ads	20200619120920 b0d52173 glfw.input.keys%s
+D glfw-input-mouse.ads	20200619120920 725dacf3 glfw.input.mouse%s
+D glfw-monitors.ads	20200619120920 8a5ba4bb glfw.monitors%s
+D glfw-windows.ads	20200619120920 12766f7a glfw.windows%s
+D glfw-windows-context.ads  20200619120920 34036718 glfw.windows.context%s
+D glfw-windows-hints.ads  20200619120920 5b965b96 glfw.windows.hints%s
+D initialize.ads	20190318064434 29067e42 initialize%s
+D initialize.adb	20190318064434 5eb6126c initialize%b
+D interfac.ads		20200228061809 5ab55268 interfaces%s
+D i-c.ads		20200228061809 c624fa43 interfaces.c%s
+D i-cpoint.ads		20200228061809 ee8a93ec interfaces.c.pointers%s
+D i-cstrea.ads		20200228061809 e53d8b8e interfaces.c_streams%s
+D maths.ads		20200629000840 8f4547d2 maths%s
+D system.ads		20200228061809 085b6ffb system%s
+D s-crtl.ads		20200228061809 0ebbdb71 system.crtl%s
+D s-exctab.ads		20200228061809 54135002 system.exception_table%s
+D s-ficobl.ads		20200228061809 078245e4 system.file_control_block%s
+D s-finmas.ads		20200228061809 7811a767 system.finalization_masters%s
+D s-finroo.ads		20200228061809 4ff27390 system.finalization_root%s
+D s-parame.ads		20200228061809 4752c4cb system.parameters%s
+D s-pooglo.ads		20200228061809 ede33ef8 system.pool_global%s
+D s-secsta.ads		20200327060539 9b3ab94b system.secondary_stack%s
+D s-soflin.ads		20200228061809 a7318a92 system.soft_links%s
+D s-stache.ads		20200228061809 a37c21ec system.stack_checking%s
+D s-stalib.ads		20200228061809 6b7a13f2 system.standard_library%s
+D s-stoele.ads		20200228061809 2dc34a04 system.storage_elements%s
+D s-stopoo.ads		20200313060446 e9fa2dd8 system.storage_pools%s
+D s-stposu.ads		20200317060514 e251976f system.storage_pools.subpools%s
+D s-stratt.ads		20200424050625 9a2744e9 system.stream_attributes%s
+D s-traent.ads		20200228061809 005bf670 system.traceback_entries%s
+D s-unstyp.ads		20200319060539 5ecf7212 system.unsigned_types%s
+D s-wchcon.ads		20200228061809 1b7d22d2 system.wch_con%s
+D utilities.ads		20200211021911 75606926 utilities%s
+G a e
+G c Z s b [initialize standard 3 11 none]
+G r c none [initialize standard 3 11 none] [set_minimum_opengl_version glfw__windows__hints 45 14 none]
+G r c none [initialize standard 3 11 none] [set_forward_compat glfw__windows__hints 49 14 none]
+G r c none [initialize standard 3 11 none] [set_profile glfw__windows__hints 53 14 none]
+G r c none [initialize standard 3 11 none] [set_debug_context glfw__windows__hints 51 14 none]
+G r c none [initialize standard 3 11 none] [set_samples glfw__windows__hints 33 14 none]
+G r c none [initialize standard 3 11 none] [init glfw__windows 30 14 none]
+G r c none [initialize standard 3 11 none] [make_current glfw__windows__context 13 14 none]
+G r c none [initialize standard 3 11 none] [enable_callback glfw__windows 92 14 none]
+G r c none [initialize standard 3 11 none] [set_cursor_mode glfw__windows 59 14 none]
+G r c none [initialize standard 3 11 none] [disable gl__toggles 36 14 none]
+G r c none [initialize standard 3 11 none] [show_gl_data utilities 86 14 none]
+X 1 ada.ads
+16K9*Ada 20e8 40|2r6 2r23
+X 9 a-textio.ads
+57K13*Text_IO 727e16 40|2w10 2r27
+508U14*Put_Line 40|59s7
+X 11 gl.ads
+6K9*GL 46e7 40|4r6 52r4 52r24
+X 12 gl-algebra.ads
+10+9 Element_Type
+12V19 "+"{10+9} 18|7i19 30|7i19
+13V19 "-"{10+9} 18|8i19 30|8i19
+14V19 "-"{10+9} 18|9i19 30|9i19
+15V19 "*"{10+9} 18|10i19 30|10i19
+16V19 "/"{10+9} 30|11i19
+X 26 gl-toggles.ads
+6K12*Toggles 123e15 40|4w9 52r7 52r27
+14n20*Blend{11E9} 40|52r35
+36U14*Disable 40|52s15
+X 31 glfw.ads
+6K9*Glfw 43e9 39|1r6 3r45 40|6w6 7r6 8r6 9r6 10r6 14r45 19r36 20r36 29r7
+. 31r7 32r7 32r39 33r7 35r7 40r29 41r29 42r29 43r6 47r4
+10I12*Size{42|35I9} 40|40r34 41r34
+X 32 glfw-input.ads
+4K14*Input 23e15 40|7r11 42r34 43r11
+X 34 glfw-input-mouse.ads
+4K20*Mouse 30e21 40|7w17 42r40 43r17
+10E9*Cursor_Mode 10e50 40|42r46
+10n33*Hidden{10E9} 40|43r23
+X 36 glfw-windows.ads
+12K14*Windows 136e17 39|1w11 3r50 40|8w11 9r11 10r11 14r50 19r41 20r41 29r12
+. 31r12 32r12 32r44 33r12 35r12 47r9
+14R9*Window<3|43R9> 132e14 39|3r58 40|14r58
+19K12*Callbacks 25e17 40|19r49 20r49
+22n31*Size{22E12} 40|19r59
+24n48*Key{22E12} 40|20r59
+30U14*Init 40|46s16
+59U14*Set_Cursor_Mode 40|51s16
+92U14*Enable_Callback 40|19s19 20s19
+X 37 glfw-windows-context.ads
+4K22*Context 58e25 40|9w19 32r52 47r17
+6n49*Core_Profile{6E9} 40|32r60
+13U14*Make_Current 40|47s25
+X 38 glfw-windows-hints.ads
+6K22*Hints 57e23 40|10w19 29r20 31r20 32r20 33r20 35r20
+33U14*Set_Samples 40|35s26
+45U14*Set_Minimum_OpenGL_Version 40|29s26
+49U14*Set_Forward_Compat 40|31s26
+51U14*Set_Debug_Context 40|33s26
+53U14*Set_Profile 40|32s26
+X 39 initialize.ads
+3U11*Initialize 3=23 4>23 4>46 40|14b11 62l5 62t15
+3r23 Main_Window{36|14R9} 40|14b23 19r7 20r7 46r4 47m39 47r39 51r4
+4a23 Window_Title{string} 40|15b23 46r51
+4b46 Show_Data{boolean} 40|15b46 53r7
+X 40 initialize.adb
+17U14 Enable_Callbacks 17b14 21l8 21t24 48s4
+25U14 Set_Window_Hints 25b14 36l8 36t24 45s4
+26i7 Min_Major_Version{integer} 30r12
+27i7 Minor_Version{integer} 30r31
+40i4 Window_Width{31|10I12} 46r22
+41i4 Window_Height{31|10I12} 46r36
+42e4 Cursor{34|10E9} 51r33
+X 42 i-c.ads
+35I9*int<integer>
+X 65 utilities.ads
+12K9*Utilities 40|12w6 54r7 65|88e14
+86U14*Show_GL_Data 40|54s17
+

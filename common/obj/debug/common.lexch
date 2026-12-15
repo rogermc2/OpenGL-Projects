@@ -1,0 +1,27 @@
+[LIBRARY PATH]
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/common/debug/libcommon.a
+[OBJECT FILES]
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/common/obj/debug/controls.o
+20200629052315
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/common/obj/debug/initialize.o
+20200629052315
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/common/obj/debug/load_bmp_file.o
+20200629052315
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/common/obj/debug/load_dds.o
+20200629052314
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/common/obj/debug/load_object_file.o
+20200629052314
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/common/obj/debug/load_vb_object.o
+20200629052313
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/common/obj/debug/maths.o
+20200629052314
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/common/obj/debug/program_loader.o
+20200629052314
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/common/obj/debug/quaternions.o
+20200629052311
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/common/obj/debug/text_management.o
+20200629052315
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/common/obj/debug/utilities.o
+20200629052315
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/common/obj/debug/vbo_indexer.o
+20200629052315

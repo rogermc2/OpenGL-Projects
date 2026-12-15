@@ -1,0 +1,331 @@
+V "GNAT Lib v2020"
+A -gnatA
+A -gnat12
+A -gnatwa
+A -gnatwl
+A -gnatwe
+A -fstack-check=specific
+A -gnaty3
+A -gnatya
+A -gnatyb
+A -gnatyc
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyi
+A -gnatyk
+A -gnatyl
+A -gnatym
+A -gnatyN
+A -gnatyp
+A -gnatyr
+A -gnatyt
+A -mtune=core2
+A -mmacosx-version-min=10.15.0
+A -fPIC
+P SS ZX
+
+RN
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTION_PROPAGATION
+RV NO_EXCEPTIONS
+RV NO_FLOATING_POINT
+RV NO_IO
+RV NO_NESTED_FINALIZATION
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U load_object_file2%b	load_object_file2.adb	c00ef09b NE OO PK
+W ada%s			ada.ads			ada.ali
+Z ada.exceptions%s	a-except.adb		a-except.ali
+W ada.float_text_io%s	a-flteio.ads		a-flteio.ali
+W ada.integer_text_io%s	a-inteio.ads		a-inteio.ali
+W ada.io_exceptions%s	a-ioexce.ads		a-ioexce.ali
+W ada.strings%s		a-string.ads		a-string.ali
+W ada.strings.unbounded%s  a-strunb.adb		a-strunb.ali
+Z ada.tags%s		a-tags.adb		a-tags.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+W ada.text_io.unbounded_io%s  a-tiunio.ads	a-tiunio.ali
+Z system.concat_3%s	s-conca3.adb		s-conca3.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.standard_library%s  s-stalib.adb	s-stalib.ali
+
+U load_object_file2%s	load_object_file2.ads	fd5690f0 EE NE OO PK
+W gl%s			gl.adb			gl.ali
+W gl.types%s		gl-types.ads		gl-types.ali
+
+D ada.ads		20200228061809 76789da1 ada%s
+D a-charac.ads		20200228061809 2d3ec45b ada.characters%s
+D a-chlat1.ads		20200228061809 66457d31 ada.characters.latin_1%s
+D a-except.ads		20200228061809 a7106115 ada.exceptions%s
+D a-finali.ads		20200228061809 bf4f806b ada.finalization%s
+D a-flteio.ads		20200228061809 e18a47a0 ada.float_text_io%s
+D a-inteio.ads		20200228061809 f64b89a4 ada.integer_text_io%s
+D a-ioexce.ads		20200228061809 e4a01f64 ada.io_exceptions%s
+D a-stream.ads		20200228061809 119b8fb3 ada.streams%s
+D a-string.ads		20200228061809 90ac6797 ada.strings%s
+D a-strmap.ads		20200228061809 e8bb714a ada.strings.maps%s
+D a-strunb.ads		20200304060543 1656705b ada.strings.unbounded%s
+D a-suteio.ads		20200228061809 26d8e9aa ada.strings.unbounded.text_io%s
+D a-tags.ads		20200228061809 edddc8f0 ada.tags%s
+D a-textio.ads		20200228061809 aef4d56d ada.text_io%s
+D a-tiflio.ads		20200228061809 bf196650 ada.text_io.float_io%s
+D a-tiinio.ads		20200228061809 390edddb ada.text_io.integer_io%s
+D a-tiunio.ads		20200228061809 759c6b0c ada.text_io.unbounded_io%s
+D a-unccon.ads		20200228061809 0e9b276f ada.unchecked_conversion%s
+D gl.ads		20200619120920 b5cd5543 gl%s
+D gl-algebra.ads	20200619120920 41bc17e5 gl.algebra%s
+D gl-matrices.ads	20200619120920 7eb1e31d gl.matrices%s
+D gl-types.ads		20200619120920 6bd15da3 gl.types%s
+D gl-vectors.ads	20200619120920 236bf575 gl.vectors%s
+D interfac.ads		20200228061809 5ab55268 interfaces%s
+D i-c.ads		20200228061809 c624fa43 interfaces.c%s
+D i-cpoint.ads		20200228061809 ee8a93ec interfaces.c.pointers%s
+D i-cstrea.ads		20200228061809 e53d8b8e interfaces.c_streams%s
+D load_object_file2.ads	20210530075327 9687cd53 load_object_file2%s
+D load_object_file2.adb	20210530112820 68d62292 load_object_file2%b
+D system.ads		20200228061809 085b6ffb system%s
+D s-atocou.ads		20200228061809 b45c2d8d system.atomic_counters%s
+D s-conca3.ads		20200228061809 0b705ca5 system.concat_3%s
+D s-crtl.ads		20200228061809 0ebbdb71 system.crtl%s
+D s-exctab.ads		20200228061809 54135002 system.exception_table%s
+D s-ficobl.ads		20200228061809 078245e4 system.file_control_block%s
+D s-finmas.ads		20200228061809 7811a767 system.finalization_masters%s
+D s-finroo.ads		20200228061809 4ff27390 system.finalization_root%s
+D s-memory.ads		20200228061809 597d6634 system.memory%s
+D s-parame.ads		20200228061809 4752c4cb system.parameters%s
+D s-secsta.ads		20200327060539 9b3ab94b system.secondary_stack%s
+D s-soflin.ads		20200228061809 a7318a92 system.soft_links%s
+D s-stache.ads		20200228061809 a37c21ec system.stack_checking%s
+D s-stalib.ads		20200228061809 6b7a13f2 system.standard_library%s
+D s-stalib.adb		20200228061809 f2fe2716 system.standard_library%b
+D s-stoele.ads		20200228061809 2dc34a04 system.storage_elements%s
+D s-stopoo.ads		20200313060446 e9fa2dd8 system.storage_pools%s
+D s-stposu.ads		20200317060514 e251976f system.storage_pools.subpools%s
+D s-stratt.ads		20200424050625 9a2744e9 system.stream_attributes%s
+D s-traent.ads		20200228061809 005bf670 system.traceback_entries%s
+D s-unstyp.ads		20200319060539 5ecf7212 system.unsigned_types%s
+D s-wchcon.ads		20200228061809 1b7d22d2 system.wch_con%s
+G a e
+G c Z s b [load_object load_object_file2 6 15 none]
+G c Z s b [load_object load_object_file2 10 15 none]
+G c Z s b [mesh_size load_object_file2 13 13 none]
+G c Z b b [parse_face_data load_object_file2 11 14 none]
+G c Z b b [parse load_object_file2 14 14 none]
+G c Z b b [parse load_object_file2 16 14 none]
+G c Z b b [read_index load_object_file2 18 14 none]
+G c Z b b [data_from_faces load_object_file2 23 14 none]
+G c Z b b [get_array_sizes load_object_file2 66 14 none]
+G c Z b b [load_data load_object_file2 113 14 none]
+X 1 ada.ads
+16K9*Ada 20e8 30|2r6 3r6 4r6 5r6 6r6 6r23 7r6 12r22 14r33 16r37 18r33 69r11
+. 71r18 102r12 113r36 119r11 130r10 163r24 195r12 220r11 222r27 239r12 251r22
+. 264r33 267r11 273r7 276r7 287r37 289r11 294r7 297r7 300r7 306r33 308r11
+. 322r11
+X 6 a-flteio.ads
+20K13*Float_Text_IO[16|46] 30|3w10 273r11 276r11 294r11 297r11 300r11
+X 7 a-inteio.ads
+18K13*Integer_Text_IO[17|46] 30|4w10 322r15
+X 8 a-ioexce.ads
+18K13*IO_Exceptions 30e22 30|2w10 102r16 195r16 239r16
+23X4*Name_Error 30|102r30 195r30 239r30
+X 10 a-string.ads
+16K13*Strings 35e16 30|5r10 12r26 14r37 16r41 18r37 69r15 119r15 220r15 251r26
+. 264r37 267r15 287r41 289r15 306r37 308r15
+X 12 a-strunb.ads
+82K21*Unbounded 758e26 30|5w18 12r34 14r45 16r49 18r45 69r23 119r23 220r23
+. 251r34 264r45 267r23 287r49 289r23 306r45 308r23
+87R9*Unbounded_String<5|43R9> 741e14 30|12r44 14r55 16r59 18r55 72r18 121r28
+. 122r28 224r27 251r44 264r55 287r59 306r55
+92V13*Length{natural} 30|270s38 291s38 309s38
+103V13*To_Unbounded_String{87R9} 30|83s18 229s18
+116V13*To_String{string} 30|84s19 131s19 132s44 139s56 142s56 230s19 273s30
+. 276s30 294s30 297s30 300s30 322s36
+191V13*Element{character} 30|314s10 318s10
+216V13*Unbounded_Slice{87R9} 30|132s18 139s30 142s30
+X 15 a-textio.ads
+57K13*Text_IO 727e16 30|6w10 6r27 7r10 71r22 113r40 130r14 163r28 222r31
+64P9*File_Type 30|71r30 113r48 163r36 222r39
+66n23*In_File{66E9} 30|81r22 182r30 227r22
+114U14*Open 30|81s7 182s10 227s7
+129U14*Close 30|99s7 185s10 235s7
+312V13*End_Of_File{boolean} 30|82s17 129s17 228s17
+492V13*Get_Line{string} 30|83s39 229s39
+508U14*Put_Line 30|104s10 107s10 197s10 200s10 241s10 244s10
+X 16 a-tiflio.ads
+93U14*Get 30|273s25[6|20] 276s25[6|20] 294s25[6|20] 297s25[6|20] 300s25[6|20]
+X 17 a-tiinio.ads
+90U14*Get 30|322s31[7|18]
+X 18 a-tiunio.ads
+25K21*Unbounded_IO 61e29 30|7w18 130r22
+52U14*Get_Line=55:42 30|130s35
+X 20 gl.ads
+6K9*GL 46e7 29|2r6 7r40 8r40 9r40 11r40 12r40 13r51 30|13r51 15r30 17r34
+. 19r63 23r47 24r47 25r47 27r46 28r51 29r51 30r51 31r11 32r11 67r65 70r11
+. 114r43 115r43 116r43 118r43 120r11 160r42 161r42 162r42 164r24 165r24 166r24
+. 169r24 174r14 207r42 208r42 211r20 219r52 221r11 252r52 255r21 265r30 268r11
+. 274r11 277r11 281r14 281r28 288r41 295r15 295r24 299r15 299r24 301r15 301r24
+. 307r63 323r20
+25n31*X{25E9} 30|274r14 295r18
+25n34*Y{25E9} 30|277r14 281r17 281r31 299r18
+25n37*Z{25E9} 30|301r18
+26E12*Index_3D{25E9} 30|48r22 255r24
+X 21 gl-algebra.ads
+10+9 Element_Type
+12V19 "+"{10+9} 22|7i19 24|7i19
+13V19 "-"{10+9} 22|8i19 24|8i19
+14V19 "-"{10+9} 22|9i19 24|9i19
+15V19 "*"{10+9} 22|10i19 24|10i19
+16V19 "/"{10+9} 24|11i19
+32A9*Vector2<24|15A9[25[23|103]]>(24|6F9[25[23|103]])<20|25E9> 30|15r47[23|103]
+. 265r47[23|103]
+33A9*Vector3<24|15A9[27[23|78]]>(24|6I9[27[23|78]])<20|25E9> 30|13r65[23|78]
+. 17r51[23|103] 35r34[23|78] 36r34[23|78] 37r34[23|78] 252r66[23|78] 288r58[23|103]
+80A9*Vector2_Array(32A9[23|103])<23|19I9> 29|8r57[23|103] 12r57[23|103] 30|24r64[23|103]
+. 29r68[23|103] 115r60[23|103] 161r59[23|103] 176r35[23|103] 208r59[23|103]
+81A9*Vector3_Array(33A9[23|103])<23|19I9> 29|7r57[23|103] 9r57[23|103] 11r57[23|103]
+. 30|23r64[23|103] 25r64[23|103] 27r60[23|78] 28r68[23|103] 30r68[23|103]
+. 114r60[23|103] 116r60[23|103] 118r57[23|78] 160r59[23|103] 162r59[23|103]
+. 175r35[23|103] 177r35[23|103] 178r32[23|78] 179r32[23|78] 180r32[23|78]
+. 207r59[23|103] 211r37[23|103]
+X 23 gl-types.ads
+8K12*Types 178e13 29|2w9 7r43 8r43 9r43 11r43 12r43 13r54 30|13r54 15r33
+. 17r37 19r66 23r50 24r50 25r50 27r49 28r54 29r54 30r54 32r14 67r68 70r14
+. 114r46 115r46 116r46 118r46 120r14 160r45 161r45 162r45 164r27 165r27 166r27
+. 169r27 174r17 207r45 208r45 211r23 219r55 221r14 252r55 265r33 268r14 288r44
+. 295r27 299r27 301r27 307r66 323r23
+19I9*Int<26|35I9> 29|13r60 30|19r72 38r29 39r29 40r29 41r29 67r74 124r28
+. 125r28 126r28 127r28 164r33 165r33 166r33 169r33 219r61 223r27 307r72 323r29
+31F9*Single<26|66F9> 30|274r20 277r20 295r33 299r33 301r33
+78K12*Ints[21|18] 30|13r60 27r55 35r29 36r29 37r29 118r52 178r27 179r27 180r27
+. 252r61
+103K12*Singles[21|18] 29|7r49 8r49 9r49 11r49 12r49 30|15r39 17r43 23r56
+. 24r56 25r56 28r60 29r60 30r60 114r52 115r52 116r52 160r51 161r51 162r51
+. 175r27 176r27 177r27 207r51 208r51 211r29 265r39 288r50
+X 24 gl-vectors.ads
+15A9*Vector(23|31F9)<20|25E9>
+X 26 i-c.ads
+35I9*int<integer>
+66F9*C_float<float>
+X 29 load_object_file2.ads
+4K9*Load_Object_File2 15l5 15e22 30|9b14 330l5 330t22
+6U15*Load_Object 6>28 7<25 8<25 9<25 30|159b14 202l8 202t19 213s10
+6a28 File_Name{string} 30|159b27 171r24 182r39 197r57
+7a25 Vertices{21|81A9[23|103]} 30|160b27 190m30
+8a25 UVs{21|80A9[23|103]} 30|161b27 190m40
+9a25 Normals{21|81A9[23|103]} 30|162b27 190m45
+10U15*Load_Object 10>28 11<25 12<25 30|206b14 215l8 215t19
+10a28 File_Name{string} 30|206b27 211r68 213r23
+11a25 Vertices{21|81A9[23|103]} 30|207b27 213m34
+12a25 UVs{21|80A9[23|103]} 30|208b27 213m44
+13V13*Mesh_Size{23|19I9} 13>24 30|211s57 219b13 246l8 246t17
+13a24 File_Name{string} 30|219b24 227r31 241r55
+X 30 load_object_file2.adb
+11U14 Parse_Face_Data 12>8 13<8 13<22 13<32 149s16 250b14 260l8 260t23
+12r8 Mesh_String{12|87R9} 251b8 256r22 257r22 258r22
+13a8 Vertex_Index{21|33A9[23|78]} 252b8 256m42 256r42
+13a22 UV_Index{21|33A9[23|78]} 252b22 257m42 257r42
+13a32 Normal_Index{21|33A9[23|78]} 252b32 258m42 258r42
+14U14 Parse 14>21 15<21 15>56 140s22 264b14 283l8 283t13
+14r21 UV_String{12|87R9} 264b21 270r46 273r41 276r41
+15a21 UV{21|32A9[23|103]} 265b21 274m7 277m7 281m10 281r24
+15b56 DDS_Format{boolean} 266b21 280r10
+16U14 Parse 16>21 17<21 137s22 143s22 287b14 302l8 302t13
+16r21 Vertex_String{12|87R9} 287b21 291r46 294r41 297r41 300r41
+17a21 Vertex{21|33A9[23|103]} 288b21 295m7 299m7 301m7
+18U14 Read_Index 18>26 19=26 19<51 256s10 257s10 258s10 306b14 326l8 326t18
+18r26 Data{12|87R9} 306b26 309r46 314r19 318r19 322r47
+19i26 Start{positive} 307b26 310r30 314r25 319m11 324m11
+19i51 Index{23|19I9} 307b51 320m11 323m11
+23U14 Data_From_Faces 23b14 23>31 24>31 25>31 26>31 26>47 26>59 28<31 29<31
+. 30<31 62l8 62t23 188s13
+23a31 Raw_Vertices{21|81A9[23|103]} 55r43
+24a31 Raw_UVs{21|80A9[23|103]} 57r46
+25a31 Raw_Normals{21|81A9[23|103]} 59r42
+26a31 Vertex_Indices{21|81A9[23|78]} 45r33
+26a47 UV_Indices{21|81A9[23|78]} 43r20 46r30
+26a59 Normal_Indices{21|81A9[23|78]} 47r34
+28a31 Mesh_Vertices{21|81A9[23|103]} 55m13
+29a31 Mesh_UVs{21|80A9[23|103]} 57m21
+30a31 Mesh_Normals{21|81A9[23|103]} 59m13
+35a7 Raw_Vertex_Indices{21|33A9[23|78]} 45m10 51r33
+36a7 Raw_UVs_Indices{21|33A9[23|78]} 46m10 52r30
+37a7 Raw_Normals_Indices{21|33A9[23|78]} 47m10 53r33
+38i7 Raw_Vertex_Index{23|19I9} 51m13 55r57
+39i7 Raw_UVs_Index{23|19I9} 52m13 56r16 57r55
+40i7 Raw_Normal_Index{23|19I9} 53m13 59r55
+41i7 Mesh_Index{23|19I9} 49m13 49r27 55r28 57r31 59r27
+43i11 Index<26|35I9> 45r49 46r42 47r50
+48e14 elem{20|26E12} 51r53 52r47 53r54
+66U14 Get_Array_Sizes 66b14 66>31 66<52 66<66 67<31 67<45 68<31 68<43 109l8
+. 109t23 171s7
+66a31 File_Name{string} 81r31 104r61
+66i52 Vertex_Count{23|19I9} 75m7 88m31 88r47
+66i66 UV_Count{23|19I9} 76m7 89m31 89r43
+67i31 Normal_Count{23|19I9} 77m7 90m31 90r47
+67i45 Indices_Count{23|19I9} 78m7 95m25 95r42
+68i31 Mesh_Count{integer} 79m7 93m25 93r39
+68i43 Usemtl_Count{integer} 80m7 94m25 94r41
+71p7 File_ID{15|64P9} 81m13 81r13 82r30 83r49 99m14 99r14
+72r7 Text{12|87R9} 83m10 84r30
+73a7 Label{string} 84m10 85r15 87r21
+113U14 Load_Data 113b14 113>25 114=25 115=25 116=25 117=25 117=42 117=55
+. 155l8 155t17 183s10
+113p25 File_ID{15|64P9} 129r30 130r45
+114a25 Vertices{21|81A9[23|103]} 137m35 137r35
+115a25 UVs{21|80A9[23|103]} 140m35 140r35
+116a25 Normals{21|81A9[23|103]} 143m35 143r35
+117a25 Vertex_Indicies{21|81A9[23|78]} 149m39 149r39
+117a42 UV_Indicies{21|81A9[23|78]} 150m33 150r33
+117a55 Normal_Indicies{21|81A9[23|78]} 151m33 151r33
+121r7 Line{12|87R9} 130m54 131r30 132r35 132r55 139r47 139r67 142r47 142r67
+122r7 Data{12|87R9} 132m10 137r29 139m22 140r29 142m22 143r29 149r33
+123a7 Label{string} 131m10 133r15 135r21
+124i7 Vertex_Index{23|19I9} 136m31 136r47 137r45
+125i7 UV_Index{23|19I9} 138m32 138r44 140r40
+126i7 Normal_Index{23|19I9} 141m31 141r47 143r44
+127i7 Mesh_Vertice_Index{23|19I9} 148m26 148r48 149r56 150r46 151r50
+163p7 Text_File_ID{15|64P9} 182m16 182r16 183r21 185m17 185r17
+164i7 Num_Vertices{23|19I9} 171m35 175r55
+165i7 UV_Count{23|19I9} 171m49 176r55
+166i7 Normal_Count{23|19I9} 171m59 177r55
+167i7 Mesh_Count{integer} 172m38
+168i7 Usemtl_Count{integer} 172m50
+169i7 Vertex_Count{23|19I9} 172m24 178r52 179r52 180r52 187r13
+175a10 Raw_Vertices{21|81A9[23|103]} 183m35 183r35 188r30
+176a10 Raw_UVs{21|80A9[23|103]} 183m49 183r49 188r44
+177a10 Raw_Normals{21|81A9[23|103]} 183m58 183r58 188r53
+178a10 Vertex_Indices{21|81A9[23|78]} 184m21 184r21 189r30
+179a10 UV_Indices{21|81A9[23|78]} 184m37 184r37 189r46
+180a10 Normal_Indices{21|81A9[23|78]} 184m49 184r49 189r58
+211a10 Normals{21|81A9[23|103]} 213m49
+222p7 File_ID{15|64P9} 227m13 227r13 228r30 229r49 235m14 235r14
+223i7 Mesh_Vertex_Count{23|19I9} 232m13 232r34 236r14
+224r7 Text{12|87R9} 229m10 230r30
+225a7 Label{string} 230m10 231r13
+253i7 Start{positive} 256m35 256r35 257m35 257r35 258m35 258r35
+255e11 indice{20|26E12} 256r56 257r52 258r56
+269i7 Next{natural} 273r53 273m75 275m7 275r15 276r52 276m74
+270i7 Size{natural} 273r61 276r60
+271f7 Value{float} 273m68 274r28 276m67 277r28
+290i7 Next{natural} 294r57 294m79 296m7 296r15 297r57 297m79 298m7 298r15
+. 300r57 300m79
+291i7 Size{natural} 294r65 297r65 300r65
+292f7 Value{float} 294m72 295r41 297m72 299r41 300m72 301r41
+309i7 Size{natural} 322r61
+310i7 Pos{positive} 315m10 315r17 318r25 319r20 322r54
+311i7 Last_Pos{positive} 322m75 324r20
+312i7 Value{integer} 322m68 323r34
+X 31 system.ads
+67M9*Address
+X 39 s-memory.ads
+53V13*Alloc{31|67M9} 103i<c,__gnat_malloc>22
+68U14*Free 104i<c,__gnat_free>22
+76V13*Realloc{31|67M9} 105i<c,__gnat_realloc>22
+X 45 s-stalib.adb
+93U14 Break_Start 94i<c,__gnat_break_start>22
+

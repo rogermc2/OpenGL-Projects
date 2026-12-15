@@ -1,0 +1,212 @@
+V "GNAT Lib v2021"
+A -gnatA
+A -g
+A -gnat12
+A -fstack-check=specific
+A -gnato
+A -gnatVD
+A -gnatwa
+A -gnatwl
+A -gnatyN
+A -gnatyM100
+A -gnatya
+A -gnatyb
+A -gnatyc
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyk
+A -gnatyl
+A -gnatyp
+A -gnatyr
+A -gnatyt
+A -mmacosx-version-min=11.5.0
+A -mtune=core2
+A -fPIC
+A -feliminate-unused-debug-symbols
+P ZX
+
+RN
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTION_PROPAGATION
+RV NO_EXCEPTIONS
+RV NO_FLOATING_POINT
+RV NO_IO
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U vbo_indexer%b		vbo_indexer.adb		aedd5164 NE OO PK
+W ada%s			ada.ads			ada.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+
+U vbo_indexer%s		vbo_indexer.ads		b54b71b1 EE NE OO PK
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W gl%s			gl.adb			gl.ali
+W gl.types%s		gl-types.ads		gl-types.ali
+
+D ada.ads		20210520051131 76789da1 ada%s
+D a-except.ads		20210520051128 946f3014 ada.exceptions%s
+D a-ioexce.ads		20210520051128 e4a01f64 ada.io_exceptions%s
+D a-stream.ads		20210520051129 119b8fb3 ada.streams%s
+D a-string.ads		20210520051129 90ac6797 ada.strings%s
+D a-sttebu.ads		20210520051129 18209c64 ada.strings.text_buffers%s
+D a-stuten.ads		20210520051129 808c40ad ada.strings.utf_encoding%s
+D a-tags.ads		20210520051130 9eaa38c6 ada.tags%s
+D a-textio.ads		20210520051130 aef4d56d ada.text_io%s
+D a-unccon.ads		20210520051130 0e9b276f ada.unchecked_conversion%s
+D gl.ads		20220223093014 b5cd5543 gl%s
+D gl-algebra.ads	20220223093014 41bc17e5 gl.algebra%s
+D gl-matrices.ads	20220223093014 7eb1e31d gl.matrices%s
+D gl-types.ads		20220223093014 0a16d3b3 gl.types%s
+D gl-vectors.ads	20220223093014 236bf575 gl.vectors%s
+D interfac.ads		20210520051132 edec285f interfaces%s
+D i-c.ads		20210520051132 d9beded9 interfaces.c%s
+D i-cpoint.ads		20210520051132 ee8a93ec interfaces.c.pointers%s
+D i-cstrea.ads		20210520051132 e53d8b8e interfaces.c_streams%s
+D system.ads		20210520051135 5e074051 system%s
+D s-crtl.ads		20210520051132 0ebbdb71 system.crtl%s
+D s-exctab.ads		20210520051132 54135002 system.exception_table%s
+D s-ficobl.ads		20210520051132 078245e4 system.file_control_block%s
+D s-parame.ads		20210520051134 4752c4cb system.parameters%s
+D s-putima.ads		20210520051134 4e095881 system.put_images%s
+D s-secsta.ads		20210520051134 9b3ab94b system.secondary_stack%s
+D s-soflin.ads		20210520051134 a7318a92 system.soft_links%s
+D s-stache.ads		20210520051134 a37c21ec system.stack_checking%s
+D s-stalib.ads		20210520051134 472fbca8 system.standard_library%s
+D s-stoele.ads		20210520051134 2dc34a04 system.storage_elements%s
+D s-stoele.adb		20210520051134 ed88f8fb system.storage_elements%b
+D s-traent.ads		20210520051134 26a8d361 system.traceback_entries%s
+D s-unstyp.ads		20210520051134 2b077493 system.unsigned_types%s
+D s-wchcon.ads		20210520051135 1b7d22d2 system.wch_con%s
+D unchconv.ads		20210520051135 ca2f9e18 unchecked_conversion%s
+D vbo_indexer.ads	20190318064434 bf5da202 vbo_indexer%s
+D vbo_indexer.adb	20220223234246 bf74260b vbo_indexer%b
+G a e
+G c Z s b [index_vbo vbo_indexer 8 14 none]
+G c Z s b [index_vbo vbo_indexer 18 14 none]
+G c Z s s [indices_arrayIP vbo_indexer 6 9 none]
+G c Z b b [is_near vbo_indexer 6 13 none]
+G c Z b b [get_similar_vertex_index vbo_indexer 10 14 none]
+G c Z b b [get_similar_vertex_index vbo_indexer 42 14 none]
+X 1 ada.ads
+16K9*Ada 20e8 37|2r6 2r23
+X 9 a-textio.ads
+58K13*Text_IO 725e16 37|2w10 2r27
+506U14*Put_Line 37|118s10 169s10
+X 11 gl.ads
+6K9*GL 46e7 36|2r6 6r33 6r59 8r42 9r42 10r42 11r46 12r46 13r46 14r46 15r46
+. 16r46 18r42 19r42 20r46 21r46 22r46 23r46 24r46 37|6r31 11r24 12r24 13r24
+. 14r24 15r24 16r24 17r28 18r11 24r41 24r70 25r34 25r63 26r34 26r63 27r29
+. 27r53 28r29 28r53 29r33 29r61 30r33 30r61 31r33 31r61 33r23 43r24 44r24
+. 45r24 46r24 47r28 48r11 54r41 54r70 55r34 55r63 56r34 56r63 57r29 57r53
+. 58r29 58r53 60r23 69r42 70r42 71r42 72r46 73r46 74r46 75r46 76r46 77r46
+. 78r11 79r11 89r24 124r42 125r42 126r46 127r46 128r46 129r46 130r46 131r11
+. 132r11 143r24 175r31 176r11
+25n31*X{25E9} 37|24r44 24r73 27r32 27r56 29r36 29r64 54r44 54r73 57r32 57r56
+25n34*Y{25E9} 37|25r37 25r66 28r32 28r56 30r36 30r64 55r37 55r66 58r32 58r56
+25n37*Z{25E9} 37|26r37 26r66 31r36 31r64 56r37 56r66 89r27 143r27
+X 12 gl-algebra.ads
+10+9 Element_Type
+12V19 "+"{10+9} 13|7i19 15|7i19
+13V19 "-"{10+9} 13|8i19 15|8i19
+14V19 "-"{10+9} 13|9i19 15|9i19
+15V19 "*"{10+9} 13|10i19 15|10i19
+16V19 "/"{10+9} 15|11i19
+32A9*Vector2<15|15A9[25[14|105]]>(15|6F9[25[14|105]])<11|25E9> 37|12r41[14|105]
+. 44r41[14|105]
+33A9*Vector3<15|15A9[27[14|105]]>(15|6F9[27[14|105]])<11|25E9> 37|11r41[14|105]
+. 13r41[14|105] 43r41[14|105] 87r30[14|105] 141r30[14|105]
+80A9*Vector2_Array(32A9[14|105])<14|19I9> 36|9r59[14|105] 12r63[14|105] 19r59[14|105]
+. 21r63[14|105] 37|15r41[14|105] 46r41[14|105] 70r59[14|105] 73r63[14|105]
+. 125r59[14|105] 127r63[14|105]
+81A9*Vector3_Array(33A9[14|105])<14|19I9> 36|8r59[14|105] 10r59[14|105] 11r63[14|105]
+. 13r63[14|105] 18r59[14|105] 20r63[14|105] 37|14r41[14|105] 16r41[14|105]
+. 45r41[14|105] 69r59[14|105] 71r59[14|105] 72r63[14|105] 74r63[14|105] 124r59[14|105]
+. 126r63[14|105]
+X 14 gl-types.ads
+8K12*Types 180e13 36|2w9 6r36 6r62 8r45 9r45 10r45 11r49 12r49 13r49 14r49
+. 15r49 16r49 18r45 19r45 20r49 21r49 22r49 23r49 24r49 37|6r34 11r27 12r27
+. 13r27 14r27 15r27 16r27 17r31 18r14 33r26 43r27 44r27 45r27 46r27 47r31
+. 48r14 60r26 69r45 70r45 71r45 72r49 73r49 74r49 75r49 76r49 77r49 79r14
+. 124r45 125r45 126r49 127r49 128r49 129r49 130r49 132r14 175r34 176r14
+19I9*Int<17|35I9> 36|6r42 6r68 16r55 24r55 37|77r55 80r37 86r24 107r27 108r22
+. 109r26 113r22 130r55 133r37 140r24 159r27 160r22 164r22
+22I12*Size{19I9} 36|15r55 23r55 37|76r55 82r28 129r55 135r28
+28M9*UInt<17|44M9> 37|17r37 33r32 47r37 60r32 81r28 83r28 134r28 136r28
+31F9*Single<17|71F9> 37|6r40 175r40
+37A9*UInt_Array(28M9)<19I9> 36|14r55 22r55 37|75r55 128r55
+105K12*Singles[12|18] 36|8r51 9r51 10r51 11r55 12r55 13r55 18r51 19r51 20r55
+. 21r55 37|11r33 12r33 13r33 14r33 15r33 16r33 43r33 44r33 45r33 46r33 69r51
+. 70r51 71r51 72r55 73r55 74r55 87r22 124r51 125r51 126r55 127r55 141r22
+X 15 gl-vectors.ads
+15A9*Vector(14|31F9)<11|25E9>
+X 17 i-c.ads
+35I9*int<integer>
+44M9*unsigned
+71F9*C_float<float>
+X 36 vbo_indexer.ads
+4K9*VBO_Indexer 25l5 25e16 37|4b14 183l5 183t16
+6A9*Indices_Array(14|19I9)<14|19I9>
+8U14*Index_VBO 8>25 9>25 10>25 11<25 12<25 13<25 14<25 15<25 16<25 37|69b14
+. 120l8 120t17
+8a25 Vertices_In{12|81A9[14|105]} 37|69b25 80r44 97r36 107r47
+9a25 UVs_In{12|80A9[14|105]} 37|70b25 97r56 108r42
+10a25 Normals_In{12|81A9[14|105]} 37|71b25 97r71 109r46
+11a25 Vertices_Out{12|81A9[14|105]} 37|72b25 86r29 88m13 98r36 107m13
+12a25 UVs_Out{12|80A9[14|105]} 37|73b25 90m16 98r50 108m13
+13a25 Normals_Out{12|81A9[14|105]} 37|74b25 92m13 98r59 109m13
+14a25 VBO_Indices{14|37A9} 37|75b25 103m13 110m13
+15i25 Last_VBO_Index{14|22I12} 37|76b25 114m7
+16i25 Last_Vertex{14|19I9} 37|77b25 113m7
+18U14*Index_VBO 18>25 19>25 20<25 21<25 22<25 23<25 24<25 37|124b14 171l8
+. 171t17
+18a25 Vertices_In{12|81A9[14|105]} 37|124b25 133r44 150r36 159r47
+19a25 UVs_In{12|80A9[14|105]} 37|125b25 150r56 160r42
+20a25 Vertices_Out{12|81A9[14|105]} 37|126b25 140r29 142m13 151r36 159m13
+21a25 UVs_Out{12|80A9[14|105]} 37|127b25 144m16 151r50 160m13
+22a25 VBO_Indices{14|37A9} 37|128b25 155m13 161m13
+23i25 Last_VBO_Index{14|22I12} 37|129b25 165m7
+24i25 Last_Vertex{14|19I9} 37|130b25 164m7
+X 37 vbo_indexer.adb
+6V13 Is_Near{boolean} 6>22 6>26 24s19 25s12 26s12 27s12 28s12 29s12 30s12
+. 31s12 54s19 55s12 56s12 57s12 58s12 175b13 179l8 179t15
+6f22 V1{14|31F9} 175b22 178r24
+6f26 V2{14|31F9} 175b26 178r19
+10U14 Get_Similar_Vertex_Index 10b14 11>7 12>7 13>7 14>7 15>7 16>7 17<7 17<43
+. 38l8 38t32 97s10
+11a7 Vertices_In{12|33A9[14|105]} 24r28 25r21 26r21
+12a7 UVs_In{12|32A9[14|105]} 27r21 28r21
+13a7 Normals_In{12|33A9[14|105]} 29r21 30r21 31r21
+14a7 Vertices_Out{12|81A9[14|105]} 23r20 24r48 25r41 26r41
+15a7 UVs_Out{12|80A9[14|105]} 27r36 28r36
+16a7 Normals_Out{12|81A9[14|105]} 29r40 30r40 31r40
+17m7 Result{14|28M9} 21m7 33m13
+17b43 Found{boolean} 20m7 24m10 32r13
+23i11 Index<17|35I9> 24r62 25r55 26r55 27r45 28r45 29r53 30r53 31r53 33r38
+42U14 Get_Similar_Vertex_Index 42b14 43>7 44>7 45>7 46>7 47<7 47<43 65l8
+. 65t32 150s10
+43a7 Vertices_In{12|33A9[14|105]} 54r28 55r21 56r21
+44a7 UVs_In{12|32A9[14|105]} 57r21 58r21
+45a7 Vertices_Out{12|81A9[14|105]} 53r20 54r48 55r41 56r41
+46a7 UVs_Out{12|80A9[14|105]} 57r36 58r36
+47m7 Result{14|28M9} 51m7 60m13
+47b43 Found{boolean} 50m7 54m10 59r13
+53i11 Index<17|35I9> 54r62 55r55 56r55 57r45 58r45 60r38
+80i7 In_Size{14|19I9} 96r24
+81m7 Index{14|28M9} 99m36 103r48
+82i7 VBO_Indices_Index{14|22I12} 100m10 100r31 103r26 110r26 114r26
+83m7 Out_Index{14|28M9} 106m13 106r26 107r32 108r27 109r31 110r48 113r27
+84b7 Found{boolean} 99m43 101r13
+86i11 Vert<17|35I9> 88r27 90r25 92r26
+87e14 elem{11|25E9} 88r34 89r16 90r32 92r33
+96i11 Vert<17|35I9> 97r49 97r64 97r83 107r60 108r50 109r58
+133i7 In_Size{14|19I9} 149r24
+134m7 Index{14|28M9} 151m59 155r48
+135i7 VBO_Indices_Index{14|22I12} 152m10 152r31 155r26 161r26 165r26
+136m7 Out_Index{14|28M9} 158m13 158r26 159r32 160r27 161r48 164r27
+137b7 Found{boolean} 151m66 153r13
+140i11 Vert<17|35I9> 142r27 144r25
+141e14 elem{11|25E9} 142r34 143r16 144r32
+149i11 Vert<17|35I9> 150r49 150r64 159r60 160r50
+

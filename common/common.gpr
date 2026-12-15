@@ -1,23 +1,19 @@
-with "/System/Volumes/Data/Ada_Source/OpenGLAda/opengl-glfw/opengl-glfw.gpr";
-with "opengl.gpr";
+with "opengl-glfw";
+with "opengl-text";
+with "opengl";
+with "../deps/gid/gid";
 
-library project Common is
+project Common is
 
-   for Source_Dirs use ("src", "/System/Volumes/Data/Ada_Source/OpenGLAda/opengl-text/src", "/System/Volumes/Data/Ada_Source/deps/FreeTypeAda/src");
+   for Source_Dirs use ("src");
    for Object_Dir use "obj";
    for Library_Name use "common";
    for Library_Dir use ".";
    for Library_Ali_Dir use "lib";
 
-   package Compiler is
-      for Default_Switches ("ada") use
-        ("-gnat2022", "-gnatwa", "-gnatwl", "-gnatwe",
-         "-fstack-check", "-gnaty3abcefhiklmNprt", "-E", "-gnatW8");
+   package Compiler extends Opengl.Compiler is
+      for Default_Switches ("ada") use ("-gnat12", "-fstack-check", "-E", "-gnato", "-gnatVD", "-gnatwal", "-gnatyNM100abcefhklprt");
    end Compiler;
-   
-   package Binder is
-      for Default_Switches ("ada") use ("-Es");
-   end Binder;
 
 end Common;
 

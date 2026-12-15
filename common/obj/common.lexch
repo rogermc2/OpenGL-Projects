@@ -1,0 +1,35 @@
+[LIBRARY PATH]
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/common/libcommon.a
+[OBJECT FILES]
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/common/obj/controls.o
+20220227235127
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/common/obj/initialize.o
+20220227235127
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/common/obj/initialize_with_callbacks.o
+20220227235123
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/common/obj/input_callback.o
+20220227235123
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/common/obj/load_bmp_file.o
+20220227235127
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/common/obj/load_dds.o
+20220227235124
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/common/obj/load_obj_file.o
+20220227235126
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/common/obj/load_object_file.o
+20220227235124
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/common/obj/load_vb_object.o
+20220227235122
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/common/obj/maths.o
+20220227235123
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/common/obj/program_loader.o
+20220227235123
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/common/obj/quaternions.o
+20220227235120
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/common/obj/scissor_api.o
+20220227235124
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/common/obj/text_management.o
+20220227235126
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/common/obj/utilities.o
+20220227235125
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/common/obj/vbo_indexer.o
+20220227235127

@@ -11,7 +11,7 @@ with Maths;
 package body Controls is
     Half_Pi            : constant Single := 0.5 * Ada.Numerics.Pi;
     --  Position, position of camera.
-    Position           : GL.Types.Singles.Vector3 := [0.0, 0.0, 5.0];
+    Position           : GL.Types.Singles.Vector3 := (0.0, 0.0, 5.0);
     Horizontal_Angle   : Single := Ada.Numerics.Pi;
     Vertical_Angle     : Single := 0.0;
     Initial_View_Angle : constant Maths.Degree := 45.0;
@@ -21,7 +21,7 @@ package body Controls is
 
     --  ------------------------------------------------------------------------
 
-    Procedure Compute_Matrices_From_Inputs (Window : in out Glfw.Windows.Window;
+    procedure Compute_Matrices_From_Inputs (Window : in out Glfw.Windows.Window;
            Projection_Matrix, View_Matrix : in out GL.Types.Singles.Matrix4) is
         use GL.Types.Singles;
         use Glfw.Input;
@@ -66,11 +66,11 @@ package body Controls is
         Vertical_Angle := Vertical_Angle +
           Mouse_Speed * Delta_Time * (Half_Window_Height - Single (Y_Position));
 
-        Direction := [Cos (Vertical_Angle) * Sin (Horizontal_Angle),
-                       Sin (Vertical_Angle),
-                       Cos (Vertical_Angle) * Cos (Horizontal_Angle)];
-        Right := [Sin (Horizontal_Angle - Half_Pi), 0.0,
-                  Cos (Horizontal_Angle - Half_Pi)];
+        Direction := (Cos (Vertical_Angle) * Sin (Horizontal_Angle),
+                      Sin (Vertical_Angle),
+                      Cos (Vertical_Angle) * Cos (Horizontal_Angle));
+        Right := (Sin (Horizontal_Angle - Half_Pi), 0.0,
+                  Cos (Horizontal_Angle - Half_Pi));
         Up := Singles.Cross_Product (Right, Direction);
 
         if Window'Access.Key_State (Keys.Up) = Pressed then

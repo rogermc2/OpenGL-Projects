@@ -1,0 +1,73 @@
+V "GNAT Lib v2021"
+A -gnatA
+A -gnat12
+A -fstack-check=specific
+A -gnato
+A -gnatVD
+A -gnatwa
+A -gnatwl
+A -gnatyN
+A -gnatyM100
+A -gnatya
+A -gnatyb
+A -gnatyc
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyk
+A -gnatyl
+A -gnatyp
+A -gnatyr
+A -gnatyt
+A -mmacosx-version-min=10.15.0
+A -mtune=core2
+A -fPIC
+P ZX
+
+RN
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U scissor_api%s		scissor_api.ads		cb4b17cc NE OO PK
+W gl%s			gl.adb			gl.ali
+W gl.types%s		gl-types.ads		gl-types.ali
+
+D ada.ads		20210520051131 76789da1 ada%s
+D a-unccon.ads		20210520051130 0e9b276f ada.unchecked_conversion%s
+D gl.ads		20220223093014 b5cd5543 gl%s
+D gl-algebra.ads	20220223093014 41bc17e5 gl.algebra%s
+D gl-matrices.ads	20220223093014 7eb1e31d gl.matrices%s
+D gl-types.ads		20220223093014 0a16d3b3 gl.types%s
+D gl-vectors.ads	20220223093014 236bf575 gl.vectors%s
+D interfac.ads		20210520051132 edec285f interfaces%s
+D i-c.ads		20210520051132 d9beded9 interfaces.c%s
+D i-cpoint.ads		20210520051132 ee8a93ec interfaces.c.pointers%s
+D scissor_api.ads	20220223234246 c15dc47f scissor_api%s
+D system.ads		20210520051135 5e074051 system%s
+D s-exctab.ads		20210520051132 54135002 system.exception_table%s
+D s-parame.ads		20210520051134 4752c4cb system.parameters%s
+D s-stalib.ads		20210520051134 472fbca8 system.standard_library%s
+G a e
+G c Z s s [set_scissor_rectangle scissor_api 6 14 none]
+X 3 gl.ads
+6K9*GL 46e7 11|2r6 2r20
+X 4 gl-algebra.ads
+10+9 Element_Type
+12V19 "+"{10+9} 5|7i19 7|7i19
+13V19 "-"{10+9} 5|8i19 7|8i19
+14V19 "-"{10+9} 5|9i19 7|9i19
+15V19 "*"{10+9} 5|10i19 7|10i19
+16V19 "/"{10+9} 7|11i19
+X 6 gl-types.ads
+8K12*Types 180e13 11|2w9 2r23
+19I9*Int<9|35I9> 11|6r44
+22I12*Size{19I9} 11|6r65
+X 9 i-c.ads
+35I9*int<integer>
+X 11 scissor_api.ads
+4K9*Scissor_API 10l5 10e16
+6U14*Set_Scissor_Rectangle 6>37 6>40 6>49 6>56 7b<c,glScissor>22
+6i37 X{6|19I9}
+6i40 Y{6|19I9}
+6i49 Width{6|22I12}
+6i56 Height{6|22I12}
+

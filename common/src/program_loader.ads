@@ -11,7 +11,10 @@ package Program_Loader is
     Shader_Loading_Error : exception;
 
     function Src (Path : String; Kind : GL.Objects.Shaders.Shader_Type)
-      return Shader_Source;
+                  return Shader_Source;
+
+    procedure Program_Add (Shader_Program : GL.Objects.Programs.Program;
+                           List : Shader_Sources);
 
     function Program_From (List : Shader_Sources)
       return GL.Objects.Programs.Program;
