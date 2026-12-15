@@ -1,12 +1,15 @@
 
 with GL.Objects.Vertex_Arrays;
 with GL.Objects.Buffers;
+with GL.Objects.Textures;
 with GL.Types; use GL.Types;
 
 with Sprite_Types;
 
 package Sprite_Functions is
 
+   function Get_Current_Frame (Sprite_ID : Positive)
+       return GL.Objects.Textures.Texture;
    function Get_Position (Sprite_ID : Positive) return Sprite_Types.Point;
    procedure Flip_Horizontal (Sprite_ID : Positive; Value : Boolean);
    procedure Flip_Vertical (Sprite_ID : Positive; Value : Boolean);

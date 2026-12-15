@@ -1,9 +1,8 @@
 
 with Ada.Text_IO; use Ada.Text_IO;
 
-with GL.Objects.Textures;
-
 with GL.Blending;
+with GL.Objects.Textures.Targets;
 with GL.Toggles;
 
 with Sprite_Types; use Sprite_Types;
@@ -12,11 +11,10 @@ with Sprite_Types; use Sprite_Types;
 package body Sprite_Functions is
 
    Current_Frame   : Natural := 0;
-   Is_Sprite_Sheet : Boolean;
-   Position        : Point;
+   Is_Sprite_Sheet : Boolean := False;
+   --  Position        : Point;
    Sprites         : Sprite_List;
-   Sprite_Record   : Sprite_Data;
-   Robot_Textures  : Texture_List;
+   --  Robot_Textures  : Texture_List;
 
    function Get_Current_Frame (Sprite_ID : Positive)
        return GL.Objects.Textures.Texture is
@@ -132,10 +130,11 @@ package body Sprite_Functions is
 
    procedure Render (Sprite_ID : Positive) is
       use GL.Blending;
+      use GL.Objects.Textures;
       use GL.Toggles;
-      aSprite : constant Sprite_Data := Sprite_List.Element (Sprite_ID);
+      aSprite : constant Sprite_Data := Sprites.Element (Sprite_ID);
       aTexture   : constant Texture :=
-                     Sprite_Data.Textures.Element (aSprite.Texture_Index);
+                     aSprite.Textures.Element (aSprite.Texture_Index);
       X          : constant Natural := aSprite.Position.X;
       Y          : constant Natural := aSprite.Position.Y;
       W          : constant Natural := aSprite.Frame_Size.Width;
@@ -150,7 +149,9 @@ package body Sprite_Functions is
                Set_Blend_Func (Src_Factor => Src_Alpha,
                      Dst_Factor => One_Minus_Src_Alpha);
          end if;
-         Texture_2D.Bind (aSprite.Current_Frame);
+
+         GL.Objects.Textures.Targets.Texture_2D.Bind
+            (aSprite.Textures.Element (aSprite.Texture_Index));
       end if;
 
    end Render;
