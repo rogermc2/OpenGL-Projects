@@ -17,6 +17,7 @@ procedure Game_Loop (Main_Window : in out Glfw.Windows.Window) is
       Back_Colour : constant GL.Types.Colors.Color := (1.0, 1.0, 1.0, 1.0);
    begin
       Utilities.Clear_Background_Colour_And_Depth (Back_Colour);
+      Clear_Colour_Buffer_And_Depth (Back_Colour);
 
    exception
       when others =>

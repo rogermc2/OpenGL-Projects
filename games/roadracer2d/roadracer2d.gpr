@@ -13,17 +13,15 @@ project Roadracer2d is
    for Exec_Dir use ".";
    for Main use ("roadracer.adb");
 
-   -- package Compiler is
-   --    for Default_Switches ("Ada") use Roadracer2d_Config.Ada_Compiler_Switches;
-   -- end Compiler;
+   package Compiler is
+      for Default_Switches ("Ada") use Roadracer2d_Config.Ada_Compiler_Switches;
+   end Compiler;
 
-   -- package Binder is
-   --    for Switches ("Ada") use ("-Es"); --  Symbolic traceback
-   -- end Binder;
+   package Binder is
+      for Switches ("Ada") use ("-Es"); --  Symbolic traceback
+   end Binder;
 
    package Builder renames OpenGL.Builder;
-   package Compiler renames OpenGL.Compiler;
-   package Binder renames OpenGL.Binder;
 
    package Install is
       for Artifacts (".") use ("share");
