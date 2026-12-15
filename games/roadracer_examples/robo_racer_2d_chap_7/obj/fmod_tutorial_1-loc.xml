@@ -1,0 +1,806 @@
+<?xml version="1.0"?>
+<Locations >
+  <Project>
+    <vfs_file />
+    <file_marker column=" 14" line=" 23" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod-api.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod-api.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 100" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 100" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 83" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 14" line=" 82" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 14" line=" 23" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod-api.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 43" line=" 12" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod-api.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 83" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 36" line=" 27" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod-api.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 83" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 14" line=" 74" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 10" line=" 217" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod_common.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 83" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 47" line=" 75" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 83" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 85" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 83" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 36" line=" 27" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod-api.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 10" line=" 217" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod_common.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 36" line=" 27" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod-api.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 83" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 47" line=" 75" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 47" line=" 75" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 77" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 77" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 77" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 77" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 83" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 77" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 14" line=" 74" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 23" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 14" line=" 74" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 11" line=" 72" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 23" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 11" line=" 72" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 14" line=" 74" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 83" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 43" line=" 26" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 83" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 101" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 24" line=" 17" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 14" line=" 74" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 23" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 14" line=" 74" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 83" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 47" line=" 75" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 83" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 14" line=" 82" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 14" line=" 23" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod-api.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 36" line=" 27" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod-api.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 34" line=" 24" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod-api.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 36" line=" 27" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod-api.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 41" line=" 25" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod-api.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 36" line=" 27" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod-api.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 10" line=" 217" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod_common.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 34" line=" 24" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod-api.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 10" line=" 224" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod_common.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 48" line=" 25" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod-api.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 10" line=" 221" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod_common.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 47" line=" 25" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod-api.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 101" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 14" line=" 82" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 83" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 47" line=" 75" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 47" line=" 75" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 77" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 47" line=" 75" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 77" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 77" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 47" line=" 75" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 77" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 77" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 77" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 77" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 77" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 77" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 77" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 77" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 77" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 77" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 43" line=" 24" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 10" line=" 224" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod_common.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 11" line=" 72" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 10" line=" 224" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod_common.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 14" line=" 82" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 11" line=" 72" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 47" line=" 75" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 11" line=" 72" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 83" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 11" line=" 72" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 23" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 11" line=" 72" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 14" line=" 82" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 83" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 100" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 46" line=" 16" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 33" line=" 74" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 46" line=" 14" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 100" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 36" line=" 15" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 33" line=" 74" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 38" line=" 73" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 10" line=" 118" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod_common.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 43" line=" 13" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 10" line=" 224" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod_common.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 83" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 2" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 44" line=" 23" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 10" line=" 309" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod_common.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 62" line=" 23" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 2" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 28" line=" 23" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 37" line=" 12" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 10" line=" 309" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod_common.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 43" line=" 24" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 28" line=" 23" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 28" line=" 24" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 30" line=" 27" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 4" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 33" line=" 74" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 61" line=" 15" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 36" line=" 77" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 53" line=" 16" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 100" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 22" line=" 13" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 100" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 22" line=" 13" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 69" line=" 100" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 22" line=" 13" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 69" line=" 100" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 101" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 42" line=" 100" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 101" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 30" line=" 100" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 14" line=" 23" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 11" line=" 72" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 14" line=" 82" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 42" line=" 100" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 225" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod_common.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 30" line=" 100" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 14" line=" 23" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 14" line=" 82" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 11" line=" 72" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 35" line=" 3" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 14" line=" 669" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 73" line=" 106" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod-api.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 42" line=" 17" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod-api.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod_common.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 10" line=" 34" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod_common.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod_common.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 30" line=" 65" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod_common.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 64" line=" 420" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod_common.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 30" line=" 65" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod_common.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 53" line=" 74" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod_common.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 30" line=" 65" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod_common.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 30" line=" 402" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod_common.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 44" line=" 411" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod_common.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 62" line=" 403" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod_common.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 44" line=" 410" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod_common.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 60" line=" 404" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod_common.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 65" line=" 420" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod_common.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 51" line=" 19" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod-api.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 13" line=" 203" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod_common.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod-api.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 29" line=" 21" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod-api.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 49" line=" 20" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod-api.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 14" line=" 20" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 14" line=" 63" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 43" line=" 57" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 41" line=" 57" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 14" line=" 16" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod-api.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 51" line=" 54" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod-api.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 26" line=" 66" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 28" line=" 68" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 15" line=" 6" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 9" line=" 69" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 16" line=" 58" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 9" line=" 66" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 25" line=" 90" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 71" line=" 91" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 72" line=" 95" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 71" line=" 91" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 64" line=" 98" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 36" line=" 97" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 98" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 14" line=" 99" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 44" line=" 90" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/fmod-api.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 53" line=" 95" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 4" line=" 17" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 53" line=" 95" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 4" line=" 17" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/audio_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker current="true" column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_7/src/main.c</vfs_file>
+    </file_marker>
+  </Project>
+</Locations>

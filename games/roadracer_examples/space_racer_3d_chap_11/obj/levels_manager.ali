@@ -1,0 +1,60 @@
+V "GNAT Lib v2021"
+A -gnatA
+A -gnat12
+A -fstack-check=specific
+A -gnato
+A -gnatVD
+A -gnatwa
+A -gnatwl
+A -gnatyN
+A -gnatyM100
+A -gnatya
+A -gnatyb
+A -gnatyc
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyk
+A -gnatyl
+A -gnatyp
+A -gnatyr
+A -gnatyt
+A -mmacosx-version-min=10.15.0
+A -mtune=core2
+A -fPIC
+P ZX
+
+RN
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_IMPLICIT_LOOPS
+
+U levels_manager%b	levels_manager.adb	c7413401 NE OO PK
+
+U levels_manager%s	levels_manager.ads	33bd3b4e EE NE OO PK
+
+D levels_manager.ads	20220223234246 33bd3b4e levels_manager%s
+D levels_manager.adb	20220223234246 f4fc0f4f levels_manager%b
+D system.ads		20210520051135 5e074051 system%s
+G a e
+G c Z s b [get_game_state levels_manager 7 14 none]
+G c Z s b [set_game_state levels_manager 8 15 none]
+X 1 levels_manager.ads
+2K9*Levels_Manager 10l5 10e19 2|2b14 22l5 22t19
+4E10*Game_Status 6e61 7r36 8r39 2|4r30 8r36 15r39
+4n26*Game_Splash{4E10} 2|4r45
+4n39*Game_Loading{4E10}
+4n53*Game_Menu{4E10}
+4n64*Game_Credits{4E10}
+5n26*Game_Running{4E10}
+5n40*Game_Next_Level{4E10}
+5n57*Game_Paused{4E10}
+6n26*Game_Restart{4E10}
+6n40*Game_Over{4E10}
+6n51*Game_Quit{4E10}
+7V14*Get_Game_State{4E10} 2|8b14 11l9 11t23
+8U15*Set_Game_State 8>31 2|15b15 18l9 18t23
+8e31 State{4E10} 2|15b31 17r23
+X 2 levels_manager.adb
+4e4 Game_State{1|4E10} 10r17 17m9
+

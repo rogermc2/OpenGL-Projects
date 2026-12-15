@@ -1,0 +1,238 @@
+V "GNAT Lib v2021"
+A -gnatA
+A -gnat12
+A -fstack-check=specific
+A -gnato
+A -gnatVD
+A -gnatwa
+A -gnatwl
+A -gnatyN
+A -gnatyM100
+A -gnatya
+A -gnatyb
+A -gnatyc
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyk
+A -gnatyl
+A -gnatyp
+A -gnatyr
+A -gnatyt
+A -mmacosx-version-min=10.15.0
+A -mtune=core2
+A -fPIC
+P SS ZX
+
+RN
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTION_PROPAGATION
+RV NO_EXCEPTIONS
+RV NO_IO
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U load_buffers%b	load_buffers.adb	26ead59c NE OO PK
+W ada%s			ada.ads			ada.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+W gl%s			gl.adb			gl.ali
+W gl.attributes%s	gl-attributes.adb	gl-attributes.ali
+W gl.objects%s		gl-objects.adb		gl-objects.ali
+W gl.objects.buffers%s	gl-objects-buffers.adb	gl-objects-buffers.ali
+W gl.types%s		gl-types.ads		gl-types.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+W utilities%s		utilities.adb		utilities.ali
+
+U load_buffers%s	load_buffers.ads	dc92ab2c EE NE OO PK
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W load_obj_file%s	load_obj_file.adb	load_obj_file.ali
+W model%s		model.adb		model.ali
+
+D ada.ads		20210520051131 76789da1 ada%s
+D a-contai.ads		20210520051128 61e5e089 ada.containers%s
+D a-conhel.ads		20210520051128 20298884 ada.containers.helpers%s
+D a-convec.ads		20210520051128 5d39d84a ada.containers.vectors%s
+D a-except.ads		20210520051128 946f3014 ada.exceptions%s
+D a-finali.ads		20210520051128 bf4f806b ada.finalization%s
+D a-ioexce.ads		20210520051128 e4a01f64 ada.io_exceptions%s
+D a-iteint.ads		20210520051128 49a8bee2 ada.iterator_interfaces%s
+D a-numeri.ads		20210520051129 84bea7a3 ada.numerics%s
+D a-ngelfu.ads		20210520051129 e6ec3af5 ada.numerics.generic_elementary_functions%s
+D a-stream.ads		20210520051129 119b8fb3 ada.streams%s
+D a-string.ads		20210520051129 90ac6797 ada.strings%s
+D a-sttebu.ads		20210520051129 18209c64 ada.strings.text_buffers%s
+D a-stuten.ads		20210520051129 808c40ad ada.strings.utf_encoding%s
+D a-tags.ads		20210520051130 9eaa38c6 ada.tags%s
+D a-textio.ads		20210520051130 aef4d56d ada.text_io%s
+D a-unccon.ads		20210520051130 0e9b276f ada.unchecked_conversion%s
+D gl.ads		20220223093014 b5cd5543 gl%s
+D gl-algebra.ads	20220223093014 41bc17e5 gl.algebra%s
+D gl-attributes.ads	20220223093014 2608f8cc gl.attributes%s
+D gl-buffers.ads	20220223093014 32f14426 gl.buffers%s
+D gl-culling.ads	20220223093014 1388c76d gl.culling%s
+D gl-low_level.ads	20220223093014 4e4382b6 gl.low_level%s
+D gl-low_level-enums.ads  20220223093014 161d18c3 gl.low_level.enums%s
+D gl-matrices.ads	20220223093014 7eb1e31d gl.matrices%s
+D gl-objects.ads	20220223093014 0f493599 gl.objects%s
+D gl-objects-buffers.ads  20220223093014 bcd6617a gl.objects.buffers%s
+D gl-objects-lists.ads	20220223093014 96b9f2bc gl.objects.lists%s
+D gl-objects-programs.ads  20220223093014 793f7946 gl.objects.programs%s
+D gl-objects-shaders.ads  20220223093014 9f6d1d96 gl.objects.shaders%s
+D gl-objects-shaders-lists.ads  20220223093014 eb291c74 gl.objects.shaders.lists%s
+D gl-objects-vertex_arrays.ads  20220223093014 aec58335 gl.objects.vertex_arrays%s
+D gl-pixels.ads		20220223093014 0629bde8 gl.pixels%s
+D gl-types.ads		20220223093014 0a16d3b3 gl.types%s
+D gl-types-colors.ads	20220223093014 323d62ec gl.types.colors%s
+D gl-uniforms.ads	20220223093014 463cde62 gl.uniforms%s
+D gl-vectors.ads	20220223093014 236bf575 gl.vectors%s
+D glfw.ads		20220223093014 ada68d8e glfw%s
+D glfw-input.ads	20220223093014 cc20d32a glfw.input%s
+D glfw-input-keys.ads	20220223093014 b0d52173 glfw.input.keys%s
+D glfw-input-mouse.ads	20220223093014 2de9509d glfw.input.mouse%s
+D glfw-monitors.ads	20220223093014 8a5ba4bb glfw.monitors%s
+D glfw-windows.ads	20220223093014 3c539a88 glfw.windows%s
+D interfac.ads		20210520051132 edec285f interfaces%s
+D i-c.ads		20210520051132 d9beded9 interfaces.c%s
+D i-cpoint.ads		20210520051132 ee8a93ec interfaces.c.pointers%s
+D i-cstrea.ads		20210520051132 e53d8b8e interfaces.c_streams%s
+D load_buffers.ads	20220223234246 f231b2c9 load_buffers%s
+D load_buffers.adb	20220223234246 3b289fc3 load_buffers%b
+D load_obj_file.ads	20220223234246 f80c874a load_obj_file%s
+D maths.ads		20220223234246 d1fc1d18 maths%s
+D model.ads		20220223234246 d6af9eaf model%s
+D system.ads		20210520051135 5e074051 system%s
+D s-atocou.ads		20210520051132 b45c2d8d system.atomic_counters%s
+D s-crtl.ads		20210520051132 0ebbdb71 system.crtl%s
+D s-exctab.ads		20210520051132 54135002 system.exception_table%s
+D s-ficobl.ads		20210520051132 078245e4 system.file_control_block%s
+D s-finmas.ads		20210520051132 1ab4dba8 system.finalization_masters%s
+D s-finroo.ads		20210520051132 4ff27390 system.finalization_root%s
+D s-parame.ads		20210520051134 4752c4cb system.parameters%s
+D s-pooglo.ads		20210520051134 ede33ef8 system.pool_global%s
+D s-putima.ads		20210520051134 4e095881 system.put_images%s
+D s-secsta.ads		20210520051134 9b3ab94b system.secondary_stack%s
+D s-soflin.ads		20210520051134 a7318a92 system.soft_links%s
+D s-stache.ads		20210520051134 a37c21ec system.stack_checking%s
+D s-stalib.ads		20210520051134 472fbca8 system.standard_library%s
+D s-stoele.ads		20210520051134 2dc34a04 system.storage_elements%s
+D s-stoele.adb		20210520051134 ed88f8fb system.storage_elements%b
+D s-stopoo.ads		20210520051134 e9fa2dd8 system.storage_pools%s
+D s-stratt.ads		20210520051134 7bdda3fa system.stream_attributes%s
+D s-traent.ads		20210520051134 26a8d361 system.traceback_entries%s
+D s-unstyp.ads		20210520051134 2b077493 system.unsigned_types%s
+D s-wchcon.ads		20210520051135 1b7d22d2 system.wch_con%s
+D unchconv.ads		20210520051135 ca2f9e18 unchecked_conversion%s
+D utilities.ads		20220223234246 d1cf67fe utilities%s
+G a e
+G c Z s b [load_buffers load_buffers 8 15 none]
+G c Z b b [to_array3 load_buffers 14 14 none]
+G c Z b b [to_uint_array load_buffers 16 14 none]
+G r c none [load_buffers load_buffers 8 15 none] [set_vertex_count model 38 14 none]
+G r c none [load_buffers load_buffers 8 15 none] [set_indices_size model 32 14 none]
+G r c none [load_buffers load_buffers 8 15 none] [bind_vertex_vbo model 12 14 none]
+G r c none [load_buffers load_buffers 8 15 none] [load_vertex_buffer utilities 40 14 none]
+G r c none [load_buffers load_buffers 8 15 none] [set_vertex_attrib_pointer gl__attributes 31 14 none]
+G r c none [load_buffers load_buffers 8 15 none] [enable_vertex_attrib_array gl__attributes 45 14 none]
+G r c none [load_buffers load_buffers 8 15 none] [bind_element_vbo model 10 14 none]
+G r c none [load_buffers load_buffers 8 15 none] [load_element_buffer utilities 32 14 none]
+X 1 ada.ads
+16K9*Ada 20e8 49|2r6 2r23
+X 2 a-contai.ads
+22I9*Count_Type<integer>
+X 4 a-convec.ads
+81I12*Extended_Index{integer}
+91R9*Vector<6|43R9>
+175V13*Length{2|22I9} 49|28s76[50|17] 29s74[50|9] 34s49[50|17]
+206V13*Element{19|33A9[34|105]} 49|64s47[50|17] 93s31[50|9]
+560V13*First_Index{integer} 49|61s26[50|17] 63s31[50|17] 89s26[50|9] 92s31[50|9]
+570V13*Last_Index{81I12[50|17]} 49|61s56[50|17] 63s55[50|17] 89s60[50|9]
+. 92s55[50|9]
+X 8 a-iteint.ads
+24h9 Forward_Iterator
+32h9 Reversible_Iterator<24R9[4|119]>
+X 16 a-textio.ads
+58K13*Text_IO 725e16 49|2w10 2r27
+506U14*Put_Line 49|51s13
+X 18 gl.ads
+6K9*GL 46e7 49|4r6 5r7 6r7 15r32 17r36 25r13 26r13 41r9 43r9 58r32 59r13
+. 86r36 87r13 98r40 101r40 104r40
+25n31*X{25E9} 49|98r43
+25n34*Y{25E9} 49|101r43
+25n37*Z{25E9} 49|104r43
+X 19 gl-algebra.ads
+10+9 Element_Type
+12V19 "+"{10+9} 25|7i19 37|7i19
+13V19 "-"{10+9} 25|8i19 37|8i19
+14V19 "-"{10+9} 25|9i19 37|9i19
+15V19 "*"{10+9} 25|10i19 37|10i19
+16V19 "/"{10+9} 37|11i19
+33A9*Vector3<37|15A9[27[34|105]]>(37|6F9[27[34|105]])<18|25E9> 49|90r24[34|80]
+81A9*Vector3_Array(33A9[34|105])<34|19I9> 49|15r49[34|105] 28r42[34|105]
+. 58r49[34|105] 60r27[34|105]
+X 20 gl-attributes.ads
+6K12*Attributes 90e18 49|4w9 41r12 43r12
+31U14*Set_Vertex_Attrib_Pointer 49|41s23
+45U14*Enable_Vertex_Attrib_Array 49|43s23
+X 26 gl-objects.ads
+10K12*Objects 85e15 49|5r10 26r16
+X 27 gl-objects-buffers.ads
+10K20*Buffers 213e23 49|5w18 26r24
+14n26*Static_Draw{13E9} 49|40r69 47r58
+133r4*Array_Buffer{30R9} 49|40r39
+134r4*Element_Array_Buffer{30R9} 49|47r12
+X 34 gl-types.ads
+8K12*Types 180e13 49|6w10 15r35 17r39 25r16 58r35 59r16 86r39 87r16
+19I9*Int<45|35I9> 49|28r62 29r43 29r54 34r35 61r12 61r42 64r22 89r12 89r46
+. 97r34 100r34 103r34
+28M9*UInt<45|44M9> 49|98r27 101r27 104r27
+31F9*Single<45|71F9>
+37A9*UInt_Array(28M9)<19I9> 49|17r45 30r34 86r45 88r19
+50n26*Single_Type{48E9} 49|41r56
+80K12*Ints[19|18] 49|90r19
+105K12*Singles[19|18] 49|15r41 28r34 58r41 60r19
+X 37 gl-vectors.ads
+15A9*Vector(34|19I9)<18|25E9>
+X 45 i-c.ads
+35I9*int<integer>
+44M9*unsigned
+71F9*C_float<float>
+X 48 load_buffers.ads
+6K9*Load_Buffers 12l5 12e17 49|10b14 113l5 113t17
+8U15*Load_Buffers 9=8 9>42 10>8 49|21b15 53l9 53t21
+9r8 aModel{52|8R9} 49|22b8 34m27 35m27 39m26 45m27
+9r42 Vertices{50|19R13} 49|23b8 28r67 32r38 34r40
+10r8 Vertex_Indices{50|11R13} 49|24b8 29r59 33r50
+X 49 load_buffers.adb
+14V14 To_Array3{19|81A9[34|105]} 14>25 32s27 57b14 67l9 67t18
+14r25 Vertices{50|19R13} 57b25 61r17 61r47 63r22 63r46 64r38
+16V14 To_UInt_Array{34|37A9} 16>29 33s35 85b14 109l9 109t22
+16r29 Array_In{50|11R13} 85b29 89r17 89r51 92r22 92r46 93r22
+28a9 Vertices_Array{19|81A9[34|105]} 32m9 40r53
+29i9 Indices_Size{34|19I9} 30r51 35r35
+30a9 Indexed_Vertices_Array{34|37A9} 33m9 47r34
+60a9 anArray{19|81A9[34|105]} 64m13 66r16
+63i13 index{integer} 64r27 64r56
+88a9 anArray{34|37A9} 97m25 100m25 103m25 108r16
+90a9 Value{19|33A9[34|80]} 93m13 98r33 101r33 104r33
+92i13 index{integer} 93r40 97r44 100r44 103r44
+94i17 u_index{integer} 95r22 97r57 100r57 103r57
+X 50 load_obj_file.ads
+5K9*Load_Obj_File 48|2w6 9r53 10r25 49|14r36 16r40 23r19 24r25 57r36 85r40
+. 50|26e18
+11R13*Obj_Int3_Array{4|91R9[9]} 48|10r39 49|16r54 24r39 85r54
+19R13*Obj_Array3{4|91R9[17]} 48|9r67 49|14r50 23r33 57r50
+X 52 model.ads
+6K9*Model 48|4w6 9r24 49|22r24 27r13 52|63e10
+8R9*Model_Data 48|9r30 49|22r30 52|61e14
+10U14*Bind_Element_VBO 49|45s9
+12U14*Bind_Vertex_VBO 49|39s9
+32U14*Set_Indices_Size 49|35s9
+38U14*Set_Vertex_Count 49|34s9
+X 75 utilities.ads
+12K9*Utilities 49|8w6 40r9 46r9 75|93e14
+32U14*Load_Element_Buffer[27|44] 49|46s19
+40U14*Load_Vertex_Buffer[27|44] 49|40s19
+

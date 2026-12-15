@@ -1,0 +1,303 @@
+V "GNAT Lib v2020"
+A -gnatA
+A -gnat12
+A -gnatwa
+A -gnatwl
+A -gnatwe
+A -fstack-check=specific
+A -gnaty3
+A -gnatya
+A -gnatyb
+A -gnatyc
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyi
+A -gnatyk
+A -gnatyl
+A -gnatym
+A -gnatyN
+A -gnatyp
+A -gnatyr
+A -gnatyt
+A -mtune=core2
+A -mmacosx-version-min=10.15.0
+A -fPIC
+P SS ZX
+
+RN
+RV NO_DIRECT_BOOLEAN_OPERATORS
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTION_PROPAGATION
+RV NO_EXCEPTIONS
+RV NO_FLOATING_POINT
+RV NO_IO
+RV NO_NESTED_FINALIZATION
+RV NO_SECONDARY_STACK
+RV NO_DEFAULT_INITIALIZATION
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U main_loop%b		main_loop.adb		f12d7a76 NE OO SU
+W ada%s			ada.ads			ada.ali
+W ada.exceptions%s	a-except.adb		a-except.ali
+Z ada.tags%s		a-tags.adb		a-tags.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+W buffers_manager%s	buffers_manager.adb	buffers_manager.ali
+W gl%s			gl.adb			gl.ali
+W gl.buffers%s		gl-buffers.adb		gl-buffers.ali
+W gl.objects%s		gl-objects.adb		gl-objects.ali
+W gl.objects.programs%s	gl-objects-programs.adb	gl-objects-programs.ali
+W gl.objects.vertex_arrays%s  gl-objects-vertex_arrays.adb  gl-objects-vertex_arrays.ali
+W gl.types%s		gl-types.ads		gl-types.ali
+W gl.types.colors%s	gl-types-colors.ads	gl-types-colors.ali
+W gl.window%s		gl-window.adb		gl-window.ali
+W glfw%s		glfw.adb		glfw.ali
+W glfw.input%s		glfw-input.adb		glfw-input.ali
+W glfw.input.keys%s	glfw-input-keys.ads	glfw-input-keys.ali
+W glfw.windows%s	glfw-windows.adb	glfw-windows.ali
+W glfw.windows.context%s  glfw-windows-context.adb  glfw-windows-context.ali
+W maths%s		maths.adb		maths.ali
+W shader_manager%s	shader_manager.adb	shader_manager.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.standard_library%s  s-stalib.adb	s-stalib.ali
+W utilities%s		utilities.adb		utilities.ali
+
+U main_loop%s		main_loop.ads		bdd35137 EE NE OO SU
+W glfw%s		glfw.adb		glfw.ali
+W glfw.windows%s	glfw-windows.adb	glfw-windows.ali
+
+D ada.ads		20200228061809 76789da1 ada%s
+D a-except.ads		20200228061809 a7106115 ada.exceptions%s
+D a-finali.ads		20200228061809 bf4f806b ada.finalization%s
+D a-ioexce.ads		20200228061809 e4a01f64 ada.io_exceptions%s
+D a-numeri.ads		20200228061809 bb51c45a ada.numerics%s
+D a-ngelfu.ads		20200228061809 55716239 ada.numerics.generic_elementary_functions%s
+D a-stream.ads		20200228061809 119b8fb3 ada.streams%s
+D a-tags.ads		20200228061809 edddc8f0 ada.tags%s
+D a-textio.ads		20200228061809 aef4d56d ada.text_io%s
+D a-unccon.ads		20200228061809 0e9b276f ada.unchecked_conversion%s
+D buffers_manager.ads	20210529072317 ac99860e buffers_manager%s
+D gl.ads		20200619120920 b5cd5543 gl%s
+D gl-algebra.ads	20200619120920 41bc17e5 gl.algebra%s
+D gl-attributes.ads	20200619120920 2608f8cc gl.attributes%s
+D gl-buffers.ads	20200619120920 32f14426 gl.buffers%s
+D gl-culling.ads	20200619120920 1388c76d gl.culling%s
+D gl-low_level.ads	20200619120920 3e559055 gl.low_level%s
+D gl-low_level-enums.ads  20200620022306 04ba208e gl.low_level.enums%s
+D gl-matrices.ads	20200619120920 7eb1e31d gl.matrices%s
+D gl-objects.ads	20200619120920 0f493599 gl.objects%s
+D gl-objects-buffers.ads  20200620022306 45102380 gl.objects.buffers%s
+D gl-objects-lists.ads	20200619120920 96b9f2bc gl.objects.lists%s
+D gl-objects-programs.ads  20200620022306 793f7946 gl.objects.programs%s
+D gl-objects-shaders.ads  20200620022306 9f6d1d96 gl.objects.shaders%s
+D gl-objects-shaders-lists.ads  20200619120920 eb291c74 gl.objects.shaders.lists%s
+D gl-objects-vertex_arrays.ads  20200619120920 aec58335 gl.objects.vertex_arrays%s
+D gl-pixels.ads		20200619120920 0629bde8 gl.pixels%s
+D gl-types.ads		20200619120920 6bd15da3 gl.types%s
+D gl-types-colors.ads	20200619120920 323d62ec gl.types.colors%s
+D gl-uniforms.ads	20200619120920 463cde62 gl.uniforms%s
+D gl-vectors.ads	20200619120920 236bf575 gl.vectors%s
+D gl-window.ads		20200619120920 2ca3a990 gl.window%s
+D glfw.ads		20200619120920 ada68d8e glfw%s
+D glfw-input.ads	20200619120920 cc20d32a glfw.input%s
+D glfw-input-keys.ads	20200619120920 b0d52173 glfw.input.keys%s
+D glfw-input-mouse.ads	20200619120920 725dacf3 glfw.input.mouse%s
+D glfw-monitors.ads	20200619120920 8a5ba4bb glfw.monitors%s
+D glfw-windows.ads	20200619120920 12766f7a glfw.windows%s
+D glfw-windows-context.ads  20200619120920 34036718 glfw.windows.context%s
+D interfac.ads		20200228061809 5ab55268 interfaces%s
+D i-c.ads		20200228061809 c624fa43 interfaces.c%s
+D i-cpoint.ads		20200228061809 ee8a93ec interfaces.c.pointers%s
+D i-cstrea.ads		20200228061809 e53d8b8e interfaces.c_streams%s
+D main_loop.ads		20210529072317 afa53e4d main_loop%s
+D main_loop.adb		20210529072317 5e7e351b main_loop%b
+D maths.ads		20210511223655 8f4547d2 maths%s
+D shader_manager.ads	20210529072317 5a14ec68 shader_manager%s
+D system.ads		20200228061809 085b6ffb system%s
+D s-crtl.ads		20200228061809 0ebbdb71 system.crtl%s
+D s-exctab.ads		20200228061809 54135002 system.exception_table%s
+D s-ficobl.ads		20200228061809 078245e4 system.file_control_block%s
+D s-finmas.ads		20200228061809 7811a767 system.finalization_masters%s
+D s-finroo.ads		20200228061809 4ff27390 system.finalization_root%s
+D s-memory.ads		20200228061809 597d6634 system.memory%s
+D s-parame.ads		20200228061809 4752c4cb system.parameters%s
+D s-pooglo.ads		20200228061809 ede33ef8 system.pool_global%s
+D s-secsta.ads		20200327060539 9b3ab94b system.secondary_stack%s
+D s-soflin.ads		20200228061809 a7318a92 system.soft_links%s
+D s-stache.ads		20200228061809 a37c21ec system.stack_checking%s
+D s-stalib.ads		20200228061809 6b7a13f2 system.standard_library%s
+D s-stalib.adb		20200228061809 f2fe2716 system.standard_library%b
+D s-stoele.ads		20200228061809 2dc34a04 system.storage_elements%s
+D s-stopoo.ads		20200313060446 e9fa2dd8 system.storage_pools%s
+D s-stposu.ads		20200317060514 e251976f system.storage_pools.subpools%s
+D s-stratt.ads		20200424050625 9a2744e9 system.stream_attributes%s
+D s-traent.ads		20200228061809 005bf670 system.traceback_entries%s
+D s-unstyp.ads		20200319060539 5ecf7212 system.unsigned_types%s
+D s-wchcon.ads		20200228061809 1b7d22d2 system.wch_con%s
+D utilities.ads		20210513040822 d1cf67fe utilities%s
+G a e
+G c Z s b [main_loop standard 4 11 none]
+G r s program [main_loop standard 4 11 none] [programIP gl__objects__programs 140 9 none]
+G r c none [main_loop standard 4 11 none] [get_size glfw__windows 72 14 none]
+G r c none [main_loop standard 4 11 none] [clear_background_colour_and_depth utilities 23 14 none]
+G r c none [main_loop standard 4 11 none] [set_depth_function gl__buffers 96 14 none]
+G r c none [main_loop standard 4 11 none] [init_shaders shader_manager 7 15 none]
+G r c none [main_loop standard 4 11 none] [setup_buffers buffers_manager 10 15 none]
+G r c none [main_loop standard 4 11 none] [clear_colour utilities 25 14 none]
+G r c none [main_loop standard 4 11 none] [get_framebuffer_size glfw__windows 77 14 none]
+G r c none [main_loop standard 4 11 none] [set_viewport gl__window 9 14 none]
+G r c none [main_loop standard 4 11 none] [init_perspective_transform maths 57 14 none]
+G r c none [main_loop standard 4 11 none] [use_program gl__objects__programs 116 14 none]
+G r c none [main_loop standard 4 11 none] [set_projection_matrix shader_manager 9 15 none]
+G r c none [main_loop standard 4 11 none] [translation_matrix maths 93 13 none]
+G r c none [main_loop standard 4 11 none] [rotation_matrix maths 81 13 none]
+G r c none [main_loop standard 4 11 none] [clear_colour_buffer_and_depth utilities 26 14 none]
+G r c none [main_loop standard 4 11 none] [Omultiply gl__types__singles__matrices4 27 13 59_4_103_4]
+G r c none [main_loop standard 4 11 none] [set_model_matrix shader_manager 8 15 none]
+G r c none [main_loop standard 4 11 none] [bind gl__objects__vertex_arrays 8 14 none]
+G r c none [main_loop standard 4 11 none] [draw_arrays gl__objects__vertex_arrays 10 14 none]
+G r c none [main_loop standard 4 11 none] [swap_buffers glfw__windows__context 17 14 none]
+G r c none [main_loop standard 4 11 none] [poll_events glfw__input 9 14 none]
+G r c none [main_loop standard 4 11 none] [key_state glfw__windows 46 13 none]
+G r c none [main_loop standard 4 11 none] [should_close glfw__windows 84 13 none]
+X 1 ada.ads
+16K9*Ada 20e8 45|2r6 2r26 3r6 3r23
+X 2 a-except.ads
+48K13*Exceptions 335e19 45|2w10 2r30
+98V13*Exception_Information{string} 45|110s20 140s17
+X 9 a-textio.ads
+57K13*Text_IO 727e16 45|3w10 3r27
+508U14*Put_Line 45|109s10 110s10 139s7 140s7
+X 11 buffers_manager.ads
+5K9*Buffers_Manager 12e20 45|19w6 51r7 105r7
+8r5*Cube_VAO{26|6R9} 45|51r23
+10U15*Setup_Buffers 45|105s23
+X 12 gl.ads
+6K9*GL 46e7 45|10r6 11r6 12r6 13r6 14r6 26r40 28r40 29r31 38r11 39r11 48r7
+. 52r7 71r11 72r11 82r7 95r11 102r7
+X 13 gl-algebra.ads
+10+9 Element_Type
+12V19 "+"{10+9} 19|7i19 31|7i19
+13V19 "-"{10+9} 19|8i19 31|8i19
+14V19 "-"{10+9} 19|9i19 31|9i19
+15V19 "*"{10+9} 19|10i19 31|10i19
+16V19 "/"{10+9} 31|11i19
+65A9*Matrix4<19|20A9[59[28|103]]>(19|6F9[59[28|103]])<12|25E9><12|25E9> 45|41r31[28|103]
+. 42r39[28|103] 43r39[28|103] 77r35[28|103]
+71a4*Identity4{65A9[28|103]} 45|41r50[28|103] 77r54[28|103]
+X 15 gl-buffers.ads
+8K12*Buffers 196e15 45|10w9 102r10
+96U14*Set_Depth_Function 45|102s18
+X 19 gl-matrices.ads
+20A9*Matrix(28|31F9)<12|25E9><12|25E9>
+27V14*"*"{20A9[13|59[28|103]]} 45|47s34[13|59[28|103]]
+X 20 gl-objects.ads
+10K12*Objects 85e15 45|11r9 12r9 29r34 48r10 52r10 71r14
+X 23 gl-objects-programs.ads
+11K20*Programs 183e24 45|11w17 29r42 48r18 71r22
+21R9*Program<20|17R9> 140e50 45|29r51
+116U14*Use_Program 45|48s27 87s7
+X 26 gl-objects-vertex_arrays.ads
+4K20*Vertex_Arrays 38e29 45|12w17 52r18
+8U14*Bind 45|51s32
+10U14*Draw_Arrays 45|52s32
+10e27 Mode{28|54E9} 45|52r45
+10i51 First{28|22I12} 45|53r45
+10i58 Count{28|22I12} 45|54r45
+X 28 gl-types.ads
+8K12*Types 178e13 45|13r9 26r43 28r43 38r14 39r14 72r14 95r14
+19I9*Int<41|35I9>
+22I12*Size{19I9} 45|28r49 75r27 76r27 80r19 81r20
+31F9*Single<41|66F9> 45|85r31 85r54
+54n67*Triangles{54E9} 45|52r54
+60n50*LEqual{60E9} 45|102r38
+103K12*Singles[13|18] 45|39r20 41r23 41r42 42r31 43r31 77r27 77r46
+X 29 gl-types-colors.ads
+6K18*Colors 27e20 45|13w15 26r49
+12F12*Component{28|31F9}
+14A9*Color(12F12)<9E9> 45|26r56
+X 32 gl-window.ads
+6K12*Window 15e14 45|14w9 82r10
+9U14*Set_Viewport 45|82s17
+X 33 glfw.ads
+6K9*Glfw 43e9 44|2r6 4r43 45|5r6 6r6 7r6 8r6 24r43 33r48 60r38 70r47 73r27
+. 74r27 94r42 96r28 97r28 116r38 123r8 130r7 131r7 133r33 133r59
+10I12*Size{41|35I9} 45|73r32 74r32 96r33 97r33
+X 34 glfw-input.ads
+4K14*Input 23e15 45|5w11 6r11 123r13 131r12 133r38 133r64
+5n36*Pressed{5E9} 45|133r70
+9U14*Poll_Events 45|131s18
+X 35 glfw-input-keys.ads
+4K20*Keys 278e20 45|6w17 133r44
+58n17*Escape{7E9} 45|133r49
+X 38 glfw-windows.ads
+12K14*Windows 136e17 44|2w11 4r48 45|7w11 8r11 24r48 33r53 60r43 70r52 94r47
+. 116r43 130r12
+14R9*Window<3|43R9> 132e14 44|4r56 45|24r56 33r61 60r51 70r60 94r55 116r51
+46V13*Key_State{34|5E9} 45|133s22
+72U14*Get_Size 45|99s21
+77U14*Get_Framebuffer_Size 45|79s14
+84V13*Should_Close{boolean} 45|134s46
+X 39 glfw-windows-context.ads
+4K22*Context 58e25 45|8w19 130r20
+17U14*Swap_Buffers 45|130s28
+X 41 i-c.ads
+35I9*int<integer>
+66F9*C_float<float>
+X 44 main_loop.ads
+4U11*Main_Loop 4=22 45|24b11 143l5 143t14
+4r22 Main_Window{38|14R9} 45|24b22 126m16 128m15 129m15 130m42 130r42 133r10
+. 134r34
+X 45 main_loop.adb
+26a4 Back{29|14A9} 101r52
+28i4 Border_Width{28|22I12} 80r45 81r47 82r31 82r45
+29r4 Game_Program{23|21R9} 48r40 87r20 104m36 104r36
+30f4 Rotation{46|10F9} 43r67 55m7 55r19
+33U14 Resize_GL_Scene 33=32 63s7 70b14 90l8 90t23
+33r32 Screen{38|14R9} 70b31 79r7
+37U14 Draw_Cube 37b14 56l8 56t17 64s7
+41a7 Model_Matrix{13|65A9[28|103]} 47m7 49r40
+42a7 Trans_Matrix{13|65A9[28|103]} 47r36
+43a7 Rot_Matrix{13|65A9[28|103]} 47r23
+60U14 Render 60b14 60=22 66l8 66t14 129s7
+60r22 Screen{38|14R9} 63m24
+73i7 Screen_Width{33|10I12} 79m36 80r25 85r39
+74i7 Screen_Height{33|10I12} 79m50 81r26 85r62
+75i7 VP_Width{28|22I12} 80m7 82r59
+76i7 VP_Height{28|22I12} 81m7 82r69
+77a7 Projection_Matrix{13|65A9[28|103]} 86m10 88r45
+94U14 Start_Game 94b14 94=26 112l8 112t18 126s4
+94r26 Screen{38|14R9} 99m7 99r7
+96i7 Window_Width{33|10I12} 99m31
+97i7 Window_Height{33|10I12} 99m45
+108r12 anError{2|57R9} 110r43
+116U14 Update 116b14 116=22 119l8 119t14 128s7
+116r22 Window{38|14R9}
+124b4 Running{boolean} 127r10 132m7 132r18 134m7 134r18
+138r9 anError{2|57R9} 140r40
+X 46 maths.ads
+8K9*Maths 45|16w6 30r31 40r11 84r7 85r10 46|95e10
+10F9*Degree<28|31F9> 45|30r37 85r16
+57U14*Init_Perspective_Transform 45|84s13
+81V13*Rotation_Matrix{13|65A9[28|103]} 45|43s50
+93V13*Translation_Matrix{13|65A9[28|103]} 45|42s50
+X 47 shader_manager.ads
+5K9*Shader_Manager 45|20w6 49r7 88r7 104r7 47|12e19
+7U15*Init_Shaders 45|104s22
+8U15*Set_Model_Matrix 45|49s22
+9U15*Set_Projection_Matrix 45|88s22
+X 48 system.ads
+67M9*Address
+X 54 s-memory.ads
+53V13*Alloc{48|67M9} 103i<c,__gnat_malloc>22
+68U14*Free 104i<c,__gnat_free>22
+76V13*Realloc{48|67M9} 105i<c,__gnat_realloc>22
+X 61 s-stalib.adb
+93U14 Break_Start 94i<c,__gnat_break_start>22
+X 69 utilities.ads
+12K9*Utilities 45|17w6 45r7 62r7 101r7 69|93e14
+23U14*Clear_Background_Colour_And_Depth 45|101s17
+25U14*Clear_Colour 45|62s17
+26U14*Clear_Colour_Buffer_And_Depth 45|45s17
+

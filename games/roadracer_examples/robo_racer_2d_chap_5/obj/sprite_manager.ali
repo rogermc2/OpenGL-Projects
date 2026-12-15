@@ -1,0 +1,532 @@
+V "GNAT Lib v2020"
+A -gnatA
+A -gnat12
+A -gnatwa
+A -gnatwl
+A -gnatwe
+A -fstack-check=specific
+A -gnaty3
+A -gnatya
+A -gnatyb
+A -gnatyc
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyi
+A -gnatyk
+A -gnatyl
+A -gnatym
+A -gnatyN
+A -gnatyp
+A -gnatyr
+A -gnatyt
+A -mtune=core2
+A -mmacosx-version-min=10.15.0
+A -fPIC
+P SS ZX
+
+RN
+RV NO_DIRECT_BOOLEAN_OPERATORS
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTION_PROPAGATION
+RV NO_EXCEPTIONS
+RV NO_FLOATING_POINT
+RV NO_LOCAL_ALLOCATORS
+RV NO_NESTED_FINALIZATION
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_ELABORATION_CODE
+
+U sprite_manager%b	sprite_manager.adb	69ed6513 OO PF PK
+Z ada.exceptions%s	a-except.adb		a-except.ali
+Z ada.tags%s		a-tags.adb		a-tags.ali
+W gl%s			gl.adb			gl.ali
+W gl.attributes%s	gl-attributes.adb	gl-attributes.ali
+W gl.blending%s		gl-blending.adb		gl-blending.ali
+W gl.images%s		gl-images.adb		gl-images.ali
+W gl.objects%s		gl-objects.adb		gl-objects.ali
+W gl.objects.buffers%s	gl-objects-buffers.adb	gl-objects-buffers.ali
+W gl.objects.textures%s	gl-objects-textures.adb	gl-objects-textures.ali
+W gl.objects.textures.targets%s  gl-objects-textures-targets.adb  gl-objects-textures-targets.ali
+W gl.objects.vertex_arrays%s  gl-objects-vertex_arrays.adb  gl-objects-vertex_arrays.ali
+W gl.pixels%s		gl-pixels.adb		gl-pixels.ali
+W gl.toggles%s		gl-toggles.adb		gl-toggles.ali
+W gl.types%s		gl-types.ads		gl-types.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.standard_library%s  s-stalib.adb	s-stalib.ali
+Z system.storage_pools.subpools%s  s-stposu.adb	s-stposu.ali
+W utilities%s		utilities.adb		utilities.ali
+
+U sprite_manager%s	sprite_manager.ads	16534747 EE NE OO PK
+Z ada.exceptions%s	a-except.adb		a-except.ali
+Z ada.tags%s		a-tags.adb		a-tags.ali
+W gl%s			gl.adb			gl.ali
+W gl.objects%s		gl-objects.adb		gl-objects.ali
+W gl.objects.textures%s	gl-objects-textures.adb	gl-objects-textures.ali
+Z system%s		system.ads		system.ali
+W textures_manager%s	textures_manager.adb	textures_manager.ali
+
+D ada.ads		20200228061809 76789da1 ada%s
+D a-charac.ads		20200228061809 2d3ec45b ada.characters%s
+D a-chlat1.ads		20200228061809 66457d31 ada.characters.latin_1%s
+D a-contai.ads		20200228061809 61e5e089 ada.containers%s
+D a-conhel.ads		20200228061809 20298884 ada.containers.helpers%s
+D a-convec.ads		20200228061809 7e2b0fdf ada.containers.vectors%s
+D a-except.ads		20200228061809 a7106115 ada.exceptions%s
+D a-finali.ads		20200228061809 bf4f806b ada.finalization%s
+D a-iteint.ads		20200228061809 7c7305e9 ada.iterator_interfaces%s
+D a-numeri.ads		20200228061809 bb51c45a ada.numerics%s
+D a-ngelfu.ads		20200228061809 55716239 ada.numerics.generic_elementary_functions%s
+D a-stream.ads		20200228061809 119b8fb3 ada.streams%s
+D a-string.ads		20200228061809 90ac6797 ada.strings%s
+D a-strmap.ads		20200228061809 e8bb714a ada.strings.maps%s
+D a-strunb.ads		20200304060543 1656705b ada.strings.unbounded%s
+D a-tags.ads		20200228061809 edddc8f0 ada.tags%s
+D a-unccon.ads		20200228061809 0e9b276f ada.unchecked_conversion%s
+D gl.ads		20200619120920 b5cd5543 gl%s
+D gl-algebra.ads	20200619120920 41bc17e5 gl.algebra%s
+D gl-attributes.ads	20200619120920 2608f8cc gl.attributes%s
+D gl-blending.ads	20200619120920 3fb5a372 gl.blending%s
+D gl-buffers.ads	20200619120920 32f14426 gl.buffers%s
+D gl-culling.ads	20200619120920 1388c76d gl.culling%s
+D gl-images.ads		20200620022306 cc8901f4 gl.images%s
+D gl-low_level.ads	20200619120920 3e559055 gl.low_level%s
+D gl-low_level-enums.ads  20200620022306 04ba208e gl.low_level.enums%s
+D gl-matrices.ads	20200619120920 7eb1e31d gl.matrices%s
+D gl-objects.ads	20200619120920 0f493599 gl.objects%s
+D gl-objects-buffers.ads  20200620022306 45102380 gl.objects.buffers%s
+D gl-objects-lists.ads	20200619120920 96b9f2bc gl.objects.lists%s
+D gl-objects-programs.ads  20200620022306 793f7946 gl.objects.programs%s
+D gl-objects-shaders.ads  20200620022306 9f6d1d96 gl.objects.shaders%s
+D gl-objects-shaders-lists.ads  20200619120920 eb291c74 gl.objects.shaders.lists%s
+D gl-objects-textures.ads  20201213001224 7d05900d gl.objects.textures%s
+D gl-objects-textures-targets.ads  20200619120920 9820857c gl.objects.textures.targets%s
+D gl-objects-textures-with_1d_loader.ads  20200619120920 256e852d gl.objects.textures.with_1d_loader%s
+D gl-objects-textures-with_2d_loader.ads  20200619120920 5229c7ea gl.objects.textures.with_2d_loader%s
+D gl-objects-textures-with_3d_loader.ads  20200619120920 efdb0c4a gl.objects.textures.with_3d_loader%s
+D gl-objects-vertex_arrays.ads  20200619120920 aec58335 gl.objects.vertex_arrays%s
+D gl-pixels.ads		20200619120920 0629bde8 gl.pixels%s
+D gl-toggles.ads	20200620022306 af19f39b gl.toggles%s
+D gl-types.ads		20200619120920 6bd15da3 gl.types%s
+D gl-types-colors.ads	20200619120920 323d62ec gl.types.colors%s
+D gl-uniforms.ads	20200619120920 463cde62 gl.uniforms%s
+D gl-vectors.ads	20200619120920 236bf575 gl.vectors%s
+D glfw.ads		20200619120920 ada68d8e glfw%s
+D glfw-input.ads	20200619120920 cc20d32a glfw.input%s
+D glfw-input-keys.ads	20200619120920 b0d52173 glfw.input.keys%s
+D glfw-input-mouse.ads	20200619120920 725dacf3 glfw.input.mouse%s
+D glfw-monitors.ads	20200619120920 8a5ba4bb glfw.monitors%s
+D glfw-windows.ads	20200619120920 12766f7a glfw.windows%s
+D interfac.ads		20200228061809 5ab55268 interfaces%s
+D i-c.ads		20200228061809 c624fa43 interfaces.c%s
+D i-cpoint.ads		20200228061809 ee8a93ec interfaces.c.pointers%s
+D maths.ads		20210511223655 8f4547d2 maths%s
+D sprite_manager.ads	20210516212443 50b6c941 sprite_manager%s
+D sprite_manager.adb	20210517010255 8cb4a7ff sprite_manager%b
+D system.ads		20200228061809 085b6ffb system%s
+D s-atacco.ads		20200228061809 4c36d12f system.address_to_access_conversions%s
+D s-atocou.ads		20200228061809 b45c2d8d system.atomic_counters%s
+D s-exctab.ads		20200228061809 54135002 system.exception_table%s
+D s-finmas.ads		20200228061809 7811a767 system.finalization_masters%s
+D s-finroo.ads		20200228061809 4ff27390 system.finalization_root%s
+D s-memory.ads		20200228061809 597d6634 system.memory%s
+D s-multip.ads		20200228061809 38ac9f73 system.multiprocessors%s
+D s-oscons.ads		20200430101511 49f7716a system.os_constants%s
+D s-osinte.ads		20200228061809 01b3ad47 system.os_interface%s
+D s-parame.ads		20200228061809 4752c4cb system.parameters%s
+D s-pooglo.ads		20200228061809 ede33ef8 system.pool_global%s
+D s-secsta.ads		20200327060539 9b3ab94b system.secondary_stack%s
+D s-soflin.ads		20200228061809 a7318a92 system.soft_links%s
+D s-stache.ads		20200228061809 a37c21ec system.stack_checking%s
+D s-stausa.ads		20200228061809 017a0a05 system.stack_usage%s
+D s-stalib.ads		20200228061809 6b7a13f2 system.standard_library%s
+D s-stalib.adb		20200228061809 f2fe2716 system.standard_library%b
+D s-stoele.ads		20200228061809 2dc34a04 system.storage_elements%s
+D s-stopoo.ads		20200313060446 e9fa2dd8 system.storage_pools%s
+D s-stposu.ads		20200317060514 e251976f system.storage_pools.subpools%s
+D s-stratt.ads		20200424050625 9a2744e9 system.stream_attributes%s
+D s-tasinf.ads		20200228061809 801abd01 system.task_info%s
+D s-taspri.ads		20200228061809 f40ac08d system.task_primitives%s
+D s-taskin.ads		20200228061809 88fba9ad system.tasking%s
+D s-traent.ads		20200228061809 005bf670 system.traceback_entries%s
+D s-unstyp.ads		20200319060539 5ecf7212 system.unsigned_types%s
+D textures_manager.ads	20210516212443 3be01e0b textures_manager%s
+D utilities.ads		20210513040822 d1cf67fe utilities%s
+G a e
+G c b b b [b sprite_manager 13 1 none]
+G c Z s b [add_texture sprite_manager 28 14 none]
+G c Z s b [clear_buffers sprite_manager 30 14 none]
+G c Z s b [flip_horizontal sprite_manager 31 14 none]
+G c Z s b [flip_vertical sprite_manager 32 14 none]
+G c Z s b [get_centre sprite_manager 33 13 none]
+G c Z s b [get_collision_rectangle sprite_manager 34 13 none]
+G c Z s b [get_current_frame sprite_manager 35 13 none]
+G c Z s b [get_height sprite_manager 37 13 none]
+G c Z s b [get_position sprite_manager 38 13 none]
+G c Z s b [get_radius sprite_manager 39 13 none]
+G c Z s b [get_size sprite_manager 40 13 none]
+G c Z s b [get_value sprite_manager 41 13 none]
+G c Z s b [get_width sprite_manager 42 13 none]
+G c Z s b [init sprite_manager 43 14 none]
+G c Z s b [intersect_circle sprite_manager 44 13 none]
+G c Z s b [intersect_rectangle sprite_manager 45 13 none]
+G c Z s b [is_active sprite_manager 46 13 none]
+G c Z s b [is_clicked sprite_manager 47 13 none]
+G c Z s b [is_collidable sprite_manager 48 13 none]
+G c Z s b [is_visible sprite_manager 49 13 none]
+G c Z s b [jump sprite_manager 50 14 none]
+G c Z s b [render sprite_manager 51 14 none]
+G c Z s b [set_active sprite_manager 52 14 none]
+G c Z s b [set_centre sprite_manager 53 14 none]
+G c Z s b [set_clicked sprite_manager 54 14 none]
+G c Z s b [set_collidable sprite_manager 55 14 none]
+G c Z s b [set_collision sprite_manager 56 14 none]
+G c Z s b [set_frame_size sprite_manager 57 14 none]
+G c Z s b [set_number_of_frames sprite_manager 58 14 none]
+G c Z s b [set_position sprite_manager 59 14 none]
+G c Z s b [set_position sprite_manager 60 14 none]
+G c Z s b [set_radius sprite_manager 61 14 none]
+G c Z s b [set_use_transparency sprite_manager 62 14 none]
+G c Z s b [set_value sprite_manager 64 14 none]
+G c Z s b [set_velocity sprite_manager 65 14 none]
+G c Z s b [set_visible sprite_manager 66 14 none]
+G c Z s b [update sprite_manager 67 14 none]
+G c Z s s [pointIP sprite_manager 11 9 none]
+G c Z s s [object_sizeIP sprite_manager 23 9 none]
+G c Z s s [rectangleIP sprite_manager 16 9 none]
+G c Z s s [spriteDI sprite_manager 71 9 none]
+G c Z s s [spriteDA sprite_manager 71 9 none]
+G c Z s s [spriteDF sprite_manager 71 9 none]
+G c Z s s [spriteIP sprite_manager 71 9 none]
+G r s vertex_array_object [b sprite_manager 13 1 none] [vertex_array_objectIP gl__objects__vertex_arrays 27 9 none]
+G r s buffer [b sprite_manager 13 1 none] [bufferIP gl__objects__buffers 175 9 none]
+G r s texture [add_texture sprite_manager 28 14 none] [textureIP gl__objects__textures 222 9 none]
+G r c none [add_texture sprite_manager 28 14 none] [load_file_to_texture gl__images 24 14 none]
+G r c none [add_texture sprite_manager 28 14 none] [add_texture_to_list textures_manager 13 14 none]
+G r c none [add_texture sprite_manager 28 14 none] [get_last_index textures_manager 15 13 none]
+G r c none [clear_buffers sprite_manager 30 14 none] [clear gl__objects 26 14 none]
+G r c none [clear_buffers sprite_manager 30 14 none] [initialize_id gl__objects 22 14 none]
+G r s texture [get_current_frame sprite_manager 35 13 none] [textureIP gl__objects__textures 222 9 none]
+G r c none [get_current_frame sprite_manager 35 13 none] [get_texture textures_manager 16 13 none]
+G r e gl_object [get_current_frame sprite_manager 35 13 none] [finalize gl__objects 78 25 none]
+G r d gl_object [get_current_frame sprite_manager 35 13 none] [adjust gl__objects 75 25 none]
+G r c none [init sprite_manager 43 14 none] [initialize_id gl__objects 22 14 none]
+G r c none [init sprite_manager 43 14 none] [bind gl__objects__vertex_arrays 8 14 none]
+G r c none [render sprite_manager 51 14 none] [bind gl__objects__vertex_arrays 8 14 none]
+G r c none [render sprite_manager 51 14 none] [enable gl__toggles 35 14 none]
+G r c none [render sprite_manager 51 14 none] [set_blend_func gl__blending 22 14 none]
+G r s texture [render sprite_manager 51 14 none] [textureIP gl__objects__textures 222 9 none]
+G r c none [render sprite_manager 51 14 none] [get_texture textures_manager 16 13 none]
+G r e gl_object [render sprite_manager 51 14 none] [finalize gl__objects 78 25 none]
+G r d gl_object [render sprite_manager 51 14 none] [adjust gl__objects 75 25 none]
+G r c none [render sprite_manager 51 14 none] [bind gl__objects__textures 180 14 none]
+G r c none [render sprite_manager 51 14 none] [bind gl__objects__buffers 35 14 none]
+G r c none [render sprite_manager 51 14 none] [load_vertex_buffer utilities 38 14 none]
+G r c none [render sprite_manager 51 14 none] [enable_vertex_attrib_array gl__attributes 45 14 none]
+G r c none [render sprite_manager 51 14 none] [set_vertex_attrib_pointer gl__attributes 31 14 none]
+G r c none [render sprite_manager 51 14 none] [draw_arrays gl__objects__vertex_arrays 10 14 none]
+G r c none [render sprite_manager 51 14 none] [disable gl__toggles 36 14 none]
+G r s texture_list [spriteIP sprite_manager 71 9 none] [texture_listIP textures_manager 25 9 none]
+X 6 a-convec.ads
+88R9*Vector<8|43R9>
+X 9 a-iteint.ads
+24h9 Forward_Iterator
+32h9 Reversible_Iterator<24R9[6|111]>
+X 18 gl.ads
+6K9*GL 46e7 56|2r6 36r39 57|2r6 3r6 4r6 5r6 6r6 7r6 8r6 9r6 10r6 15r22 16r22
+. 17r22 24r20 26r9 28r59 89r40 90r18 272r13 273r13 274r13 275r13 276r13 294r17
+. 294r36 333r13 333r51 336r17 336r37
+X 19 gl-algebra.ads
+10+9 Element_Type
+12V19 "+"{10+9} 27|7i19 45|7i19
+13V19 "-"{10+9} 27|8i19 45|8i19
+14V19 "-"{10+9} 27|9i19 45|9i19
+15V19 "*"{10+9} 27|10i19 45|10i19
+16V19 "/"{10+9} 45|11i19
+32A9*Vector2<45|15A9[25[42|103]]>(45|6F9[25[42|103]])<18|25E9>
+80A9*Vector2_Array(32A9[42|103])<42|19I9> 57|277r34[42|103] 278r34[42|103]
+X 20 gl-attributes.ads
+6K12*Attributes 90e18 57|2w9 272r16
+31U14*Set_Vertex_Attrib_Pointer 57|325s13 331s13
+45U14*Enable_Vertex_Attrib_Array 57|324s13 330s13
+X 21 gl-blending.ads
+9K12*Blending 79e16 57|3w9 273r16
+12n69*Src_Alpha{12E9} 57|295r33
+13n26*One_Minus_Src_Alpha{12E9} 57|295r44
+22U14*Set_Blend_Func 57|295s17
+X 24 gl-images.ads
+5K12*Images 29e14 57|4w9 26r12
+24U14*Load_File_To_Texture 57|26s19
+25a6 Path{string} 57|26r41
+26c6 Texture<34|178R9> 57|27r41
+27e6 Texture_Format{40|13E9} 57|28r41
+28b6 Try_TGA{boolean} 57|29r41
+X 28 gl-objects.ads
+10K12*Objects 85e15 56|2r9 36r42 57|5r9 6r9 7r9 15r25 16r25 17r25 24r23 89r43
+. 90r21 274r16 275r16 333r16
+22U14*Initialize_Id 57|44s21 45s24 147s21 149s21 150s24
+26U14*Clear 57|42s21 43s24
+X 29 gl-objects-buffers.ads
+10K20*Buffers 210e23 57|5w17 16r33 17r33 275r24
+14n26*Static_Draw{13E9} 57|323r43 329r43
+32R9*Buffer<28|17R9> 175e49 57|16r41 17r41
+35U14*Bind 57|321s26 327s26
+133r4*Array_Buffer{30R9} 57|321r13 322r43 327r13 328r43
+X 34 gl-objects-textures.ads
+9K20*Textures 233e24 56|2w17 36r50 57|6r17 24r31 89r51 90r29 274r24
+178R9*Texture<28|17R9> 222e50 56|36r59 57|24r40 89r60 90r38
+180U14*Bind 57|298s24
+X 35 gl-objects-textures-targets.ads
+8K29*Targets 143e32 57|6w26 274r33
+41r4*Texture_2D{37|20R9[16]} 57|298r13
+X 36 gl-objects-textures-with_1d_loader.ads
+5R9 Base<34|60R9>
+X 37 gl-objects-textures-with_2d_loader.ads
+5R9 Base<34|60R9>
+9R9*Target<34|108R9>
+20R9*Fillable_Target<9R9[35|16]>
+X 38 gl-objects-textures-with_3d_loader.ads
+5R9 Base<34|60R9>
+9R9*Target<34|108R9>
+X 39 gl-objects-vertex_arrays.ads
+4K20*Vertex_Arrays 38e29 57|7w17 15r33 333r24
+6R9*Vertex_Array_Object<28|17R9> 27e62 57|15r47
+8U14*Bind 57|148s21 291s25
+10U14*Draw_Arrays 57|333s38
+X 40 gl-pixels.ads
+8K12*Pixels 386e14 57|8w9 28r62
+13n63*RGBA{13E9} 57|28r69
+X 41 gl-toggles.ads
+6K12*Toggles 123e15 57|9w9 294r20 294r39 336r20 336r40
+14n20*Blend{11E9} 57|294r47 336r48
+35U14*Enable 57|294s28
+36U14*Disable 57|336s28
+X 42 gl-types.ads
+8K12*Types 178e13 57|10w9 276r16 333r54
+31F9*Single<53|66F9> 57|279r35 280r34 281r28 282r35 283r26 284r35 285r35
+. 285r45 286r35 286r45 287r35 287r45 288r35 288r45 300r22
+48n26*Single_Type{46E9} 57|325r46 331r46
+54n67*Triangles{54E9} 57|333r60
+103K12*Singles[19|18] 57|277r26 278r26
+X 45 gl-vectors.ads
+15A9*Vector(42|31F9)<18|25E9>
+X 53 i-c.ads
+66F9*C_float<float>
+X 56 sprite_manager.ads
+6K9*Sprite_Manager 71E9 95l5 95e19 57|13b14 460l5 460t19
+8E9*Sprite_Status 8e50 50r54 57|256r55
+8n27*Sprite_Up{8E9}
+8n38*Sprite_Down{8E9} 57|258r21
+9R9*Sprite 28r49 31r48 32r46 33r35 34r49 35r42 37r35 38r37 39r35 40r33 41r34
+. 42r34 44r50 45r53 46r34 47r35 48r38 49r35 50r37 51r32 52r43 53r43 54r44
+. 55r47 56r46 57r47 58r53 59r45 60r45 61r43 62r62 64r42 65r45 66r44 67r39
+. 71c9 93e14 57|21r50 50r49 57r47 64r36 74r50 88r43 103r36 110r38 117r36
+. 124r34 131r35 138r35 155r51 182r54 228r35 235r36 242r39 249r36 256r38 271r33
+. 343r44 350r44 357r45 364r48 371r47 378r48 385r54 392r46 399r46 406r44 413r63
+. 421r43 428r46 435r45 442r40
+11R9*Point 14e14 33r50 38r52 53r60 60r64 78r27 80r27 57|64r51 65r18 110r53
+. 157r21 158r21 350r61 399r65
+12f7*X{float} 57|67m16 67r38 67r57 77r42 78r43 170r21 170r28 285r70 453m30
+. 453r52
+13f7*Y{float} 57|68m16 68r38 68r57 80r41 81r44 171r21 171r28 259r33 260m34
+. 260r56 263r33 264m34 264r56 286r70
+16R9*Rectangle 21e14 34r64 56r61 83r27 57|74r65 75r19 184r18 185r18 371r62
+17f7*Left{float} 57|77m17 77r64 191r22 191r36 191r51 194r40 197r25 197r39
+. 200r41 204r21 204r34 206r25 206r39 209r40 212r25 212r39 216r21 216r34 219r21
+. 219r34
+18f7*Right{float} 57|78m17 79r29 191r65 194r25 194r55 194r70 197r54 197r69
+. 200r26 200r56 200r71 204r49 204r63 206r54 206r69 209r25 209r55 209r70 212r54
+. 212r69 216r49 216r63 219r49 219r63
+19f7*Top{float} 57|80m17 80r63 192r21 192r34 192r48 195r21 195r34 195r48
+. 198r21 198r34 198r48 201r21 201r33 203r26 203r39 207r21 207r34 207r48 210r21
+. 210r34 210r48 213r21 213r33 213r47 215r26 215r39 218r26 218r39
+20f7*Bottom{float} 57|81m17 82r29 192r61 195r61 198r61 201r47 201r62 203r53
+. 203r69 207r61 210r61 213r59 215r53 215r69 218r53 218r69
+23R9*Object_Size 26e14 40r48 79r27 57|124r49
+24f7*Width{float} 57|78r67 140r36 287r73
+25f7*Height{float} 57|81r68 105r36 288r73
+28U14*Add_Texture 28=27 28>57 29>27 57|21b15 36l9 36t20
+28r27 aSprite{9R9} 57|21b28 30m30 30r30 32m9 32r52 33r11 34m9
+28a57 File_Name{string} 57|21b58 26r59
+29b27 Transparency{boolean} 57|22b28 34r37
+30U14*Clear_Buffers 57|40b15 46l9 46t22
+31U14*Flip_Horizontal 31=31 31>56 57|50b15 53l9 53t24
+31r31 aSprite{9R9} 57|50b32 52m9
+31b56 Flip{boolean} 57|50b57 52r36
+32U14*Flip_Vertical 32=29 32>54 57|57b15 60l9 60t22
+32r29 aSprite{9R9} 57|57b30 59m9
+32b54 Flip{boolean} 57|57b55 59r34
+33V13*Get_Centre{11R9} 33>25 57|64b14 70l9 70t19 168s19 169s19
+33r25 aSprite{9R9} 57|64b26 67r21 67r42 68r21 68r42
+34V13*Get_Collision_Rectangle{16R9} 34>39 57|74b14 84l9 84t32 189s22 190s22
+34r39 aSprite{9R9} 57|74b40 77r25 77r46 78r26 78r47 79r11 80r24 80r45 81r27
+. 81r48 82r11
+35V13*Get_Current_Frame{34|178R9} 35>32 57|88b14 99l9 99t26 298s30
+35r32 aSprite{9R9} 57|88b33 92r12 93r53 96r16 96r34
+37V13*Get_Height{float} 37>25 57|103b14 106l9 106t19
+37r25 aSprite{9R9} 57|103b26 105r16
+38V13*Get_Position{11R9} 38>27 57|110b14 113l9 113t21
+38r27 aSprite{9R9} 57|110b28 112r16
+39V13*Get_Radius{float} 39>25 57|117b14 120l9 120t19 173s25 174s25
+39r25 aSprite{9R9} 57|117b26 119r16
+40V13*Get_Size{23R9} 40>23 57|124b14 127l9 127t17
+40r23 aSprite{9R9} 57|124b24 126r16
+41V13*Get_Value{integer} 41>24 57|131b14 134l9 134t18
+41r24 aSprite{9R9} 57|131b25 133r16
+42V13*Get_Width{float} 42>24 57|138b14 141l9 141t18
+42r24 aSprite{9R9} 57|138b25 140r16
+43U14*Init 57|145b15 151l9 151t13
+44V13*Intersect_Circle{boolean} 44>31 44>40 57|155b14 178l9 178t25
+44r31 Sprite1{9R9} 57|155b32 166r12 167r11 168r31 173r37
+44r40 Sprite2{9R9} 57|155b41 166r38 167r33 169r31 174r37
+45V13*Intersect_Rectangle{boolean} 45>34 45>43 57|182b14 224l9 224t28
+45r34 Sprite1{9R9} 57|182b35 187r12 188r11 189r47
+45r43 Sprite2{9R9} 57|182b44 187r38 188r33 190r47
+46V13*Is_Active{boolean} 46>24 57|228b14 231l9 231t18
+46r24 aSprite{9R9} 57|228b25 230r16
+47V13*Is_Clicked{boolean} 47>25 57|235b14 238l9 238t19
+47r25 aSprite{9R9} 57|235b26 237r16
+48V13*Is_Collidable{boolean} 48>28 57|242b14 245l9 245t22
+48r28 aSprite{9R9} 57|242b29 244r16
+49V13*Is_Visible{boolean} 49>25 57|249b14 252l9 252t19
+49r25 aSprite{9R9} 57|249b26 251r16
+50U14*Jump 50=20 50>45 57|256b15 267l9 267t13
+50r20 aSprite{9R9} 57|256b21 259r16 260m17 260r39 263r16 264m17 264r39
+50e45 Status{8E9} 57|256b46 258r12
+51U14*Render 51>22 57|271b15 339l9 339t15
+51r22 aSprite{9R9} 57|271b23 280r42 281r36 285r53 286r53 287r53 288r53 290r12
+. 293r16 298r49 299r16 299r40 300r30 335r16
+52U14*Set_Active 52=26 52>51 57|343b15 346l9 346t19
+52r26 aSprite{9R9} 57|343b27 345m9
+52b51 Active{boolean} 57|343b52 345r30
+53U14*Set_Centre 53=26 53>51 57|350b15 353l9 353t19
+53r26 aSprite{9R9} 57|350b27 352m9
+53r51 Centre{11R9} 57|350b52 352r27
+54U14*Set_Clicked 54=27 54>52 57|357b15 360l9 360t20
+54r27 aSprite{9R9} 57|357b28 359m9
+54b52 Clicked{boolean} 57|357b53 359r31
+55U14*Set_Collidable 55=30 55>55 57|364b15 367l9 367t23
+55r30 aSprite{9R9} 57|364b31 366m9
+55b55 Collidable{boolean} 57|364b56 366r34
+56U14*Set_Collision 56=29 56>54 57|371b15 374l9 374t22
+56r29 aSprite{9R9} 57|371b30 373m9
+56r54 Rect{16R9} 57|371b55 373r30
+57U14*Set_Frame_Size 57=30 57>55 57>62 57|378b15 381l9 381t23
+57r30 aSprite{9R9} 57|378b31 380m9
+57f55 Width{float} 57|378b56 380r33
+57f62 Height{float} 57|378b63 380r40
+58U14*Set_Number_Of_Frames 58=36 58>61 57|385b15 388l9 388t29
+58r36 aSprite{9R9} 57|385b37 387m9
+58i61 Num{integer} 57|385b62 387r31
+59U14*Set_Position 59=28 59>53 59>56 57|392b15 395l9 395t21
+59r28 aSprite{9R9} 57|392b29 394m9
+59f53 X{float} 57|392b54 394r30
+59f56 Y{float} 57|392b57 394r33
+60U14*Set_Position 60=28 60>53 57|399b15 402l9 402t21
+60r28 aSprite{9R9} 57|399b29 401m9
+60r53 Position{11R9} 57|399b54 401r29
+61U14*Set_Radius 61=26 61>51 57|406b15 409l9 409t19
+61r26 aSprite{9R9} 57|406b27 408m9
+61f51 Radius{float} 57|406b52 408r27
+62U14*Set_Use_Transparency 62=36 63>36 57|413b15 417l9 417t29
+62r36 aSprite{9R9} 57|413b37 416m9
+63b36 Use_Transparency{boolean} 57|414b37 416r37
+64U14*Set_Value 64=25 64>50 57|421b15 424l9 424t18
+64r25 aSprite{9R9} 57|421b26 423m9
+64i50 Value{integer} 57|421b51 423r26
+65U14*Set_Velocity 65=28 65>53 57|428b15 431l9 431t21
+65r28 aSprite{9R9} 57|428b29 430m9
+65f53 Velocity{float} 57|428b54 430r29
+66U14*Set_Visible 66=27 66>52 57|435b15 438l9 438t20
+66r27 aSprite{9R9} 57|435b28 437m9
+66b52 Visible{boolean} 57|435b53 437r31
+67U14*Update 67=22 67>47 57|442b15 456l9 456t15
+67r22 aSprite{9R9} 57|442b23 444r12 445m13 445r42 446r16 446r45 447m17 447r42
+. 448r20 448r44 449m21 451m17 453m13 453r35 454r15
+67f47 Delta_Time{float} 57|442b48 445r70 454r34
+72r7*Textures{85|9R9} 57|30m38 32r60 93r61 96r24
+73i7*Texture_Index{positive} 57|280r50 299r24
+74i7*Current_Frame{positive} 57|96r42 300r38 447m25 447r50 448r28 449m29
+75i7*Num_Frames{integer} 57|33r19 281r44 299r48 387m17 448r52
+76f7*Animation_Delay{float} 57|446r53
+77f7*Animation_Elapsed{float} 57|445m21 445r50 446r24 451m25
+78r7*Position{11R9} 57|67r29 68r29 77r33 78r34 80r32 81r35 112r24 259r24
+. 260m25 260r47 263r24 264m25 264r47 285r61 286r61 394m17 401m17 453m21 453r43
+79r7*Sprite_Size{23R9} 57|78r55 81r56 105r24 126r24 140r24 287r61 288r61
+. 380m17
+80r7*Centre{11R9} 57|67r50 68r50 352m17
+81f7*Radius{float} 57|119r24 408m17
+82f7*Velocity{float} 57|430m17 454r23
+83r7*Collision{16R9} 57|77r54 79r19 80r53 82r19 373m17
+84i7*Value{integer} 57|133r24 423m17
+85b7*Is_Collidable{boolean} 57|166r20 166r46 187r20 187r46 244r24 366m17
+86b7*Flip_Horizontal{boolean} 57|52m17
+87b7*Flip_Vertical{boolean} 57|59m17
+88b7*Is_Visible{boolean} 57|251r24 290r20 437m17
+89b7*Is_Active{boolean} 57|167r19 167r41 188r19 188r41 230r24 345m17 444r20
+90b7*Is_Sprite_Sheet{boolean} 57|32m17 92r20
+91b7*Use_Transparency{boolean} 57|34m17 293r24 335r24 416m17
+92b7*Is_Clicked{boolean} 57|237r24 359m17
+X 57 sprite_manager.adb
+15r5 Sprites_VAO{39|6R9} 147m9 147r9 148r9 291r13
+16r5 Quad_Buffer{29|32R9} 42m9 42r9 44m9 44r9 149m9 149r9 321r32
+17r5 Texture_Buffer{29|32R9} 43m9 43r9 45m9 45r9 150m9 150r9 327r32
+24r9 aTexture{34|178R9} 27m59 27r59 30r48
+65r9 Centre{56|11R9} 67m9 68m9 69r16
+75r9 theRect{56|16R9} 77m9 78m9 80m9 81m9 83r16
+90r9 Result{34|178R9} 93m13 95m13 98r16
+156b9 Result{boolean} 175m13 177r16
+157r9 P1{56|11R9} 168m13 170r25 171r25
+158r9 P2{56|11R9} 169m13 170r18 171r18
+159f9 X{float} 170m13 172r24
+160f9 Y{float} 171m13 172r33
+161f9 Dist_Sq{float} 172m13 175r46
+162f9 Rad_1_Sq{float} 173m13 175r23
+163f9 Rad_2_Sq{float} 174m13 175r34
+183b9 Result{boolean} 193m17 196m17 199m17 202m17 205m17 208m17 211m17 214m17
+. 217m17 220m17 223r16
+184r9 Rect1{56|16R9} 189m13 191r16 191r45 192r15 192r42 194r19 194r49 195r15
+. 195r42 197r19 197r48 198r15 198r42 200r20 200r50 201r15 201r41 203r20 203r47
+. 204r15 204r43 206r33 206r63 207r28 207r55 209r34 209r64 210r28 210r55 212r33
+. 212r63 213r27 213r53 215r20 215r47 216r15 216r43 218r33 218r63 219r28 219r57
+185r9 Rect2{56|16R9} 190m13 191r30 191r59 192r28 192r55 194r34 194r64 195r28
+. 195r55 197r33 197r63 198r28 198r55 200r35 200r65 201r27 201r56 203r33 203r63
+. 204r28 204r57 206r19 206r48 207r15 207r42 209r19 209r49 210r15 210r42 212r19
+. 212r48 213r15 213r41 215r33 215r63 216r28 216r57 218r20 218r47 219r15 219r43
+277a9 Quad_Vertices{19|80A9[42|103]} 303m13 306m13 309m13 312m13 315m13 318m13
+. 322r57
+278a9 Texture_Coords{19|80A9[42|103]} 304m13 307m13 310m13 313m13 316m13
+. 319m13 328r57
+279f9 Tex_Width{42|31F9} 300r55 310r40 313r40 316r40
+282f9 Tex_Height{42|31F9} 304r43 316r55 319r43
+283f9 U{42|31F9} 300m17 304r36 307r36 310r36 313r36 316r36 319r36
+284f9 V{42|31F9} 304r39 307r39 310r51 313r51 316r51 319r39
+285f9 X{42|31F9} 303r35 306r35 309r35 312r35 315r35 318r35
+286f9 Y{42|31F9} 303r38 306r38 309r46 312r46 315r46 318r38
+287f9 Width{42|31F9} 309r39 312r39 315r39
+288f9 Height{42|31F9} 303r42 315r50 318r42
+X 58 system.ads
+67M9*Address
+X 64 s-memory.ads
+53V13*Alloc{58|67M9} 103i<c,__gnat_malloc>22
+68U14*Free 104i<c,__gnat_free>22
+76V13*Realloc{58|67M9} 105i<c,__gnat_realloc>22
+X 73 s-stausa.ads
+208U14*Initialize 209i<c,__gnat_stack_usage_initialize>22
+273U14*Output_Results 277i<c,__gnat_stack_usage_output_results>22
+X 75 s-stalib.adb
+93U14 Break_Start 94i<c,__gnat_break_start>22
+X 85 textures_manager.ads
+7K9*Textures_Manager 56|4w6 72r27 57|23r13 93r23 95r23 85|27e21
+9R9*Texture_List<6|88R9[23]> 56|72r44 85|25e69
+13U14*Add_Texture_To_List 57|30s9
+15V13*Get_Last_Index{positive} 57|32s36
+16V13*Get_Texture{34|178R9} 57|93s40 95s40
+X 86 utilities.ads
+12K9*Utilities 57|11w6 322r13 328r13 86|93e14
+38U14*Load_Vertex_Buffer[29|44] 57|322s23 328s23
+

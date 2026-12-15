@@ -1,0 +1,478 @@
+<?xml version="1.0"?>
+<Locations >
+  <Project>
+    <vfs_file />
+    <file_marker column=" 13" line=" 20" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/shader_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 9" line=" 21" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/shader_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 51" line=" 16" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/shader_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 25" line=" 21" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/shader_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 9" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/shader_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 25" line=" 21" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/shader_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 12" line=" 18" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/shader_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 51" line=" 7" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/shader_manager.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 12" line=" 18" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/shader_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 30" line=" 12" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/shader_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 7" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/shader_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 55" line=" 22" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/shader_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 25" line=" 5" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/shader_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 55" line=" 22" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/shader_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 32" line=" 17" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/shader_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 5" line=" 12" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/shader_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 25" line=" 50" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/shader_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 45" line=" 47" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/shader_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 60" line=" 49" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/shader_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 48" line=" 47" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/shader_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 74" line=" 8" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/shader_manager.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 73" line=" 47" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/shader_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 14" line=" 10" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/shader_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 57" line=" 47" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/shader_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 14" line=" 10" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/shader_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 10" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 42" line=" 29" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 26" line=" 11" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 7" line=" 47" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 39" line=" 48" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 30" line=" 62" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 10" line=" 85" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 34" line=" 87" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 93" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 103" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 105" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 136" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 4" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/shader_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 40" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/shader_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 59" line=" 28" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/buffers_manager.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 59" line=" 28" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/buffers_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 13" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/buffers_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 39" line=" 8" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/buffers_manager.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 13" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/buffers_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 13" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/buffers_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 31" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/buffers_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 7" line=" 24" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/buffers_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 26" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/buffers_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 31" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/buffers_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 13" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/buffers_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 27" line=" 18" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/buffers_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 17" line=" 2" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/buffers_manager.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 27" line=" 18" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/buffers_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 13" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/buffers_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 20" line=" 4" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/buffers_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 51" line=" 48" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 51" line=" 48" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 26" line=" 37" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 10" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 103" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 62" line=" 48" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/buffers_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 9" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/shader_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 81" line=" 42" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/shader_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 30" line=" 62" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/shader_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 45" line=" 36" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/shader_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/cube_data.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 30" line=" 62" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/shader_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 30" line=" 62" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/buffers_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 50" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 50" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 3" line=" 101" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 10" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 11" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 94" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 102" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 31" line=" 12" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 54" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/cube_data.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 26" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/buffers_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 13" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/buffers_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 31" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/buffers_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 8" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/buffers_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 20" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/buffers_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 5" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/buffers_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 10" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/buffers_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 6" line=" 8" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/buffers_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 41" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/buffers_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 7" line=" 27" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/buffers_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 32" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/buffers_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 7" line=" 31" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/buffers_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 35" line=" 28" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/buffers_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/shader_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 25" line=" 84" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 35" line=" 28" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/buffers_manager.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 23" line=" 11" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/cube_data.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/cube_data.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 46" line=" 102" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 31" line=" 12" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 62" line=" 54" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/cube_data.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 82" line=" 42" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_8/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_9/space_racer_3d9.gpr</vfs_file>
+    </file_marker>
+    <file_marker column=" 23" line=" 9" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_9/space_racer_3d9.gpr</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_9/src/main_loop.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_9/src/pyramid_data.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/common/src/load_object_file.ads</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/common/src/load_object_file.adb</vfs_file>
+    </file_marker>
+    <file_marker column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/space_racer_3d_chap_9/src/pyramid_data.ads</vfs_file>
+    </file_marker>
+    <file_marker current="true" column=" 1" line=" 1" >
+      <vfs_project />
+      <vfs_file>/System/Volumes/Data/Ada_Source/OpenGLAda/src/images/gl-images.ads</vfs_file>
+    </file_marker>
+  </Project>
+</Locations>

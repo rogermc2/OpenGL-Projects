@@ -1,0 +1,6 @@
+fmod_common.adb:2:01: spec of this package does not allow a body
+fmod_common.adb:5:35: warning: cannot call "Loop_Normal_2D" before body seen
+fmod_common.adb:5:35: warning: Program_Error may be raised at run time
+fmod_common.adb:5:35: warning:   body of unit "Fmod_Common" elaborated
+fmod_common.adb:5:35: warning:   function "Loop_Normal_2D" called at line 5
+fmod_common.ads:402:57: "F_Loop_Normal_2D" is undefined

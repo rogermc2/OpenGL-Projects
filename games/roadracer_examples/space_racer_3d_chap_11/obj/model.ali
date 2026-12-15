@@ -1,0 +1,460 @@
+V "GNAT Lib v2021"
+A -gnatA
+A -gnat12
+A -fstack-check=specific
+A -gnato
+A -gnatVD
+A -gnatwa
+A -gnatwl
+A -gnatyN
+A -gnatyM100
+A -gnatya
+A -gnatyb
+A -gnatyc
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyk
+A -gnatyl
+A -gnatyp
+A -gnatyr
+A -gnatyt
+A -mmacosx-version-min=10.15.0
+A -mtune=core2
+A -fPIC
+P SS ZX
+
+RN
+RV NO_DIRECT_BOOLEAN_OPERATORS
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTION_PROPAGATION
+RV NO_EXCEPTIONS
+RV NO_FLOATING_POINT
+RV NO_IO
+RV NO_IMPLICIT_CONDITIONALS
+RV NO_NESTED_FINALIZATION
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_IMPLICIT_LOOPS
+RV NO_ELABORATION_CODE
+
+U model%b		model.adb		b714f0ff OO PF PK
+W ada%s			ada.ads			ada.ali
+W ada.exceptions%s	a-except.adb		a-except.ali
+W ada.numerics%s	a-numeri.ads		a-numeri.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+W gl%s			gl.adb			gl.ali
+W gl.attributes%s	gl-attributes.adb	gl-attributes.ali
+W gl.objects%s		gl-objects.adb		gl-objects.ali
+W gl.objects.programs%s	gl-objects-programs.adb	gl-objects-programs.ali
+W gl.types%s		gl-types.ads		gl-types.ali
+W load_buffers%s	load_buffers.adb	load_buffers.ali
+W load_obj_file%s	load_obj_file.adb	load_obj_file.ali
+W maths%s		maths.adb		maths.ali
+W shader_manager%s	shader_manager.adb	shader_manager.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.standard_library%s  s-stalib.adb	s-stalib.ali
+
+U model%s		model.ads		f6811e0c EE NE OO PK
+Z ada.exceptions%s	a-except.adb		a-except.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W gl%s			gl.adb			gl.ali
+W gl.objects%s		gl-objects.adb		gl-objects.ali
+W gl.objects.buffers%s	gl-objects-buffers.adb	gl-objects-buffers.ali
+W gl.objects.vertex_arrays%s  gl-objects-vertex_arrays.adb  gl-objects-vertex_arrays.ali
+W gl.types%s		gl-types.ads		gl-types.ali
+W gl.types.colors%s	gl-types-colors.ads	gl-types-colors.ali
+Z system%s		system.ads		system.ali
+
+D ada.ads		20210520051131 76789da1 ada%s
+D a-contai.ads		20210520051128 61e5e089 ada.containers%s
+D a-conhel.ads		20210520051128 20298884 ada.containers.helpers%s
+D a-convec.ads		20210520051128 5d39d84a ada.containers.vectors%s
+D a-except.ads		20210520051128 946f3014 ada.exceptions%s
+D a-finali.ads		20210520051128 bf4f806b ada.finalization%s
+D a-ioexce.ads		20210520051128 e4a01f64 ada.io_exceptions%s
+D a-iteint.ads		20210520051128 49a8bee2 ada.iterator_interfaces%s
+D a-numeri.ads		20210520051129 84bea7a3 ada.numerics%s
+D a-ngelfu.ads		20210520051129 e6ec3af5 ada.numerics.generic_elementary_functions%s
+D a-stream.ads		20210520051129 119b8fb3 ada.streams%s
+D a-string.ads		20210520051129 90ac6797 ada.strings%s
+D a-sttebu.ads		20210520051129 18209c64 ada.strings.text_buffers%s
+D a-stuten.ads		20210520051129 808c40ad ada.strings.utf_encoding%s
+D a-tags.ads		20210520051130 9eaa38c6 ada.tags%s
+D a-textio.ads		20210520051130 aef4d56d ada.text_io%s
+D a-unccon.ads		20210520051130 0e9b276f ada.unchecked_conversion%s
+D gl.ads		20220223093014 b5cd5543 gl%s
+D gl-algebra.ads	20220223093014 41bc17e5 gl.algebra%s
+D gl-attributes.ads	20220223093014 2608f8cc gl.attributes%s
+D gl-buffers.ads	20220223093014 32f14426 gl.buffers%s
+D gl-culling.ads	20220223093014 1388c76d gl.culling%s
+D gl-low_level.ads	20220223093014 4e4382b6 gl.low_level%s
+D gl-low_level-enums.ads  20220223093014 161d18c3 gl.low_level.enums%s
+D gl-matrices.ads	20220223093014 7eb1e31d gl.matrices%s
+D gl-objects.ads	20220223093014 0f493599 gl.objects%s
+D gl-objects-buffers.ads  20220223093014 bcd6617a gl.objects.buffers%s
+D gl-objects-lists.ads	20220223093014 96b9f2bc gl.objects.lists%s
+D gl-objects-programs.ads  20220223093014 793f7946 gl.objects.programs%s
+D gl-objects-shaders.ads  20220223093014 9f6d1d96 gl.objects.shaders%s
+D gl-objects-shaders-lists.ads  20220223093014 eb291c74 gl.objects.shaders.lists%s
+D gl-objects-vertex_arrays.ads  20220223093014 aec58335 gl.objects.vertex_arrays%s
+D gl-pixels.ads		20220223093014 0629bde8 gl.pixels%s
+D gl-types.ads		20220223093014 0a16d3b3 gl.types%s
+D gl-types-colors.ads	20220223093014 323d62ec gl.types.colors%s
+D gl-uniforms.ads	20220223093014 463cde62 gl.uniforms%s
+D gl-vectors.ads	20220223093014 236bf575 gl.vectors%s
+D interfac.ads		20210520051132 edec285f interfaces%s
+D i-c.ads		20210520051132 d9beded9 interfaces.c%s
+D i-cpoint.ads		20210520051132 ee8a93ec interfaces.c.pointers%s
+D i-cstrea.ads		20210520051132 e53d8b8e interfaces.c_streams%s
+D load_buffers.ads	20220223234246 f231b2c9 load_buffers%s
+D load_obj_file.ads	20220223234246 f80c874a load_obj_file%s
+D maths.ads		20220223234246 d1fc1d18 maths%s
+D model.ads		20220223234246 d6af9eaf model%s
+D model.adb		20220223234246 ccab9bb9 model%b
+D shader_manager.ads	20220223234246 9dd5cd91 shader_manager%s
+D system.ads		20210520051135 5e074051 system%s
+D s-atocou.ads		20210520051132 b45c2d8d system.atomic_counters%s
+D s-crtl.ads		20210520051132 0ebbdb71 system.crtl%s
+D s-exctab.ads		20210520051132 54135002 system.exception_table%s
+D s-ficobl.ads		20210520051132 078245e4 system.file_control_block%s
+D s-finmas.ads		20210520051132 1ab4dba8 system.finalization_masters%s
+D s-finroo.ads		20210520051132 4ff27390 system.finalization_root%s
+D s-memory.ads		20210520051133 597d6634 system.memory%s
+D s-parame.ads		20210520051134 4752c4cb system.parameters%s
+D s-putima.ads		20210520051134 4e095881 system.put_images%s
+D s-secsta.ads		20210520051134 9b3ab94b system.secondary_stack%s
+D s-soflin.ads		20210520051134 a7318a92 system.soft_links%s
+D s-stache.ads		20210520051134 a37c21ec system.stack_checking%s
+D s-stalib.ads		20210520051134 472fbca8 system.standard_library%s
+D s-stalib.adb		20210520051134 977290bf system.standard_library%b
+D s-stoele.ads		20210520051134 2dc34a04 system.storage_elements%s
+D s-stoele.adb		20210520051134 ed88f8fb system.storage_elements%b
+D s-stopoo.ads		20210520051134 e9fa2dd8 system.storage_pools%s
+D s-stratt.ads		20210520051134 7bdda3fa system.stream_attributes%s
+D s-traent.ads		20210520051134 26a8d361 system.traceback_entries%s
+D s-unstyp.ads		20210520051134 2b077493 system.unsigned_types%s
+D s-wchcon.ads		20210520051135 1b7d22d2 system.wch_con%s
+D unchconv.ads		20210520051135 ca2f9e18 unchecked_conversion%s
+G a e
+G c b b b [b model 17 1 none]
+G c Z s b [bind_element_vbo model 10 14 none]
+G c Z s b [bind_model_vao model 11 14 none]
+G c Z s b [bind_vertex_vbo model 12 14 none]
+G c Z s b [centre model 13 13 none]
+G c Z s b [collided_with model 14 13 none]
+G c Z s b [heading model 16 13 none]
+G c Z s b [heading_rotation model 17 13 none]
+G c Z s b [initialize_3d model 19 14 none]
+G c Z s b [position model 21 13 none]
+G c Z s b [render model 22 14 none]
+G c Z s b [set_base_rotation model 23 14 none]
+G c Z s b [set_heading model 25 14 none]
+G c Z s b [set_heading_rotation model 27 14 none]
+G c Z s b [set_is_collidable model 29 14 none]
+G c Z s b [set_is_ship model 30 14 none]
+G c Z s b [set_is_visible model 31 14 none]
+G c Z s b [set_indices_size model 32 14 none]
+G c Z s b [set_3d_perspective model 33 14 none]
+G c Z s b [set_position model 34 14 none]
+G c Z s b [set_velocity model 36 14 none]
+G c Z s b [set_vertex_count model 38 14 none]
+G c Z s b [update model 39 14 none]
+G c Z s b [velocity model 40 13 none]
+G c Z s s [model_dataDI model 45 9 none]
+G c Z s s [model_dataDA model 45 9 none]
+G c Z s s [model_dataDF model 45 9 none]
+G c Z s s [model_dataIP model 45 9 none]
+G c Z b b [initialize_3d_vbos model 22 14 none]
+G c Z b b [to_radian model 286 13 none]
+G r s program [b model 17 1 none] [programIP gl__objects__programs 140 9 none]
+G r c none [bind_element_vbo model 10 14 none] [bind gl__objects__vertex_arrays 8 14 none]
+G r c none [bind_element_vbo model 10 14 none] [bind gl__objects__buffers 35 14 none]
+G r c none [bind_model_vao model 11 14 none] [bind gl__objects__vertex_arrays 8 14 none]
+G r c none [bind_vertex_vbo model 12 14 none] [bind gl__objects__vertex_arrays 8 14 none]
+G r c none [bind_vertex_vbo model 12 14 none] [bind gl__objects__buffers 35 14 none]
+G r c none [collided_with model 14 13 none] [Osubtract gl__types__singles__vectors3 20 13 27_4_105_4]
+G r c none [initialize_3d model 19 14 none] [init_shaders shader_manager 8 14 none]
+G r c none [initialize_3d model 19 14 none] [load_object load_obj_file 21 15 none]
+G r c none [initialize_3d model 19 14 none] [initialize_id gl__objects 22 14 none]
+G r c none [initialize_3d model 19 14 none] [bind gl__objects__vertex_arrays 8 14 none]
+G r c none [initialize_3d model 19 14 none] [bind gl__objects__buffers 35 14 none]
+G r c none [initialize_3d model 19 14 none] [load_buffers load_buffers 8 15 none]
+G r c none [render model 22 14 none] [use_program gl__objects__programs 116 14 none]
+G r c none [render model 22 14 none] [init_rotation_transform maths 62 14 none]
+G r c none [render model 22 14 none] [Omultiply gl__types__singles__matrices4 27 13 59_4_105_4]
+G r c none [render model 22 14 none] [scaling_matrix maths 88 13 none]
+G r c none [render model 22 14 none] [translation_matrix maths 93 13 none]
+G r c none [render model 22 14 none] [set_colour shader_manager 9 14 none]
+G r c none [render model 22 14 none] [set_model_matrix shader_manager 11 14 none]
+G r c none [render model 22 14 none] [set_view_matrix shader_manager 15 14 none]
+G r c none [render model 22 14 none] [bind gl__objects__vertex_arrays 8 14 none]
+G r c none [render model 22 14 none] [bind gl__objects__buffers 35 14 none]
+G r c none [render model 22 14 none] [set_vertex_attrib_pointer gl__attributes 31 14 none]
+G r c none [render model 22 14 none] [enable_vertex_attrib_array gl__attributes 45 14 none]
+G r c none [render model 22 14 none] [draw_elements gl__objects__buffers 90 14 none]
+G r c none [render model 22 14 none] [disable_vertex_attrib_array gl__attributes 46 14 none]
+G r c none [set_3d_perspective model 33 14 none] [use_program gl__objects__programs 116 14 none]
+G r c none [set_3d_perspective model 33 14 none] [set_projection_matrix shader_manager 13 14 none]
+G r c none [update model 39 14 none] [Omultiply gl__types__singles__vectors3 24 13 27_4_105_4]
+G r c none [update model 39 14 none] [Oadd gl__types__singles__vectors3 18 13 27_4_105_4]
+G r d gl_object [model_dataDA model 45 9 none] [adjust gl__objects 75 25 none]
+G r e gl_object [model_dataDF model 45 9 none] [finalize gl__objects 78 25 none]
+G r s vertex_array_object [model_dataIP model 45 9 none] [vertex_array_objectIP gl__objects__vertex_arrays 27 9 none]
+G r s buffer [model_dataIP model 45 9 none] [bufferIP gl__objects__buffers 176 9 none]
+G r e gl_object [model_dataIP model 45 9 none] [finalize gl__objects 78 25 none]
+G r c none [initialize_3d_vbos model 22 14 none] [initialize_id gl__objects 22 14 none]
+G r c none [initialize_3d_vbos model 22 14 none] [bind gl__objects__vertex_arrays 8 14 none]
+G r c none [initialize_3d_vbos model 22 14 none] [bind gl__objects__buffers 35 14 none]
+G r c none [to_radian model 286 13 none] [Omultiply gl__types__singles__vectors3 24 13 27_4_105_4]
+X 1 ada.ads
+16K9*Ada 20e8 46|2r6 2r26 3r6 4r6 4r23 288r11
+X 4 a-convec.ads
+91R9*Vector<6|43R9>
+X 5 a-except.ads
+44K13*Exceptions 289e19 46|2w10 2r30
+94V13*Exception_Information{string} 46|121s20 195s20 313s20
+X 8 a-iteint.ads
+24h9 Forward_Iterator
+32h9 Reversible_Iterator<24R9[4|119]>
+X 9 a-numeri.ads
+16K13*Numerics 35e17 46|3w10 288r15
+21N4*Pi 46|290r14
+X 10 a-ngelfu.ads
+94V13*Sin<39|71F9> 46|305s33[44|34] 306s32[44|34]
+104V13*Cos<39|71F9> 46|304s32[44|34]
+X 16 a-textio.ads
+58K13*Text_IO 725e16 46|4w10 4r27
+506U14*Put_Line 46|120s10 121s10 194s10 195s10 312s10 313s10
+X 18 gl.ads
+6K9*GL 46e7 45|2r6 3r6 4r6 13r49 16r50 18r38 20r38 21r51 24r44 26r38 28r47
+. 32r67 33r54 35r39 37r39 38r68 40r51 43r8 46r30 47r30 48r30 49r30 50r30
+. 55r30 56r30 57r30 46|6r6 7r6 8r6 18r8 20r17 36r7 44r7 49r49 53r21 53r47
+. 54r21 54r48 73r30 73r52 74r21 84r50 92r38 100r38 133r7 135r7 140r51 148r11
+. 149r11 156r10 202r44 210r37 218r47 226r41 254r54 256r7 263r39 271r39 279r41
+. 286r34 287r31 304r23 304r54 305r23 305r55 306r23 306r54 319r51
+25n31*X{25E9} 46|73r33 305r26 306r57
+25n34*Y{25E9} 46|53r24 54r51 73r55 304r26
+25n37*Z{25E9} 46|53r50 54r24 74r24 304r57 305r58 306r26
+X 19 gl-algebra.ads
+10+9 Element_Type
+12V19 "+"{10+9} 25|7i19 37|7i19
+13V19 "-"{10+9} 25|8i19 37|8i19
+14V19 "-"{10+9} 25|9i19 37|9i19
+15V19 "*"{10+9} 25|10i19 37|10i19
+16V19 "/"{10+9} 37|11i19
+33A9*Vector3<37|15A9[27[34|105]]>(37|6F9[27[34|105]])<18|25E9> 45|13r66[34|105]
+. 16r67[34|105] 18r55[34|105] 21r68[34|105] 24r61[34|105] 26r55[34|105] 28r64[34|105]
+. 35r56[34|105] 51r30[34|105] 52r30[34|105] 53r30[34|105] 54r30[34|105] 46|49r66[34|105]
+. 50r27[34|105] 63r36[34|105] 64r36[34|105] 65r27[34|105] 84r67[34|105] 92r55[34|105]
+. 140r68[34|105] 202r61[34|105] 210r54[34|105] 218r64[34|105] 263r56[34|105]
+. 286r51[34|105] 287r48[34|105] 300r35[34|105] 302r26[34|105]
+65A9*Matrix4<25|20A9[59[34|105]]>(25|6F9[59[34|105]])<18|25E9><18|25E9> 45|33r71[34|105]
+. 46|151r22[34|105] 152r31[34|105] 153r22[34|105] 254r71[34|105]
+71a4*Identity4{65A9[34|105]} 46|151r41[34|105] 152r50[34|105] 153r41[34|105]
+X 20 gl-attributes.ads
+6K12*Attributes 90e18 46|6w9 148r14
+31U14*Set_Vertex_Attrib_Pointer 46|183s10
+45U14*Enable_Vertex_Attrib_Array 46|184s10
+46U14*Disable_Vertex_Attrib_Array 46|189s10
+X 25 gl-matrices.ads
+20A9*Matrix(34|31F9)<18|25E9><18|25E9>
+27V14*"*"{20A9[19|59[34|105]]} 46|159s38[19|59[34|105]] 163s15[19|59[34|105]]
+. 166s41[19|59[34|105]] 168s58[19|59[34|105]] 172s72[19|59[34|105]]
+X 26 gl-objects.ads
+10K12*Objects 85e15 45|2r9 3r9 46r33 47r33 48r33 46|7r9 20r20 36r10 44r10
+. 133r10 135r10 149r14 156r13 256r10
+22U14*Initialize_Id 46|129s24 132s34 134s35
+X 27 gl-objects-buffers.ads
+10K20*Buffers 213e23 45|2w17 47r41 48r41 46|36r18 44r18 133r18 135r18 149r22
+32R9*Buffer<26|17R9> 176e49 45|47r49 48r49
+35U14*Bind 46|36s39 44s39 133s39 135s47 181s23 182s31
+90U14*Draw_Elements 46|186s10
+133r4*Array_Buffer{30R9} 46|36r26 44r26 133r26 181r10
+134r4*Element_Array_Buffer{30R9} 46|135r26 182r10
+X 29 gl-objects-programs.ads
+11K20*Programs 183e24 46|7w17 20r28 156r21 256r18
+21R9*Program<26|17R9> 140e50 46|20r37
+116U14*Use_Program 46|156s30 256s27
+X 32 gl-objects-vertex_arrays.ads
+4K20*Vertex_Arrays 38e29 45|3w17 46r41
+6R9*Vertex_Array_Object<26|17R9> 27e62 45|46r55
+8U14*Bind 46|28s24 35s24 43s24 130s24 180s27
+X 34 gl-types.ads
+8K12*Types 180e13 45|4r9 13r52 16r53 18r41 20r41 21r54 24r47 26r41 28r50
+. 32r70 33r57 35r42 37r42 38r71 40r54 43r11 49r33 50r33 55r33 56r33 57r33
+. 46|8w9 18r11 49r52 84r53 92r41 100r41 140r54 202r47 210r40 218r50 226r44
+. 254r57 263r42 271r42 279r44 286r37 287r34 319r54
+19I9*Int<39|35I9> 45|32r76 38r77 49r39 50r39 46|226r50 279r50
+31F9*Single<39|71F9> 45|37r48 40r60 56r39 57r39 46|66r19 67r19 68r19 271r48
+. 298r35 299r46 319r60
+50n26*Single_Type{48E9} 46|183r43
+53n60*UInt_Type{53E9} 46|187r25
+59n50*Triangle_Strip_Adjacency{56E9} 46|186r25
+105K12*Singles[19|18] 45|13r58 16r59 18r47 21r60 24r53 26r47 28r56 33r63
+. 35r48 43r17 46|49r58 50r19 63r28 64r28 65r19 84r59 92r47 140r60 151r33
+. 152r42 153r33 202r53 210r46 218r56 254r63 263r48 286r43 287r40
+X 35 gl-types-colors.ads
+6K18*Colors 27e20 45|4w15 20r47 55r39 46|100r47
+12F12*Component{34|31F9}
+15A9*Basic_Color(12F12)<9E9> 45|20r54 55r46 46|100r54
+X 37 gl-vectors.ads
+15A9*Vector(34|31F9)<18|25E9>
+18V14*"+"{15A9[19|27[34|105]]} 46|308s42[19|27[34|105]]
+20V14*"-"{15A9[19|27[34|105]]} 46|72s24[19|27[34|105]]
+24V14*"*"{15A9[19|27[34|105]]} 46|290s25[19|27[34|105]]
+X 39 i-c.ads
+35I9*int<integer>
+71F9*C_float<float>
+X 42 load_buffers.ads
+6K9*Load_Buffers 12e17 46|14w6 116r7
+8U15*Load_Buffers 46|116s20
+X 43 load_obj_file.ads
+5K9*Load_Obj_File 26e18 46|10w6 101r11
+11R13*Obj_Int3_Array{4|91R9[9]} 46|105r24 106r24 107r24
+15R13*Obj_Array2{4|91R9[13]} 46|104r24
+19R13*Obj_Array3{4|91R9[17]} 46|102r24 103r24
+21U15*Load_Object 46|112s7
+X 44 maths.ads
+8K9*Maths 95e10 46|11w6 157r10 162r29 164r13 168r15 172r29 296r11 297r11
+34K12*Single_Math_Functions[10|39] 46|297r17
+62U14*Init_Rotation_Transform 46|157s16 164s19
+88V13*Scaling_Matrix{19|65A9[34|105]} 46|162s35
+93V13*Translation_Matrix{19|65A9[34|105]} 46|168s21 172s35
+X 45 model.ads
+6K9*Model 14r48 45E9 63l5 63e10 46|17b14 61r48 326l5 326t10
+8R9*Model_Data 10r48 11r46 12r47 13r30 14r54 16r31 17r40 19r45 21r32 22r38
+. 23r51 25r45 27r54 29r49 30r43 31r46 32r48 34r46 36r46 38r48 39r38 40r32
+. 45c9 61e14 46|22r50 26r46 33r47 41r48 49r30 61r54 84r31 91r40 99r45 127r50
+. 140r32 147r38 201r51 209r44 217r54 225r48 233r49 240r43 247r46 262r46 270r46
+. 278r48 295r38 319r32
+10U14*Bind_Element_VBO 10=32 46|41b14 45l8 45t24
+10r32 aModel{8R9} 46|41b32 43r7 44r45
+11U14*Bind_Model_VAO 11=30 46|26b14 29l8 29t22
+11r30 aModel{8R9} 46|26b30 28r7
+12U14*Bind_Vertex_VBO 12=31 46|33b14 37l8 37t23
+12r31 aModel{8R9} 46|33b31 35r7 36r45
+13V13*Centre{19|33A9[34|105]} 13>21 46|49b13 57l8 57t14 63s47 64s47
+13r21 aModel{8R9} 46|49b21 50r38 52r10 53r30 54r31
+14V13*Collided_With{boolean} 14>28 14>39 46|61b13 80l8 80t21
+14r28 thisModel{8R9} 46|61b28 63r55 71r10 75r22
+14r39 Target{8R9} 46|61b39 64r55 71r38 76r22
+16V13*Heading{19|33A9[34|105]} 16>22 46|84b13 87l8 87t15
+16r22 aModel{8R9} 46|84b22 86r14
+17V13*Heading_Rotation{19|33A9[34|105]} 17>31 46|91b13 95l8 95t24
+17r31 aModel{8R9} 46|91b31 94r14
+19U14*Initialize_3D 19=29 19>57 20>29 46|99b14 123l8 123t21
+19r29 aModel{8R9} 46|99b29 110m7 115m27 116m34
+19a57 File_Path{string} 46|99b57 112r20
+20a29 Colour{35|15A9} 46|100b29 110r30
+21V13*Position{19|33A9[34|105]} 21>23 46|140b13 143l8 143t16
+21r23 aModel{8R9} 46|140b23 142r14
+22U14*Render 22=22 46|147b14 197l8 197t14
+22r22 aModel{8R9} 46|147b22 155r10 158r13 161r13 165r16 168r41 171r17 172r55
+. 176r34 180r10 181r29 182r37 186r51
+23U14*Set_Base_Rotation 23=33 24>33 46|201b14 205l8 205t25
+23r33 aModel{8R9} 46|201b33 204m7
+24a33 Rotation{19|33A9[34|105]} 46|202b33 204r31
+25U14*Set_Heading 25=27 26>27 46|209b14 213l8 213t19
+25r27 aModel{8R9} 46|209b27 212m7
+26a27 Heading{19|33A9[34|105]} 46|210b27 212r25
+27U14*Set_Heading_Rotation 27=36 28>36 46|217b14 221l8 221t28
+27r36 aModel{8R9} 46|217b36 220m7
+28a36 Rotation{19|33A9[34|105]} 46|218b36 220r34
+29U14*Set_Is_Collidable 29=33 29>61 46|233b14 236l8 236t25
+29r33 aModel{8R9} 46|233b33 235m7
+29b61 State{boolean} 46|233b61 235r31
+30U14*Set_Is_Ship 30=27 30>55 46|240b14 243l8 243t19
+30r27 aModel{8R9} 46|240b27 242m7
+30b55 State{boolean} 46|240b55 242r25
+31U14*Set_Is_Visible 31=30 31>58 46|247b14 250l8 250t22
+31r30 aModel{8R9} 46|247b30 249m7
+31b58 State{boolean} 46|247b58 249r28
+32U14*Set_Indices_Size 32=32 32>60 46|225b14 229l8 229t24
+32r32 aModel{8R9} 46|225b32 228m7
+32i60 Size{34|19I9} 46|226b32 228r30
+33U14*Set_3D_Perspective 33>34 46|254b14 258l8 258t26
+33a34 Projection_Matrix{19|65A9[34|105]} 46|254b34 257r57
+34U14*Set_Position 34=28 35>28 46|262b14 266l8 266t20
+34r28 aModel{8R9} 46|262b28 265m7
+35a28 Position{19|33A9[34|105]} 46|263b28 265r26
+36U14*Set_Velocity 36=28 37>28 46|270b14 274l8 274t20
+36r28 aModel{8R9} 46|270b28 273m7
+37f28 Velocity{34|31F9} 46|271b28 273r26
+38U14*Set_Vertex_Count 38=32 38>60 46|278b14 282l8 282t24
+38r32 aModel{8R9} 46|278b32 281m7
+38i60 Count{34|19I9} 46|279b32 281r30
+39U14*Update 39=22 39>50 46|295b14 315l8 315t14
+39r22 aModel{8R9} 46|295b22 299r28 301r39 308m7 308r26
+39f50 Delta_Time{float} 46|295b50 299r54
+40V13*Velocity{34|31F9} 40>23 46|319b13 322l8 322t16
+40r23 aModel{8R9} 46|319b23 321r14
+46r7*Model_VAO{32|6R9} 46|28r14 35r14 43r14 129m14 130r14 180r17
+47r7*Model_Vertex_Buffer{27|32R9} 46|36r52 132m14 133r52 181r36
+48r7*Model_Element_Buffer{27|32R9} 46|44r52 134m14 135r60 182r44
+49i7*Vertex_Count{34|19I9} 46|281m14
+50i7*Indices_Size{34|19I9} 46|186r58 228m14
+51a7*Position{19|33A9[34|105]} 46|50r45 53r37 54r38 142r21 168r48 172r62
+. 265m14 308m14 308r33
+52a7*Heading{19|33A9[34|105]} 46|86r21 212m14
+53a7*Base_Rotation{19|33A9[34|105]} 46|158r20 204m14
+54a7*Heading_Rotation{19|33A9[34|105]} 46|94r21 165r23 220m14 301r46
+55a7*Model_Colour{35|15A9} 46|110m14 176r41
+56f7*Velocity{34|31F9} 46|273m14 299r35 321r21
+57f7*Radius{34|31F9} 46|75r32 76r29
+58b7*Is_Ship{boolean} 46|52r17 161r20 171r24 242m14
+59b7*Is_Visible{boolean} 46|155r17 249m14
+60b7*Is_Collidable{boolean} 46|71r20 71r45 235m14
+X 46 model.adb
+20r4 Program_3D{29|21R9} 109m36 109r36 156r43 176r22 177r28 178r27 256r40
+. 257r45
+22U14 Initialize_3D_VBOs 22=34 115s7 127b14 136l8 136t26
+22r34 aModel{45|8R9} 127b34 129m7 129r7 130r7 132m7 132r7 133r45 134m7 134r7
+. 135r53
+50a7 theCentre{19|33A9[34|105]} 53m10 54m10 56r14
+63a7 P1{19|33A9[34|105]} 72r26
+64a7 P2{19|33A9[34|105]} 72r21
+65a7 P_Delta{19|33A9[34|105]} 72m10 73r21 73r43 74r12
+66f7 Dist_Sq{34|31F9} 73m10 77r20
+67f7 Rad_1_Sq{34|31F9} 75m10 77r31
+68f7 Rad_2_Sq{34|31F9} 76m10 77r42
+69b7 Result{boolean} 77m10 79r14
+102r7 Vertices{43|19R13} 112m31 116r42
+103r7 Normals{43|19R13} 112m41
+104r7 UVs{43|15R13} 112m50
+105r7 Vertex_Indices{43|11R13} 112m55 116r52
+106r7 Normal_Indices{43|11R13} 113m20
+107r7 UV_Indices{43|11R13} 113m36
+119r12 anError{5|53R9} 121r43
+151a7 Model_Matrix{19|65A9[34|105]} 159m10 159r40 162m13 163r17 166m13 166r43
+. 167m13 168r60 172m13 173r15 177r40
+152a7 View_Matrix{19|65A9[34|105]} 178r39
+153a7 Rot_Matrix{19|65A9[34|105]} 158m35 159r27 165m41 166r30
+193r12 anError{5|53R9} 195r43
+286V13 To_Radian{19|33A9[34|105]} 286b13 286>24 291l8 291t17 301s28
+286a24 Degrees{19|33A9[34|105]} 290r27
+298f7 Distance{34|31F9} 304r63 305r64 306r63
+300a7 Target_Rotation{19|33A9[34|105]} 304r37 305r38 306r37
+302a7 Delta_Position{19|33A9[34|105]} 304m7 305m7 306m7 308r44
+311r12 anError{5|53R9} 313r43
+X 47 shader_manager.ads
+6K9*Shader_Manager 46|15w6 109r7 150r11 257r7 47|18e19
+8U14*Init_Shaders 46|109s22
+9U14*Set_Colour 46|176s10
+11U14*Set_Model_Matrix 46|177s10
+13U14*Set_Projection_Matrix 46|257s22
+15U14*Set_View_Matrix 46|178s10
+X 48 system.ads
+67M9*Address
+X 55 s-memory.ads
+53V13*Alloc{48|67M9} 103i<c,__gnat_malloc>22
+68U14*Free 104i<c,__gnat_free>22
+76V13*Realloc{48|67M9} 105i<c,__gnat_realloc>22
+X 62 s-stalib.adb
+89U14 Break_Start 90i<c,__gnat_break_start>22
+

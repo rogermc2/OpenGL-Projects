@@ -1,0 +1,7 @@
+﻿  SpaceRacer3D.cpp
+c:\users\madse\dropbox\opengl book code review\chapter09\spaceracer3d\spaceracer3d\spaceracer3d.cpp(134): warning C4838: conversion from 'const int' to 'BYTE' requires a narrowing conversion
+  LoadObj.cpp
+  Generating Code...
+  LINK : C:\Users\madse\Dropbox\OpenGL Book Code Review\Chapter09\SpaceRacer3D\Debug\SpaceRacer3D.exe not found or not built by the last incremental link; performing full link
+  SpaceRacer3D.vcxproj -> C:\Users\madse\Dropbox\OpenGL Book Code Review\Chapter09\SpaceRacer3D\Debug\SpaceRacer3D.exe
+  SpaceRacer3D.vcxproj -> C:\Users\madse\Dropbox\OpenGL Book Code Review\Chapter09\SpaceRacer3D\Debug\SpaceRacer3D.pdb (Partial PDB)

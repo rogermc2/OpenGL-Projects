@@ -1,0 +1,5 @@
+In file included from /System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/OpenGL_Game_Development_By_Example_Code/Chapter04/RoboRacer2D/RoboRacer2D/RoboRacer2D.cpp:4:
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/OpenGL_Game_Development_By_Example_Code/Chapter04/RoboRacer2D/RoboRacer2D/stdafx.h:12:10: fatal error: 'windows.h' file not found
+#include <windows.h>
+         ^~~~~~~~~~~
+1 error generated.

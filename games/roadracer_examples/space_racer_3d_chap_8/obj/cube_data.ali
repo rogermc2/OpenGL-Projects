@@ -1,0 +1,76 @@
+V "GNAT Lib v2020"
+A -gnatA
+A -gnat12
+A -gnatwa
+A -gnatwl
+A -gnatwe
+A -fstack-check=specific
+A -gnaty3
+A -gnatya
+A -gnatyb
+A -gnatyc
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyi
+A -gnatyk
+A -gnatyl
+A -gnatym
+A -gnatyN
+A -gnatyp
+A -gnatyr
+A -gnatyt
+A -mtune=core2
+A -mmacosx-version-min=10.15.0
+A -fPIC
+P ZX
+
+RN
+RV NO_FLOATING_POINT
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U cube_data%s		cube_data.ads		cbf7ae77 NE OO PK
+W gl%s			gl.adb			gl.ali
+W gl.types%s		gl-types.ads		gl-types.ali
+
+D ada.ads		20200228061809 76789da1 ada%s
+D a-unccon.ads		20200228061809 0e9b276f ada.unchecked_conversion%s
+D cube_data.ads		20210529072317 a026f3d4 cube_data%s
+D gl.ads		20200619120920 b5cd5543 gl%s
+D gl-algebra.ads	20200619120920 41bc17e5 gl.algebra%s
+D gl-matrices.ads	20200619120920 7eb1e31d gl.matrices%s
+D gl-types.ads		20200619120920 6bd15da3 gl.types%s
+D gl-vectors.ads	20200619120920 236bf575 gl.vectors%s
+D interfac.ads		20200228061809 5ab55268 interfaces%s
+D i-c.ads		20200228061809 c624fa43 interfaces.c%s
+D i-cpoint.ads		20200228061809 ee8a93ec interfaces.c.pointers%s
+D system.ads		20200228061809 085b6ffb system%s
+D s-exctab.ads		20200228061809 54135002 system.exception_table%s
+D s-parame.ads		20200228061809 4752c4cb system.parameters%s
+D s-stalib.ads		20200228061809 6b7a13f2 system.standard_library%s
+D s-unstyp.ads		20200319060539 5ecf7212 system.unsigned_types%s
+G a e
+X 3 cube_data.ads
+4K9*Cube_Data 97l5 97e14
+10a5*Vertex_Data{5|81A9[7|103]}
+54a5*Colour_Data{5|81A9[7|103]}
+X 4 gl.ads
+6K9*GL 3|2r6 2r20 4|46e7
+X 5 gl-algebra.ads
+10+9 Element_Type
+12V19 "+"{10+9} 6|7i19 8|7i19
+13V19 "-"{10+9} 6|8i19 8|8i19
+14V19 "-"{10+9} 6|9i19 8|9i19
+15V19 "*"{10+9} 6|10i19 8|10i19
+16V19 "/"{10+9} 8|11i19
+33A9*Vector3<8|15A9[27[7|103]]>(8|6F9[27[7|103]])<4|25E9>
+81A9*Vector3_Array(33A9[7|103])<7|19I9> 3|10r27[7|103] 54r27[7|103]
+X 7 gl-types.ads
+8K12*Types 3|2w9 2r23 7|178e13
+31F9*Single<10|66F9>
+103K12*Singles[5|18] 3|10r19 54r19
+X 8 gl-vectors.ads
+15A9*Vector(7|31F9)<4|25E9>
+X 10 i-c.ads
+66F9*C_float<float>
+

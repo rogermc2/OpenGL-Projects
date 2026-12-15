@@ -1,0 +1,582 @@
+V "GNAT Lib v2020"
+A -gnatA
+A -gnat12
+A -gnatwa
+A -gnatwl
+A -gnatwe
+A -fstack-check=specific
+A -gnaty3
+A -gnatya
+A -gnatyb
+A -gnatyc
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyi
+A -gnatyk
+A -gnatyl
+A -gnatym
+A -gnatyN
+A -gnatyp
+A -gnatyr
+A -gnatyt
+A -mtune=core2
+A -mmacosx-version-min=10.15.0
+A -fPIC
+P SS ZX
+
+RN
+RV NO_DIRECT_BOOLEAN_OPERATORS
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTION_PROPAGATION
+RV NO_EXCEPTIONS
+RV NO_FLOATING_POINT
+RV NO_IO
+RV NO_NESTED_FINALIZATION
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_DEFAULT_INITIALIZATION
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U main_loop%b		main_loop.adb		3b88ca91 NE OO SU
+W ada%s			ada.ads			ada.ali
+W ada.exceptions%s	a-except.adb		a-except.ali
+Z ada.tags%s		a-tags.adb		a-tags.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+W gl%s			gl.adb			gl.ali
+W gl.objects%s		gl-objects.adb		gl-objects.ali
+W gl.objects.programs%s	gl-objects-programs.adb	gl-objects-programs.ali
+W gl.objects.shaders%s	gl-objects-shaders.adb	gl-objects-shaders.ali
+W gl.types%s		gl-types.ads		gl-types.ali
+W gl.types.colors%s	gl-types-colors.ads	gl-types-colors.ali
+W gl.uniforms%s		gl-uniforms.adb		gl-uniforms.ali
+W gl.window%s		gl-window.adb		gl-window.ali
+W glfw%s		glfw.adb		glfw.ali
+W glfw.input%s		glfw-input.adb		glfw-input.ali
+W glfw.input.keys%s	glfw-input-keys.ads	glfw-input-keys.ali
+W glfw.input.mouse%s	glfw-input-mouse.ads	glfw-input-mouse.ali
+W glfw.windows%s	glfw-windows.adb	glfw-windows.ali
+W glfw.windows.context%s  glfw-windows-context.adb  glfw-windows-context.ali
+W input_manager%s	input_manager.adb	input_manager.ali
+Z interfaces%s		interfac.ads		interfac.ali
+W maths%s		maths.adb		maths.ali
+W player_manager%s	player_manager.adb	player_manager.ali
+W program_loader%s	program_loader.adb	program_loader.ali
+W sprite_manager%s	sprite_manager.adb	sprite_manager.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.standard_library%s  s-stalib.adb	s-stalib.ali
+W utilities%s		utilities.adb		utilities.ali
+
+U main_loop%s		main_loop.ads		793e6bfc EE NE OO SU
+W input_callback%s	input_callback.adb	input_callback.ali
+
+D ada.ads		20200228061809 76789da1 ada%s
+D a-charac.ads		20200228061809 2d3ec45b ada.characters%s
+D a-chlat1.ads		20200228061809 66457d31 ada.characters.latin_1%s
+D a-contai.ads		20200228061809 61e5e089 ada.containers%s
+D a-conhel.ads		20200228061809 20298884 ada.containers.helpers%s
+D a-convec.ads		20200228061809 7e2b0fdf ada.containers.vectors%s
+D a-except.ads		20200228061809 a7106115 ada.exceptions%s
+D a-finali.ads		20200228061809 bf4f806b ada.finalization%s
+D a-ioexce.ads		20200228061809 e4a01f64 ada.io_exceptions%s
+D a-iteint.ads		20200228061809 7c7305e9 ada.iterator_interfaces%s
+D a-numeri.ads		20200228061809 bb51c45a ada.numerics%s
+D a-ngelfu.ads		20200228061809 55716239 ada.numerics.generic_elementary_functions%s
+D a-stream.ads		20200228061809 119b8fb3 ada.streams%s
+D a-string.ads		20200228061809 90ac6797 ada.strings%s
+D a-strmap.ads		20200228061809 e8bb714a ada.strings.maps%s
+D a-strunb.ads		20200304060543 1656705b ada.strings.unbounded%s
+D a-tags.ads		20200228061809 edddc8f0 ada.tags%s
+D a-textio.ads		20200228061809 aef4d56d ada.text_io%s
+D a-unccon.ads		20200228061809 0e9b276f ada.unchecked_conversion%s
+D gl.ads		20200619120920 b5cd5543 gl%s
+D gl-algebra.ads	20200619120920 41bc17e5 gl.algebra%s
+D gl-attributes.ads	20200619120920 2608f8cc gl.attributes%s
+D gl-buffers.ads	20200619120920 32f14426 gl.buffers%s
+D gl-culling.ads	20200619120920 1388c76d gl.culling%s
+D gl-low_level.ads	20200619120920 3e559055 gl.low_level%s
+D gl-low_level-enums.ads  20200620022306 04ba208e gl.low_level.enums%s
+D gl-matrices.ads	20200619120920 7eb1e31d gl.matrices%s
+D gl-objects.ads	20200619120920 0f493599 gl.objects%s
+D gl-objects-buffers.ads  20200620022306 45102380 gl.objects.buffers%s
+D gl-objects-lists.ads	20200619120920 96b9f2bc gl.objects.lists%s
+D gl-objects-programs.ads  20200620022306 793f7946 gl.objects.programs%s
+D gl-objects-shaders.ads  20200620022306 9f6d1d96 gl.objects.shaders%s
+D gl-objects-shaders-lists.ads  20200619120920 eb291c74 gl.objects.shaders.lists%s
+D gl-objects-textures.ads  20201213001224 7d05900d gl.objects.textures%s
+D gl-pixels.ads		20200619120920 0629bde8 gl.pixels%s
+D gl-types.ads		20200619120920 6bd15da3 gl.types%s
+D gl-types-colors.ads	20200619120920 323d62ec gl.types.colors%s
+D gl-uniforms.ads	20200619120920 463cde62 gl.uniforms%s
+D gl-vectors.ads	20200619120920 236bf575 gl.vectors%s
+D gl-window.ads		20200619120920 2ca3a990 gl.window%s
+D glfw.ads		20200619120920 ada68d8e glfw%s
+D glfw-input.ads	20200619120920 cc20d32a glfw.input%s
+D glfw-input-keys.ads	20200619120920 b0d52173 glfw.input.keys%s
+D glfw-input-mouse.ads	20200619120920 725dacf3 glfw.input.mouse%s
+D glfw-monitors.ads	20200619120920 8a5ba4bb glfw.monitors%s
+D glfw-windows.ads	20200619120920 12766f7a glfw.windows%s
+D glfw-windows-context.ads  20200619120920 34036718 glfw.windows.context%s
+D input_callback.ads	20210514071950 ebe2c192 input_callback%s
+D input_manager.ads	20210516212443 bd8ae3bf input_manager%s
+D interfac.ads		20200228061809 5ab55268 interfaces%s
+D i-c.ads		20200228061809 c624fa43 interfaces.c%s
+D i-cpoint.ads		20200228061809 ee8a93ec interfaces.c.pointers%s
+D i-cstrea.ads		20200228061809 e53d8b8e interfaces.c_streams%s
+D main_loop.ads		20210516212443 92dcaa6e main_loop%s
+D main_loop.adb		20210518022621 56a4ff54 main_loop%b
+D maths.ads		20210511223655 8f4547d2 maths%s
+D player_manager.ads	20210518020849 8bfa23d6 player_manager%s
+D program_loader.ads	20190318064434 9455f6fb program_loader%s
+D sprite_manager.ads	20210516212443 50b6c941 sprite_manager%s
+D system.ads		20200228061809 085b6ffb system%s
+D s-atacco.ads		20200228061809 4c36d12f system.address_to_access_conversions%s
+D s-atocou.ads		20200228061809 b45c2d8d system.atomic_counters%s
+D s-crtl.ads		20200228061809 0ebbdb71 system.crtl%s
+D s-exctab.ads		20200228061809 54135002 system.exception_table%s
+D s-ficobl.ads		20200228061809 078245e4 system.file_control_block%s
+D s-finmas.ads		20200228061809 7811a767 system.finalization_masters%s
+D s-finroo.ads		20200228061809 4ff27390 system.finalization_root%s
+D s-memory.ads		20200228061809 597d6634 system.memory%s
+D s-multip.ads		20200228061809 38ac9f73 system.multiprocessors%s
+D s-oscons.ads		20200430101511 49f7716a system.os_constants%s
+D s-osinte.ads		20200228061809 01b3ad47 system.os_interface%s
+D s-parame.ads		20200228061809 4752c4cb system.parameters%s
+D s-pooglo.ads		20200228061809 ede33ef8 system.pool_global%s
+D s-secsta.ads		20200327060539 9b3ab94b system.secondary_stack%s
+D s-soflin.ads		20200228061809 a7318a92 system.soft_links%s
+D s-stache.ads		20200228061809 a37c21ec system.stack_checking%s
+D s-stausa.ads		20200228061809 017a0a05 system.stack_usage%s
+D s-stalib.ads		20200228061809 6b7a13f2 system.standard_library%s
+D s-stalib.adb		20200228061809 f2fe2716 system.standard_library%b
+D s-stoele.ads		20200228061809 2dc34a04 system.storage_elements%s
+D s-stopoo.ads		20200313060446 e9fa2dd8 system.storage_pools%s
+D s-stposu.ads		20200317060514 e251976f system.storage_pools.subpools%s
+D s-stratt.ads		20200424050625 9a2744e9 system.stream_attributes%s
+D s-tasinf.ads		20200228061809 801abd01 system.task_info%s
+D s-taspri.ads		20200228061809 f40ac08d system.task_primitives%s
+D s-taskin.ads		20200228061809 88fba9ad system.tasking%s
+D s-traent.ads		20200228061809 005bf670 system.traceback_entries%s
+D s-unstyp.ads		20200319060539 5ecf7212 system.unsigned_types%s
+D s-wchcon.ads		20200228061809 1b7d22d2 system.wch_con%s
+D textures_manager.ads	20210516212443 3be01e0b textures_manager%s
+D utilities.ads		20210513040822 d1cf67fe utilities%s
+G a e
+G c Z s b [main_loop standard 4 11 none]
+G r s program [main_loop standard 4 11 none] [programIP gl__objects__programs 140 9 none]
+G r s sprite [main_loop standard 4 11 none] [spriteIP sprite_manager 71 9 none]
+G r l sprite [main_loop standard 4 11 none] [spriteDI sprite_manager 71 9 none]
+G r k sprite [main_loop standard 4 11 none] [spriteDF sprite_manager 71 9 none]
+G r c none [main_loop standard 4 11 none] [set_cursor_mode glfw__windows 59 14 none]
+G r c none [main_loop standard 4 11 none] [get_size glfw__windows 72 14 none]
+G r c none [main_loop standard 4 11 none] [set_cursor_pos glfw__windows 64 14 none]
+G r c none [main_loop standard 4 11 none] [clear_background_colour utilities 21 14 none]
+G r c none [main_loop standard 4 11 none] [clear_all_keys input_callback 25 14 none]
+G r c none [main_loop standard 4 11 none] [get_framebuffer_size glfw__windows 77 14 none]
+G r c none [main_loop standard 4 11 none] [set_viewport gl__window 9 14 none]
+G r c none [main_loop standard 4 11 none] [set_frame_size sprite_manager 57 14 none]
+G r c none [main_loop standard 4 11 none] [set_number_of_frames sprite_manager 58 14 none]
+G r c none [main_loop standard 4 11 none] [add_texture sprite_manager 28 14 none]
+G r c none [main_loop standard 4 11 none] [init_players player_manager 15 14 none]
+G r c none [main_loop standard 4 11 none] [set_visible sprite_manager 66 14 none]
+G r c none [main_loop standard 4 11 none] [set_active sprite_manager 52 14 none]
+G r c none [main_loop standard 4 11 none] [init_buttons input_manager 14 15 none]
+G r c none [main_loop standard 4 11 none] [set_collision player_manager 20 14 none]
+G r c none [main_loop standard 4 11 none] [set_value sprite_manager 64 14 none]
+G r c none [main_loop standard 4 11 none] [set_collidable sprite_manager 55 14 none]
+G r c none [main_loop standard 4 11 none] [get_size sprite_manager 40 13 none]
+G r c none [main_loop standard 4 11 none] [set_centre sprite_manager 53 14 none]
+G r c none [main_loop standard 4 11 none] [set_radius sprite_manager 61 14 none]
+G r c none [main_loop standard 4 11 none] [set_collidable player_manager 19 14 none]
+G r c none [main_loop standard 4 11 none] [src program_loader 13 14 none]
+G r j shader_source [main_loop standard 4 11 none] [shader_sourceDA program_loader 22 10 none]
+G r c none [main_loop standard 4 11 none] [program_from program_loader 19 14 none]
+G r e gl_object [main_loop standard 4 11 none] [finalize gl__objects 78 25 none]
+G r k shader_sources [main_loop standard 4 11 none] [shader_sourcesDF program_loader 9 10 none]
+G r k shader_source [main_loop standard 4 11 none] [shader_sourceDF program_loader 22 10 none]
+G r c none [main_loop standard 4 11 none] [use_program gl__objects__programs 116 14 none]
+G r c none [main_loop standard 4 11 none] [uniform_location gl__objects__programs 118 13 none]
+G r c none [main_loop standard 4 11 none] [init sprite_manager 43 14 none]
+G r c none [main_loop standard 4 11 none] [disable_callback glfw__windows 95 14 none]
+G r c none [main_loop standard 4 11 none] [enable_callback glfw__windows 92 14 none]
+G r c none [main_loop standard 4 11 none] [time glfw 27 13 none]
+G r c none [main_loop standard 4 11 none] [clear_colour utilities 25 14 none]
+G r c none [main_loop standard 4 11 none] [init_orthographic_transform maths 54 14 none]
+G r c none [main_loop standard 4 11 none] [set_single gl__uniforms 26 14 none]
+G r c none [main_loop standard 4 11 none] [set_int gl__uniforms 32 14 none]
+G r c none [main_loop standard 4 11 none] [render sprite_manager 51 14 none]
+G r c none [main_loop standard 4 11 none] [render_players player_manager 17 14 none]
+G r c none [main_loop standard 4 11 none] [render_button input_manager 15 15 none]
+G r c none [main_loop standard 4 11 none] [update_command input_manager 21 15 none]
+G r c none [main_loop standard 4 11 none] [get_current_player player_manager 9 13 none]
+G r c none [main_loop standard 4 11 none] [get_current_command input_manager 10 14 none]
+G r c none [main_loop standard 4 11 none] [is_clicked input_manager 12 14 none]
+G r c none [main_loop standard 4 11 none] [set_clicked input_manager 17 15 none]
+G r c none [main_loop standard 4 11 none] [set_visible input_manager 19 15 none]
+G r c none [main_loop standard 4 11 none] [set_active input_manager 16 15 none]
+G r c none [main_loop standard 4 11 none] [set_active player_manager 18 14 none]
+G r c none [main_loop standard 4 11 none] [set_visible player_manager 25 14 none]
+G r c none [main_loop standard 4 11 none] [get_position player_manager 13 13 none]
+G r c none [main_loop standard 4 11 none] [set_position player_manager 23 14 none]
+G r c none [main_loop standard 4 11 none] [set_current_player player_manager 22 14 none]
+G r c none [main_loop standard 4 11 none] [set_velocity player_manager 26 14 none]
+G r c none [main_loop standard 4 11 none] [set_velocity sprite_manager 65 14 none]
+G r c none [main_loop standard 4 11 none] [jump player_manager 16 14 none]
+G r c none [main_loop standard 4 11 none] [set_command_invalid input_manager 18 15 none]
+G r c none [main_loop standard 4 11 none] [get_collision_rectangle player_manager 10 13 none]
+G r c none [main_loop standard 4 11 none] [get_position sprite_manager 38 13 none]
+G r c none [main_loop standard 4 11 none] [get_width sprite_manager 42 13 none]
+G r c none [main_loop standard 4 11 none] [set_position sprite_manager 59 14 none]
+G r c none [main_loop standard 4 11 none] [get_cursor_pos glfw__windows 62 14 none]
+G r c none [main_loop standard 4 11 none] [update sprite_manager 67 14 none]
+G r c none [main_loop standard 4 11 none] [update player_manager 27 14 none]
+G r c none [main_loop standard 4 11 none] [update input_manager 20 15 none]
+G r c none [main_loop standard 4 11 none] [is_visible sprite_manager 49 13 none]
+G r c none [main_loop standard 4 11 none] [random_float maths 74 13 none]
+G r c none [main_loop standard 4 11 none] [get_size player_manager 14 13 none]
+G r c none [main_loop standard 4 11 none] [get_player player_manager 12 13 none]
+G r j sprite [main_loop standard 4 11 none] [spriteDA sprite_manager 71 9 none]
+G r c none [main_loop standard 4 11 none] [intersect_circle sprite_manager 44 13 none]
+G r c none [main_loop standard 4 11 none] [get_value sprite_manager 41 13 none]
+G r c none [main_loop standard 4 11 none] [intersect_rectangle sprite_manager 45 13 none]
+G r c none [main_loop standard 4 11 none] [swap_buffers glfw__windows__context 17 14 none]
+G r c none [main_loop standard 4 11 none] [poll_events glfw__input 9 14 none]
+G r c none [main_loop standard 4 11 none] [key_state glfw__windows 46 13 none]
+G r c none [main_loop standard 4 11 none] [should_close glfw__windows 84 13 none]
+X 1 ada.ads
+16K9*Ada 20e8 55|2r6 2r26 3r6 3r23
+X 6 a-convec.ads
+88R9*Vector<8|43R9>
+X 7 a-except.ads
+48K13*Exceptions 335e19 55|2w10 2r30
+98V13*Exception_Information{string} 55|222s23 440s23 495s19
+X 10 a-iteint.ads
+24h9 Forward_Iterator
+32h9 Reversible_Iterator<24R9[6|111]>
+X 18 a-textio.ads
+57K13*Text_IO 727e16 55|3w10 3r27
+508U14*Put_Line 55|221s13 222s13 439s13 440s13 494s9 495s9
+X 20 gl.ads
+6K9*GL 46e7 55|10r6 11r6 12r6 13r6 14r6 29r39 31r39 36r30 37r30 38r30 39r30
+. 167r13 181r9 301r9 302r9 302r48 303r9 316r13 317r13 327r9 334r9 406r13
+. 407r13 425r9 428r11 430r11 432r11
+X 21 gl-algebra.ads
+10+9 Element_Type
+12V19 "+"{10+9} 27|7i19 39|7i19
+13V19 "-"{10+9} 27|8i19 39|8i19
+14V19 "-"{10+9} 27|9i19 39|9i19
+15V19 "*"{10+9} 27|10i19 39|10i19
+16V19 "/"{10+9} 39|11i19
+65A9*Matrix4<27|20A9[59[36|103]]>(27|6F9[59[36|103]])<20|25E9><20|25E9> 55|322r37[36|103]
+71a4*Identity4{65A9[36|103]} 55|302r65[36|103] 322r56[36|103]
+X 27 gl-matrices.ads
+20A9*Matrix(36|31F9)<20|25E9><20|25E9>
+X 28 gl-objects.ads
+10K12*Objects 85e15 55|10r9 11r9 36r33 301r12 316r16 406r16 425r12 428r14
+. 430r14 432r14
+X 31 gl-objects-programs.ads
+11K20*Programs 183e24 55|10w17 36r41 301r20 316r24 425r20 428r22 430r22 432r22
+21R9*Program<28|17R9> 140e50 55|36r50
+116U14*Use_Program 55|301s29 333s9 425s29
+118V13*Uniform_Location{38|9I9} 55|428s31 430s31 432s31
+X 32 gl-objects-shaders.ads
+6K20*Shaders 45e23 55|11w17 406r24
+9n25*Fragment_Shader{9E9} 55|424r64
+9n42*Vertex_Shader{9E9} 55|423r64
+X 36 gl-types.ads
+8K12*Types 178e13 55|12r9 29r42 31r42 167r16 302r51 317r16 407r16
+19I9*Int<51|35I9>
+22I12*Size{19I9} 55|31r48 171r27 172r27 179r21 180r22 320r29 321r29 325r21
+. 326r22
+31F9*Single<51|66F9> 55|330r12 330r42 415r63 416r63
+103K12*Singles[21|18] 55|302r57 322r29 322r48
+X 37 gl-types-colors.ads
+6K18*Colors 27e20 55|12w15 29r48
+12F12*Component{36|31F9}
+14A9*Color(12F12)<9E9> 55|29r55
+X 38 gl-uniforms.ads
+6K12*Uniforms 74e16 55|13w9 37r33 38r33 39r33 302r12 303r12 334r12
+9I9*Uniform<36|19I9> 55|37r42 38r42 39r42
+26U14*Set_Single 55|302s21 334s21
+32U14*Set_Int 55|303s21
+X 40 gl-window.ads
+6K12*Window 15e14 55|14w9 181r12 327r12
+9U14*Set_Viewport 55|181s19 327s19
+X 41 glfw.ads
+6K9*Glfw 43e9 55|5r6 6r6 7r6 8r6 57r27 58r27 81r25 82r25 149r13 169r27 170r27
+. 318r29 319r29 343r25 344r25 375r25 376r25 408r13 409r30 410r30 447r49 449r24
+. 450r24 476r9 482r9 483r9 485r35 485r61
+8F12*Seconds{51|67F9}
+10I12*Size{51|35I9} 55|57r32 58r32 81r30 82r30 169r32 170r32 318r34 319r34
+. 343r30 344r30 375r30 376r30 409r35 410r35
+27V13*Time{8F12} 55|447s54
+X 42 glfw-input.ads
+4K14*Input 23e15 55|5r11 6r11 408r18 449r29 450r29 476r14 483r14 485r40 485r66
+5n36*Pressed{5E9} 55|485r72
+9U14*Poll_Events 55|483s20
+X 43 glfw-input-keys.ads
+4K20*Keys 278e20 55|5w17 485r46
+58n17*Escape{7E9} 55|485r51
+X 44 glfw-input-mouse.ads
+4K20*Mouse 30e21 55|6w17 413r33 415r39 416r39 449r35 450r35
+10n25*Normal{10E9} 55|413r39
+16F12*Coordinate{51|67F9} 55|415r45 416r45 449r41 450r41
+X 46 glfw-windows.ads
+12K14*Windows 136e17 55|7w11 8r11 149r18 482r14
+19K12*Callbacks 25e17 55|149r26
+23n39*Mouse_Button{22E12} 55|154r37 159r38
+23n53*Mouse_Position{22E12} 55|152r37 157r38
+24n21*Mouse_Scroll{22E12} 55|155r37 160r38
+24n35*Mouse_Enter{22E12} 55|153r37 158r38
+46V13*Key_State{42|5E9} 55|485s24
+59U14*Set_Cursor_Mode 55|413s16
+62U14*Get_Cursor_Pos 55|460s23
+64U14*Set_Cursor_Pos 55|415s23
+72U14*Get_Size 55|414s23
+77U14*Get_Framebuffer_Size 55|61s16 86s16 178s16 324s16 353s24 385s24
+84V13*Should_Close{boolean} 55|486s48
+92U14*Enable_Callback 55|152s20 153s20 154s20 155s20
+95U14*Disable_Callback 55|157s20 158s20 159s20 160s20
+X 47 glfw-windows-context.ads
+4K22*Context 58e25 55|8w19 482r22
+17U14*Swap_Buffers 55|482s30
+X 48 input_callback.ads
+9K9*Input_Callback 46e19 54|2w6 4r43 55|26r43 48r49 53r24 75r24 147r24 166r45
+. 297r47 315r48 339r44 371r45 404r43 419r9 446r39
+13R9*Callback_Window<46|14R9> 13e68 54|4r58 55|26r58 48r64 53r39 75r39 147r39
+. 166r60 297r62 315r63 339r59 371r60 404r58 446r54
+25U14*Clear_All_Keys 55|419s24
+X 49 input_manager.ads
+4K9*Input_Manager 23e18 55|20w6 192r9 229r13 307r9 307r38 308r9 308r38 455r9
+. 464r13 464r35 465r13 465r35
+6n27*Pause_Button{6E10} 55|246r28 247r30 248r30 249r29 259r30 260r29 307r52
+. 464r49
+6n41*Resume_Button{6E10} 55|251r30 252r29 254r31 255r30 256r30 257r29 308r52
+. 465r49
+7E10*Command 8e64 55|234r31
+7n22*Command_Left{7E10} 55|263r14
+7n36*Command_Right{7E10} 55|274r14
+7n51*Command_Stop{7E10} 55|285r14
+7n65*Command_Up{7E10} 55|288r14
+8n22*Command_Down{7E10} 55|289r14
+8n36*Command_UI{7E10} 55|237r25 245r14
+8n48*Command_Invalid{7E10} 55|290r14
+10V14*Get_Current_Command{7E10} 55|234s42
+12V14*Is_Clicked{boolean} 55|246s16 254s19
+14U15*Init_Buttons 55|192s23
+15U15*Render_Button 55|307s23 308s23
+16U15*Set_Active 55|249s17 252s17 257s17 260s17
+17U15*Set_Clicked 55|247s17 255s17
+18U15*Set_Command_Invalid 55|292s9
+19U15*Set_Visible 55|248s17 251s17 256s17 259s17
+20U15*Update 55|464s27 465s27
+21U15*Update_Command 55|455s23
+X 51 i-c.ads
+35I9*int<integer>
+66F9*C_float<float>
+67F9*double<long_float>
+X 54 main_loop.ads
+4U11*Main_Loop 4=22 55|26b11 497l5 497t14
+4r22 Main_Window{48|13R9} 55|26b22 479m17 481m17 482m44 482r44 485r12 486r36
+X 55 main_loop.adb
+27E10 Game_Status 27e52 43r30
+27n26 Game_Running{27E10} 43r45 261r31 461r25
+27n40 Game_Paused{27E10} 236r25 253r31
+29a5 Back{37|14A9} 418r44
+31i5 Border_Width{36|22I12} 179r47 180r49 181r33 181r47 325r47 326r49 327r33
+. 327r47
+32f5 UI_Threshold{float} 240r23
+33f5 Enemy_Spawn_Threshold{float} 352r36
+34f5 Pickup_Spawn_Threshold{float} 384r37
+35f5 Last_Time{float} 448r57 452m9
+36r5 Game_Program{31|21R9} 301r42 333r22 422m9 425r42 428r49 430r49 432r49
+37i5 Model_Uniform{38|9I9} 302r33 427m9
+38i5 Projection_Uniform{38|9I9} 334r33 429m9
+39i5 Texture_Uniform{38|9I9} 303r30 431m9
+40r5 Background{59|9R9} 55r59 62r62 65m27 65r27 67m27 67r27 183m25 183r25
+. 184m31 184r31 185m22 185r22 189m22 189r22 190m21 190r21 273m27 273r27 284m27
+. 284r27 286m27 286r27 305r32 462m36 462r36
+41r5 Enemy{59|9R9} 134r41 135m25 135r25 136m26 136r26 138r71 203m25 203r25
+. 204m31 204r31 205m20 205r20 206m25 206r25 207m22 207r22 310r32 350r28 354r44
+. 362m31 362r31 363m30 363r30 364m29 364r29 468m36 468r36
+42r5 Pickup{59|9R9} 126r38 127m25 127r25 128m26 128r26 130r71 198m25 198r25
+. 199m31 199r31 200m20 200r20 201m22 201r22 209r37 210r44 212m21 212r21 213r35
+. 214m21 214r21 217m25 217r25 309r32 382r28 386r44 394m31 394r31 395m30 395r30
+. 396m29 396r29 466m36 466r36
+43e5 Game_State{27E10} 236r12 253m17 261m17 461r12
+44f5 UI_Timer{float} 239m9 239r21 240r12 241m13
+45f5 Enemy_Spawn_Timer{float} 139m13 351m13 351r34 352r16
+46f5 Pickup_Spawn_Timer{float} 131m13 383m13 383r35 384r16 397m17
+48U15 Resize_GL_Scene 48=33 300s9 315b15 335l9 335t24
+48r33 Screen{48|13R9} 315b32 324r9
+52U15 Check_Background 52b15 53=8 70l9 70t25 458s9
+53r8 Window{48|13R9} 61r9
+55r9 Position{59|11R9} 64r12 65r44 66r15 67r56
+56f9 Right_Threshold{float} 62m9 66r28 67r39
+57i9 Screen_Width{41|10I12} 61m38 62r35
+58i9 Screen_Height{41|10I12} 61m52
+74U15 Check_Boundaries 74b15 75=8 76>8 115l9 115t25 457s9
+75r8 Window{48|13R9} 86r9
+76e8 Player{57|6E9} 79r72 80r57 87r13 87r36 92r27 93r27 95r12 95r36 100r27
+. 101r27 106r27 107r27 112r27 113r27
+79r9 Check{59|16R9} 88r11 89r23 96r11 97r46 102r15 103r23 108r15 109r23
+80r9 Position{59|11R9} 90r29 91r29 98r29 99r29 104r29 105r29 110r29 111r29
+81i9 Screen_Width{41|10I12} 86m38 96r33 97r30
+82i9 Screen_Height{41|10I12} 86m52 108r34
+83f9 Offset{float} 89m13 90r42 97m13 98r42 103m13 105r42 109m13 111r42
+84r9 Pos_Offset{59|11R9} 90m13 91m13 92r35 98m13 99m13 100r35 104m13 105m13
+. 106r35 110m13 111m13 112r35
+119U15 Check_Collisions 119b15 142l9 142t25 470s13
+122e9 Index{57|6E9} 123r41
+123r9 Player{59|9R9} 126r30 129m24 129r24 130r35 134r33 137m24 137r24 138r35
+146U15 Enable_Mouse_Callbacks 146b15 147=8 148>8 162l9 162t31 435s9
+147r8 Window{48|13R9} 152r13 153r13 154r13 155r13 157r13 158r13 159r13 160r13
+148b8 Enable{boolean} 151r12
+166U15 Load_Sprites 166b15 166=29 224l9 224t21 420s9
+166r29 Screen{48|13R9} 178r9
+169i9 Screen_Width{41|10I12} 178m38 179r27
+170i9 Screen_Height{41|10I12} 178m52 180r28
+171i9 VP_Width{36|22I12} 179m9 181r61
+172i9 VP_Height{36|22I12} 180m9 181r71
+173r9 Centre{59|11R9} 209m9 211m9 212r29
+174f9 Radius{float} 213m9 214r29
+175f9 Offset_Y{float} 210m9 211r21
+176r9 Collision{59|16R9} 193m9 194m9 195r66 196r67
+220r14 anError{7|57R9} 222r46
+228U15 Process_Input 228b15 228>30 293l9 293t22 456s9
+228f30 Delta_Time{float} 239r32
+232f9 Velocity{float} 272r40 273r39 283r40 284r40
+233e9 Player{57|6E9} 264r16 275r16 287r27 288r34 289r36
+234e9 aCommand{49|7E10} 237m13 244r14
+297U15 Render_Sprites 297b15 297=31 311l9 311t23 454s9
+297r31 Screen{48|13R9} 300m26
+318i9 Screen_Width{41|10I12} 324m38 325r27
+319i9 Screen_Height{41|10I12} 324m52 326r28
+320i9 VP_Width{36|22I12} 325m9 327r61 330r50
+321i9 VP_Height{36|22I12} 326m9 327r71 330r20
+322a9 Projection_Matrix{21|65A9[36|103]} 331m12 334r53
+339U15 Spawn_Enemy 339b15 339=28 340>29 367l9 367t20 469s13
+339r28 Screen{48|13R9} 353r17
+340f29 Delta_Time{float} 351r54
+343i9 Screen_Width{41|10I12} 353m46 356r27
+344i9 Screen_Height{41|10I12} 353m60 359r26
+345r9 Spawn_Margins{59|23R9} 354m17 356r49 359r43 361r51
+346r9 Player_Size{59|23R9} 357m17 361r24
+347f9 Spawn_X{float} 355m17 362r38
+348f9 Spawn_Y{float} 358m17 362r47
+371U15 Spawn_Pickup 371b15 371=29 372>29 400l9 400t21 467s13
+371r29 Screen{48|13R9} 385r17
+372f29 Delta_Time{float} 383r56
+375i9 Screen_Width{41|10I12} 385m46 388r27
+376i9 Screen_Height{41|10I12} 385m60 391r26
+377r9 Spawn_Margins{59|23R9} 386m17 388r49 391r43 393r51
+378r9 Player_Size{59|23R9} 389m17 393r24
+379f9 Spawn_X{float} 387m17 394r39
+380f9 Spawn_Y{float} 390m17 394r48
+404U15 Start_Game 404b15 404=27 442l9 442t19 479s5
+404r27 Screen{48|13R9} 413r9 414m9 414r9 415m9 415r9 420m23 435m33
+409i9 Window_Width{41|10I12} 414m33 415r71
+410i9 Window_Height{41|10I12} 414m47 416r71
+438r14 anError{7|57R9} 440r46
+446U15 Update 446b15 446=23 472l9 472t15 481s9
+446r23 Window{48|13R9} 454m25 455m39 457m27 458m27 460m9 460r9 467m27 469m26
+447f9 Current_Time{float} 448r42 452r22
+448f9 Delta_Time{float} 456r24 462r48 463r36 464r63 465r64 466r44 467r35
+. 468r43 469r34
+449f9 X_Position{44|16F12} 460m39
+450f9 Y_Position{44|16F12} 460m51
+477b5 Running{boolean} 480r11 484m9 484r20 486m9 486r20
+493r10 anError{7|57R9} 495r42
+X 56 maths.ads
+8K9*Maths 55|16w6 329r9 355r40 360r34 387r40 392r34 56|95e10
+54U14*Init_Orthographic_Transform 55|329s15
+74V13*Random_Float{36|31F9} 55|355s46 360s40 387s46 392s40
+X 57 player_manager.ads
+4K9*Player_Manager 55|21w6 76r18 78r13 121r13 187r9 195r9 195r39 196r9 196r39
+. 215r9 215r40 216r9 216r40 230r13 306r9 342r13 374r13 457r35 463r13 57|29e19
+6E9*Player_Index 55|76r33 122r28 233r40 57|7e62
+6n26*Robot_Left{6E9} 55|87r22 195r54 215r55 267r31 269r33 270r25 271r26 272r27
+. 275r25 276r29 277r30 278r58
+6n38*Robot_Right{6E9} 55|95r21 196r54 216r55 264r25 265r29 266r30 267r57
+. 278r31 280r33 281r25 282r26 283r27
+7n26*Robot_Left_Strip{6E9} 55|87r45
+7n44*Robot_Right_Strip{6E9} 55|95r45
+9V13*Get_Current_Player{6E9} 55|122s44 233s56 357s42 389s42 457s50
+10V13*Get_Collision_Rectangle{59|16R9} 55|79s47
+12V13*Get_Player{59|9R9} 55|123s29
+13V13*Get_Position{59|11R9} 55|80s43 267s43 278s44
+14V13*Get_Size{59|23R9} 55|357s32 389s32
+15U14*Init_Players 55|187s24
+16U14*Jump 55|288s28 289s30
+17U14*Render_Players 55|306s24
+18U14*Set_Active 55|265s17 270s13 276s17 281s13
+19U14*Set_Collidable 55|215s24 216s24
+20U14*Set_Collision 55|195s24 196s24
+22U14*Set_Current_Player 55|269s13 280s13
+23U14*Set_Position 55|92s13 100s13 106s13 112s13 267s17 278s17
+25U14*Set_Visible 55|266s17 271s13 277s17 282s13
+26U14*Set_Velocity 55|93s13 101s13 107s13 113s13 272s13 283s13 287s13
+27U14*Update 55|463s28
+X 58 program_loader.ads
+6K9*Program_Loader 55|17w6 405r13 490r10 58|26e19
+11X5*Shader_Loading_Error 55|490r25
+13V14*Src{7R10} 55|423s13 424s12
+19V14*Program_From{31|21R9} 55|422s25
+X 59 sprite_manager.ads
+6K9*Sprite_Manager 55|22w6 40r30 41r30 42r30 54r13 77r13 120r13 130r45 138r45
+. 168r13 231r13 305r9 309r9 310r9 341r13 373r13 434r9 462r13 466r13 468r13
+. 59|95e19
+8n27*Sprite_Up{8E9} 55|288r42
+8n38*Sprite_Down{8E9} 55|289r44
+9R9*Sprite 55|40r45 41r45 42r45 123r19 59|93e14
+11R9*Point 55|55r36 80r34 84r25 173r27 59|14e14
+12f7*X{float} 55|64r21 66r24 90m24 90r38 98m24 98r38 104m24 104r38 110m24
+. 110r38 209m16
+13f7*Y{float} 55|65r53 67r65 91m24 91r38 99m24 99r38 105m24 105r38 111m24
+. 111r38 211m16
+16R9*Rectangle 55|79r34 176r27 59|21e14
+17f7*Left{float} 55|88r17 89r29 193m19
+18f7*Right{float} 55|96r17 97r52 194m19
+19f7*Top{float} 55|108r21 109r29
+20f7*Bottom{float} 55|102r21 103r29
+23R9*Object_Size 55|345r25 346r25 377r25 378r25 59|26e14
+24f7*Width{float} 55|209r45 213r43 356r63 388r63
+25f7*Height{float} 55|210r52 359r57 361r36 361r65 391r57 393r36 393r65
+28U14*Add_Texture 55|185s9 201s9 207s9
+38V13*Get_Position{11R9} 55|55s45
+40V13*Get_Size{23R9} 55|209s27 210s34 213s25 354s34 386s34
+41V13*Get_Value{integer} 55|130s24 130s60 138s24 138s60
+42V13*Get_Width{float} 55|62s51
+43U14*Init 55|434s24
+44V13*Intersect_Circle{boolean} 55|126s12
+45V13*Intersect_Rectangle{boolean} 55|134s12
+49V13*Is_Visible{boolean} 55|350s16 382s16
+51U14*Render 55|305s24 309s24 310s24
+52U14*Set_Active 55|127s13 135s13 190s9 364s17 396s17
+53U14*Set_Centre 55|212s9
+55U14*Set_Collidable 55|206s9 217s9
+57U14*Set_Frame_Size 55|183s9 198s9 203s9
+58U14*Set_Number_Of_Frames 55|184s9 199s9 204s9
+59U14*Set_Position 55|65s13 67s13 362s17 394s17
+61U14*Set_Radius 55|214s9
+64U14*Set_Value 55|129s13 137s13 200s9 205s9
+65U14*Set_Velocity 55|273s13 284s13 286s13
+66U14*Set_Visible 55|128s13 136s13 189s9 363s17 395s17
+67U14*Update 55|462s28 466s28 468s28
+X 60 system.ads
+67M9*Address
+X 68 s-memory.ads
+53V13*Alloc{60|67M9} 103i<c,__gnat_malloc>22
+68U14*Free 104i<c,__gnat_free>22
+76V13*Realloc{60|67M9} 105i<c,__gnat_realloc>22
+X 77 s-stausa.ads
+208U14*Initialize 209i<c,__gnat_stack_usage_initialize>22
+273U14*Output_Results 277i<c,__gnat_stack_usage_output_results>22
+X 79 s-stalib.adb
+93U14 Break_Start 94i<c,__gnat_break_start>22
+X 91 utilities.ads
+12K9*Utilities 55|18w6 299r9 418r9 91|93e14
+21U14*Clear_Background_Colour 55|418s19
+25U14*Clear_Colour 55|299s19
+

@@ -1,0 +1,12 @@
+20220227235131
+-c
+-x
+ada
+-gnatA
+-gnat12
+-fstack-check
+-E
+-gnato
+-gnatVD
+-gnatwal
+-gnatyNM100abcefhklprt

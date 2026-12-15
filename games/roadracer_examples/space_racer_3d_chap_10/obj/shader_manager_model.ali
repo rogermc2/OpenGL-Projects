@@ -1,0 +1,230 @@
+V "GNAT Lib v2020"
+A -gnatA
+A -gnat12
+A -gnatwa
+A -gnatwl
+A -gnatwe
+A -fstack-check=specific
+A -gnaty3
+A -gnatya
+A -gnatyb
+A -gnatyc
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyi
+A -gnatyk
+A -gnatyl
+A -gnatym
+A -gnatyN
+A -gnatyp
+A -gnatyr
+A -gnatyt
+A -mtune=core2
+A -mmacosx-version-min=10.15.0
+A -fPIC
+P SS ZX
+
+RN
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTION_PROPAGATION
+RV NO_EXCEPTIONS
+RV NO_FLOATING_POINT
+RV NO_IO
+RV NO_NESTED_FINALIZATION
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U shader_manager_model%b  shader_manager_model.adb  84fffa94 NE OO PK
+W ada%s			ada.ads			ada.ali
+W ada.exceptions%s	a-except.adb		a-except.ali
+Z ada.tags%s		a-tags.adb		a-tags.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+W gl%s			gl.adb			gl.ali
+W gl.objects%s		gl-objects.adb		gl-objects.ali
+W gl.objects.shaders%s	gl-objects-shaders.adb	gl-objects-shaders.ali
+W gl.uniforms%s		gl-uniforms.adb		gl-uniforms.ali
+W program_loader%s	program_loader.adb	program_loader.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.standard_library%s  s-stalib.adb	s-stalib.ali
+
+U shader_manager_model%s  shader_manager_model.ads  ca1287d1 EE NE OO PK
+W gl%s			gl.adb			gl.ali
+W gl.objects%s		gl-objects.adb		gl-objects.ali
+W gl.objects.programs%s	gl-objects-programs.adb	gl-objects-programs.ali
+W gl.types%s		gl-types.ads		gl-types.ali
+W gl.types.colors%s	gl-types-colors.ads	gl-types-colors.ali
+
+D ada.ads		20200228061809 76789da1 ada%s
+D a-charac.ads		20200228061809 2d3ec45b ada.characters%s
+D a-chlat1.ads		20200228061809 66457d31 ada.characters.latin_1%s
+D a-except.ads		20200228061809 a7106115 ada.exceptions%s
+D a-finali.ads		20200228061809 bf4f806b ada.finalization%s
+D a-ioexce.ads		20200228061809 e4a01f64 ada.io_exceptions%s
+D a-stream.ads		20200228061809 119b8fb3 ada.streams%s
+D a-string.ads		20200228061809 90ac6797 ada.strings%s
+D a-strmap.ads		20200228061809 e8bb714a ada.strings.maps%s
+D a-strunb.ads		20200304060543 1656705b ada.strings.unbounded%s
+D a-tags.ads		20200228061809 edddc8f0 ada.tags%s
+D a-textio.ads		20200228061809 aef4d56d ada.text_io%s
+D a-unccon.ads		20200228061809 0e9b276f ada.unchecked_conversion%s
+D gl.ads		20200619120920 b5cd5543 gl%s
+D gl-algebra.ads	20200619120920 41bc17e5 gl.algebra%s
+D gl-attributes.ads	20200619120920 2608f8cc gl.attributes%s
+D gl-buffers.ads	20200619120920 32f14426 gl.buffers%s
+D gl-culling.ads	20200619120920 1388c76d gl.culling%s
+D gl-low_level.ads	20200619120920 3e559055 gl.low_level%s
+D gl-matrices.ads	20200619120920 7eb1e31d gl.matrices%s
+D gl-objects.ads	20200619120920 0f493599 gl.objects%s
+D gl-objects-lists.ads	20200619120920 96b9f2bc gl.objects.lists%s
+D gl-objects-programs.ads  20200620022306 793f7946 gl.objects.programs%s
+D gl-objects-shaders.ads  20200620022306 9f6d1d96 gl.objects.shaders%s
+D gl-objects-shaders-lists.ads  20200619120920 eb291c74 gl.objects.shaders.lists%s
+D gl-types.ads		20200619120920 6bd15da3 gl.types%s
+D gl-types-colors.ads	20200619120920 323d62ec gl.types.colors%s
+D gl-uniforms.ads	20200619120920 463cde62 gl.uniforms%s
+D gl-vectors.ads	20200619120920 236bf575 gl.vectors%s
+D interfac.ads		20200228061809 5ab55268 interfaces%s
+D i-c.ads		20200228061809 c624fa43 interfaces.c%s
+D i-cpoint.ads		20200228061809 ee8a93ec interfaces.c.pointers%s
+D i-cstrea.ads		20200228061809 e53d8b8e interfaces.c_streams%s
+D program_loader.ads	20190318064434 9455f6fb program_loader%s
+D shader_manager_model.ads  20210601011447 eac1c1d8 shader_manager_model%s
+D shader_manager_model.adb  20210601011447 2adeba3b shader_manager_model%b
+D system.ads		20200228061809 085b6ffb system%s
+D s-atocou.ads		20200228061809 b45c2d8d system.atomic_counters%s
+D s-crtl.ads		20200228061809 0ebbdb71 system.crtl%s
+D s-exctab.ads		20200228061809 54135002 system.exception_table%s
+D s-ficobl.ads		20200228061809 078245e4 system.file_control_block%s
+D s-finmas.ads		20200228061809 7811a767 system.finalization_masters%s
+D s-finroo.ads		20200228061809 4ff27390 system.finalization_root%s
+D s-memory.ads		20200228061809 597d6634 system.memory%s
+D s-parame.ads		20200228061809 4752c4cb system.parameters%s
+D s-secsta.ads		20200327060539 9b3ab94b system.secondary_stack%s
+D s-soflin.ads		20200228061809 a7318a92 system.soft_links%s
+D s-stache.ads		20200228061809 a37c21ec system.stack_checking%s
+D s-stalib.ads		20200228061809 6b7a13f2 system.standard_library%s
+D s-stalib.adb		20200228061809 f2fe2716 system.standard_library%b
+D s-stoele.ads		20200228061809 2dc34a04 system.storage_elements%s
+D s-stopoo.ads		20200313060446 e9fa2dd8 system.storage_pools%s
+D s-stposu.ads		20200317060514 e251976f system.storage_pools.subpools%s
+D s-stratt.ads		20200424050625 9a2744e9 system.stream_attributes%s
+D s-traent.ads		20200228061809 005bf670 system.traceback_entries%s
+D s-unstyp.ads		20200319060539 5ecf7212 system.unsigned_types%s
+D s-wchcon.ads		20200228061809 1b7d22d2 system.wch_con%s
+G a e
+G c Z s b [init_shaders shader_manager_model 8 15 none]
+G c Z s b [set_colour shader_manager_model 9 15 none]
+G c Z s b [set_model_matrix shader_manager_model 10 15 none]
+G c Z s b [set_projection_matrix shader_manager_model 11 15 none]
+G c Z s b [set_view_matrix shader_manager_model 12 15 none]
+G r c none [init_shaders shader_manager_model 8 15 none] [src program_loader 13 14 none]
+G r j shader_source [init_shaders shader_manager_model 8 15 none] [shader_sourceDA program_loader 22 10 none]
+G r c none [init_shaders shader_manager_model 8 15 none] [program_from program_loader 19 14 none]
+G r e gl_object [init_shaders shader_manager_model 8 15 none] [finalize gl__objects 78 25 none]
+G r k shader_sources [init_shaders shader_manager_model 8 15 none] [shader_sourcesDF program_loader 9 10 none]
+G r k shader_source [init_shaders shader_manager_model 8 15 none] [shader_sourceDF program_loader 22 10 none]
+G r c none [init_shaders shader_manager_model 8 15 none] [use_program gl__objects__programs 116 14 none]
+G r c none [init_shaders shader_manager_model 8 15 none] [uniform_location gl__objects__programs 118 13 none]
+G r c none [init_shaders shader_manager_model 8 15 none] [set_single gl__uniforms 26 14 none]
+G r c none [set_colour shader_manager_model 9 15 none] [set_single gl__uniforms 15 14 none]
+G r c none [set_model_matrix shader_manager_model 10 15 none] [set_single gl__uniforms 26 14 none]
+G r c none [set_projection_matrix shader_manager_model 11 15 none] [set_single gl__uniforms 26 14 none]
+G r c none [set_view_matrix shader_manager_model 12 15 none] [set_single gl__uniforms 26 14 none]
+X 1 ada.ads
+16K9*Ada 20e8 36|2r6 2r26 3r6 3r23
+X 4 a-except.ads
+48K13*Exceptions 335e19 36|2w10 2r30
+98V13*Exception_Information{string} 36|44s23
+X 12 a-textio.ads
+57K13*Text_IO 727e16 36|3w10 3r27
+508U14*Put_Line 36|43s13 44s13
+X 14 gl.ads
+6K9*GL 46e7 35|2r6 3r6 4r6 8r51 9r36 10r48 11r58 12r46 36|5r6 6r6 12r27 13r27
+. 14r27 15r27 17r51 18r13 25r9 28r11 30r11 32r11 34r11 36r9 37r9 37r48 38r9
+. 38r53 39r9 39r47 50r36 51r13 52r31 55r9 60r48 62r9 67r58 69r9 74r46 76r9
+X 15 gl-algebra.ads
+10+9 Element_Type
+12V19 "+"{10+9} 20|7i19 29|7i19
+13V19 "-"{10+9} 20|8i19 29|8i19
+14V19 "-"{10+9} 20|9i19 29|9i19
+15V19 "*"{10+9} 20|10i19 29|10i19
+16V19 "/"{10+9} 29|11i19
+33A9*Vector3<29|15A9[27[26|103]]>(29|6F9[27[26|103]])<14|25E9> 36|52r48[26|103]
+65A9*Matrix4<20|20A9[59[26|103]]>(20|6F9[59[26|103]])<14|25E9><14|25E9> 35|10r65[26|103]
+. 11r75[26|103] 12r63[26|103] 36|60r65[26|103] 67r75[26|103] 74r63[26|103]
+71a4*Identity4{65A9[26|103]} 36|37r65[26|103] 38r70[26|103] 39r64[26|103]
+X 20 gl-matrices.ads
+20A9*Matrix(26|31F9)<14|25E9><14|25E9>
+X 21 gl-objects.ads
+10K12*Objects 85e15 35|2r9 8r54 36|5r9 17r54 18r16 25r12 28r14 30r14 32r14
+. 34r14 36r12
+X 23 gl-objects-programs.ads
+11K20*Programs 183e24 35|2w17 8r62 36|17r62 25r20 28r22 30r22 32r22 34r22
+. 36r20
+21R9*Program<21|17R9> 140e50 35|8r71 36|17r71
+116U14*Use_Program 36|25s29 36s29
+118V13*Uniform_Location{28|9I9} 36|28s31 30s31 32s31 34s31
+X 24 gl-objects-shaders.ads
+6K20*Shaders 45e23 36|5w17 18r24
+9n25*Fragment_Shader{9E9} 36|24r59
+9n42*Vertex_Shader{9E9} 36|23r58
+X 26 gl-types.ads
+8K12*Types 178e13 35|3w9 4r9 9r39 10r51 11r61 12r49 36|37r51 38r56 39r50
+. 50r39 51r16 52r34 60r51 67r61 74r49
+19I9*Int<31|35I9>
+31F9*Single<31|66F9>
+103K12*Singles[15|18] 35|10r57 11r67 12r55 36|37r57 38r62 39r56 52r40 60r57
+. 67r67 74r55
+X 27 gl-types-colors.ads
+6K18*Colors 27e20 35|4w15 9r45 36|50r45 51r22
+9n25*R{9E9} 36|53r33
+9n28*G{9E9} 36|53r45
+9n31*B{9E9} 36|53r57
+12F12*Component{26|31F9}
+15A9*Basic_Color(12F12)<9E9> 35|9r52 36|50r52
+X 28 gl-uniforms.ads
+6K12*Uniforms 74e16 36|6w9 12r30 13r30 14r30 15r30 37r12 38r12 39r12 55r12
+. 62r12 69r12 76r12
+9I9*Uniform<26|19I9> 36|12r39 13r39 14r39 15r39
+15U14*Set_Single 36|55s21
+26U14*Set_Single 36|37s21 38s21 39s21 62s21 69s21 76s21
+X 29 gl-vectors.ads
+15A9*Vector(26|31F9)<14|25E9>
+X 31 i-c.ads
+35I9*int<integer>
+66F9*C_float<float>
+X 34 program_loader.ads
+6K9*Program_Loader 26e19 36|8w6 19r13
+13V14*Src{7R10} 36|23s13 24s12
+19V14*Program_From{23|21R9} 36|22s25
+X 35 shader_manager_model.ads
+6K9*Shader_Manager_Model 14l5 14e25 36|10b14 81l5 81t25
+8U15*Init_Shaders 8=29 36|17b15 46l9 46t21
+8r29 Game_Program{23|21R9} 36|17b29 22m9 25r42 28r49 30r49 32r49 34r49 36r42
+9U15*Set_Colour 9>27 36|50b15 56l9 56t19
+9a27 Colour{27|15A9} 36|50b27 53r25 53r37 53r49
+10U15*Set_Model_Matrix 10>33 36|60b15 63l9 63t25
+10a33 Model_Matrix{15|65A9[26|103]} 36|60b33 62r48
+11U15*Set_Projection_Matrix 11>38 36|67b15 70l9 70t30
+11a38 Projection_Matrix{15|65A9[26|103]} 36|67b38 69r53
+12U15*Set_View_Matrix 12>32 36|74b15 77l9 77t24
+12a32 View_Matrix{15|65A9[26|103]} 36|74b32 76r47
+X 36 shader_manager_model.adb
+12i5 Colour_Uniform{28|9I9} 27m9 55r33
+13i5 Model_Uniform{28|9I9} 29m9 37r33 62r33
+14i5 View_Uniform{28|9I9} 33m9 39r33 76r33
+15i5 Projection_Uniform{28|9I9} 31m9 38r33 69r33
+42r14 anError{4|57R9} 44r46
+52a9 Colour_Vec{15|33A9[26|103]} 55r49
+X 37 system.ads
+67M9*Address
+X 44 s-memory.ads
+53V13*Alloc{37|67M9} 103i<c,__gnat_malloc>22
+68U14*Free 104i<c,__gnat_free>22
+76V13*Realloc{37|67M9} 105i<c,__gnat_realloc>22
+X 50 s-stalib.adb
+93U14 Break_Start 94i<c,__gnat_break_start>22
+

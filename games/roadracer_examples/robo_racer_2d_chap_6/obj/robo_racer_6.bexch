@@ -1,0 +1,43 @@
+[GENERATED OBJECT FILE]
+b__robo_racer_6.o
+[PROJECT FILES]
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_6/robo_racer_2d6.gpr
+20210521070644 3fefe239307b072814d3941e28dffec1
+/System/Volumes/Data/Ada_Source/OpenGLAda/opengl-images.gpr
+20200620022306 2ca0d0c98b3ad2faa6335f9d13e0d78a
+/System/Volumes/Data/Ada_Source/OpenGLAda/deps/gid/gid.gpr
+20200620022306 4c5f8d09fb1e0f7327f2ec39a64e6cb4
+/System/Volumes/Data/Ada_Source/OpenGLAda/deps/FreeTypeAda/freetype.gpr
+20200620022306 4e2bc161f6a08ab157f28602c35e11e4
+/System/Volumes/Data/Ada_Source/OpenGLAda/opengl-text.gpr
+20200620022306 7962edb281f063ab39c611e6cb8fc8c6
+/System/Volumes/Data/Ada_Source/OpenGLAda/opengl.gpr
+20200620022306 c7578bc53571d465653fb1331b67f766
+/System/Volumes/Data/Ada_Source/OpenGLAda/opengl-glfw.gpr
+20200620022306 58145b875a8857bdf71cfed2080493f7
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/common/common.gpr
+20210521070644 c708641cbc5d1e9b45d8f1ef06b04ed7
+[BOUND OBJECT FILES]
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_6/obj/text_manager.o
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_6/obj/textures_manager.o
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_6/obj/sprite_manager.o
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_6/obj/input_manager.o
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_6/obj/player_manager.o
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_6/obj/levels_manager.o
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_6/obj/main_loop.o
+/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_6/obj/robo_racer_6.o
+[GENERATED SOURCE FILES]
+b__robo_racer_6.ads
+b__robo_racer_6.adb
+b__robo_racer_6.ali
+[RESULTING OPTIONS]
+-L/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_6/obj/
+-L/System/Volumes/Data/Ada_Source/More_OglAda_Examples/games/robo_racer_2d_chap_6/obj/
+-L/System/Volumes/Data/Ada_Source/More_OglAda_Examples/common/lib/
+-L/System/Volumes/Data/Ada_Source/OpenGLAda/lib/
+-L/System/Volumes/Data/Ada_Source/OpenGLAda/deps/FreeTypeAda/lib/
+-L/System/Volumes/Data/Ada_Source/OpenGLAda/deps/gid/lib/
+-L/opt/gnat/2020/lib/gcc/x86_64-apple-darwin17.7.0/8.4.1/adalib/
+-static
+/opt/gnat/2020/lib/gcc/x86_64-apple-darwin17.7.0/8.4.1/adalib/libgnarl.a
+/opt/gnat/2020/lib/gcc/x86_64-apple-darwin17.7.0/8.4.1/adalib/libgnat.a

@@ -1,0 +1,219 @@
+V "GNAT Lib v2020"
+A -gnatA
+A -gnat12
+A -gnatwa
+A -gnatwl
+A -gnatwe
+A -fstack-check=specific
+A -gnaty3
+A -gnatya
+A -gnatyb
+A -gnatyc
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyi
+A -gnatyk
+A -gnatyl
+A -gnatym
+A -gnatyN
+A -gnatyp
+A -gnatyr
+A -gnatyt
+A -mtune=core2
+A -mmacosx-version-min=10.15.0
+A -fPIC
+P SS ZX
+
+RN
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTION_PROPAGATION
+RV NO_EXCEPTIONS
+RV NO_IO
+RV NO_DEFAULT_INITIALIZATION
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_ELABORATION_CODE
+
+U buffers_manager%b	buffers_manager.adb	12132d53 OO PF PK
+W ada%s			ada.ads			ada.ali
+Z ada.tags%s		a-tags.adb		a-tags.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+W cube_data%s		cube_data.ads		cube_data.ali
+W gl%s			gl.adb			gl.ali
+W gl.attributes%s	gl-attributes.adb	gl-attributes.ali
+W gl.objects%s		gl-objects.adb		gl-objects.ali
+W gl.objects.buffers%s	gl-objects-buffers.adb	gl-objects-buffers.ali
+W gl.types%s		gl-types.ads		gl-types.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.standard_library%s  s-stalib.adb	s-stalib.ali
+W utilities%s		utilities.adb		utilities.ali
+
+U buffers_manager%s	buffers_manager.ads	30ad411d EE OO PF PK
+Z ada.tags%s		a-tags.adb		a-tags.ali
+W gl%s			gl.adb			gl.ali
+W gl.buffers%s		gl-buffers.adb		gl-buffers.ali
+W gl.objects%s		gl-objects.adb		gl-objects.ali
+W gl.objects.vertex_arrays%s  gl-objects-vertex_arrays.adb  gl-objects-vertex_arrays.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.standard_library%s  s-stalib.adb	s-stalib.ali
+
+D ada.ads		20200228061809 76789da1 ada%s
+D a-except.ads		20200228061809 a7106115 ada.exceptions%s
+D a-finali.ads		20200228061809 bf4f806b ada.finalization%s
+D a-ioexce.ads		20200228061809 e4a01f64 ada.io_exceptions%s
+D a-numeri.ads		20200228061809 bb51c45a ada.numerics%s
+D a-ngelfu.ads		20200228061809 55716239 ada.numerics.generic_elementary_functions%s
+D a-stream.ads		20200228061809 119b8fb3 ada.streams%s
+D a-tags.ads		20200228061809 edddc8f0 ada.tags%s
+D a-textio.ads		20200228061809 aef4d56d ada.text_io%s
+D a-unccon.ads		20200228061809 0e9b276f ada.unchecked_conversion%s
+D buffers_manager.ads	20210529072317 ac99860e buffers_manager%s
+D buffers_manager.adb	20210529072317 695e6cf5 buffers_manager%b
+D cube_data.ads		20210529072317 a026f3d4 cube_data%s
+D gl.ads		20200619120920 b5cd5543 gl%s
+D gl-algebra.ads	20200619120920 41bc17e5 gl.algebra%s
+D gl-attributes.ads	20200619120920 2608f8cc gl.attributes%s
+D gl-buffers.ads	20200619120920 32f14426 gl.buffers%s
+D gl-culling.ads	20200619120920 1388c76d gl.culling%s
+D gl-low_level.ads	20200619120920 3e559055 gl.low_level%s
+D gl-low_level-enums.ads  20200620022306 04ba208e gl.low_level.enums%s
+D gl-matrices.ads	20200619120920 7eb1e31d gl.matrices%s
+D gl-objects.ads	20200619120920 0f493599 gl.objects%s
+D gl-objects-buffers.ads  20200620022306 45102380 gl.objects.buffers%s
+D gl-objects-lists.ads	20200619120920 96b9f2bc gl.objects.lists%s
+D gl-objects-programs.ads  20200620022306 793f7946 gl.objects.programs%s
+D gl-objects-shaders.ads  20200620022306 9f6d1d96 gl.objects.shaders%s
+D gl-objects-shaders-lists.ads  20200619120920 eb291c74 gl.objects.shaders.lists%s
+D gl-objects-vertex_arrays.ads  20200619120920 aec58335 gl.objects.vertex_arrays%s
+D gl-pixels.ads		20200619120920 0629bde8 gl.pixels%s
+D gl-types.ads		20200619120920 6bd15da3 gl.types%s
+D gl-types-colors.ads	20200619120920 323d62ec gl.types.colors%s
+D gl-uniforms.ads	20200619120920 463cde62 gl.uniforms%s
+D gl-vectors.ads	20200619120920 236bf575 gl.vectors%s
+D glfw.ads		20200619120920 ada68d8e glfw%s
+D glfw-input.ads	20200619120920 cc20d32a glfw.input%s
+D glfw-input-keys.ads	20200619120920 b0d52173 glfw.input.keys%s
+D glfw-input-mouse.ads	20200619120920 725dacf3 glfw.input.mouse%s
+D glfw-monitors.ads	20200619120920 8a5ba4bb glfw.monitors%s
+D glfw-windows.ads	20200619120920 12766f7a glfw.windows%s
+D interfac.ads		20200228061809 5ab55268 interfaces%s
+D i-c.ads		20200228061809 c624fa43 interfaces.c%s
+D i-cpoint.ads		20200228061809 ee8a93ec interfaces.c.pointers%s
+D i-cstrea.ads		20200228061809 e53d8b8e interfaces.c_streams%s
+D maths.ads		20210511223655 8f4547d2 maths%s
+D system.ads		20200228061809 085b6ffb system%s
+D s-crtl.ads		20200228061809 0ebbdb71 system.crtl%s
+D s-exctab.ads		20200228061809 54135002 system.exception_table%s
+D s-ficobl.ads		20200228061809 078245e4 system.file_control_block%s
+D s-finmas.ads		20200228061809 7811a767 system.finalization_masters%s
+D s-finroo.ads		20200228061809 4ff27390 system.finalization_root%s
+D s-memory.ads		20200228061809 597d6634 system.memory%s
+D s-parame.ads		20200228061809 4752c4cb system.parameters%s
+D s-pooglo.ads		20200228061809 ede33ef8 system.pool_global%s
+D s-secsta.ads		20200327060539 9b3ab94b system.secondary_stack%s
+D s-soflin.ads		20200228061809 a7318a92 system.soft_links%s
+D s-stache.ads		20200228061809 a37c21ec system.stack_checking%s
+D s-stalib.ads		20200228061809 6b7a13f2 system.standard_library%s
+D s-stalib.adb		20200228061809 f2fe2716 system.standard_library%b
+D s-stoele.ads		20200228061809 2dc34a04 system.storage_elements%s
+D s-stopoo.ads		20200313060446 e9fa2dd8 system.storage_pools%s
+D s-stposu.ads		20200317060514 e251976f system.storage_pools.subpools%s
+D s-stratt.ads		20200424050625 9a2744e9 system.stream_attributes%s
+D s-traent.ads		20200228061809 005bf670 system.traceback_entries%s
+D s-unstyp.ads		20200319060539 5ecf7212 system.unsigned_types%s
+D s-wchcon.ads		20200228061809 1b7d22d2 system.wch_con%s
+D utilities.ads		20210513040822 d1cf67fe utilities%s
+G a e
+G c b b b [b buffers_manager 11 1 none]
+G c s s s [s buffers_manager 5 1 none]
+G c Z s b [setup_buffers buffers_manager 10 15 none]
+G r s buffer [b buffers_manager 11 1 none] [bufferIP gl__objects__buffers 175 9 none]
+G r s vertex_array_object [s buffers_manager 5 1 none] [vertex_array_objectIP gl__objects__vertex_arrays 27 9 none]
+G r c none [setup_buffers buffers_manager 10 15 none] [initialize_id gl__objects 22 14 none]
+G r c none [setup_buffers buffers_manager 10 15 none] [bind gl__objects__vertex_arrays 8 14 none]
+G r c none [setup_buffers buffers_manager 10 15 none] [bind gl__objects__buffers 35 14 none]
+G r c none [setup_buffers buffers_manager 10 15 none] [load_vertex_buffer utilities 40 14 none]
+G r c none [setup_buffers buffers_manager 10 15 none] [enable_vertex_attrib_array gl__attributes 45 14 none]
+G r c none [setup_buffers buffers_manager 10 15 none] [set_vertex_attrib_pointer gl__attributes 31 14 none]
+X 1 ada.ads
+16K9*Ada 20e8 12|2r6 2r23
+X 9 a-textio.ads
+57K13*Text_IO 727e16 12|2w10 2r27
+508U14*Put_Line 12|46s10
+X 11 buffers_manager.ads
+5K9*Buffers_Manager 12l5 12e20 12|11b14 52l5 52t20
+7A13*Buffer_List{17|72A9}<30|28M9>
+8r5*Cube_VAO{28|6R9} 12|23m7 23r7 24r7
+10U15*Setup_Buffers 12|18b14 48l8 48t21
+X 12 buffers_manager.adb
+13r4 Vertex_Buffer{23|32R9} 26m7 26r7 27r26
+14r4 Colour_Buffer{23|32R9} 36m7 36r7 37r26
+X 13 cube_data.ads
+4K9*Cube_Data 12|9w6 29r24 38r51 13|97e14
+10a5*Vertex_Data{15|81A9[30|103]} 12|29r34
+54a5*Colour_Data{15|81A9[30|103]} 12|38r61
+X 14 gl.ads
+6K9*GL 11|2r6 3r6 7r28 8r16 12|4r6 5r6 6r6 13r21 14r21 19r11 20r11 30r7 31r7
+. 32r58 40r7 41r7 41r54 14|46e7
+X 15 gl-algebra.ads
+10+9 Element_Type
+12V19 "+"{10+9} 21|7i19 33|7i19
+13V19 "-"{10+9} 21|8i19 33|8i19
+14V19 "-"{10+9} 21|9i19 33|9i19
+15V19 "*"{10+9} 21|10i19 33|10i19
+16V19 "/"{10+9} 33|11i19
+33A9*Vector3<33|15A9[27[30|103]]>(33|6F9[27[30|103]])<14|25E9>
+81A9*Vector3_Array(33A9[30|103])<30|19I9>
+X 16 gl-attributes.ads
+6K12*Attributes 12|4w9 30r10 31r10 40r10 41r10 16|90e18
+11M9*Attribute<30|28M9>
+31U14*Set_Vertex_Attrib_Pointer 12|31s21 41s21
+31m41 Index{11M9} 12|31r48
+32i41 Count{30|66I12} 12|31r61
+33e41 Kind{30|46E9} 12|32r48
+34b41 Normalized{boolean} 12|33r48
+35i41 Stride{30|22I12} 12|34r48
+35i49 Offset{30|22I12} 12|34r61
+45U14*Enable_Vertex_Attrib_Array 12|30s21 40s21
+X 17 gl-buffers.ads
+8K12*Buffers 11|2w9 7r31 17|196e15
+72A9*Explicit_Color_Buffer_List(53E9)<30|28M9> 11|7r39
+X 22 gl-objects.ads
+10K12*Objects 11|3r9 8r19 12|5r9 13r24 14r24 20r14 22|85e15
+22U14*Initialize_Id 12|23s16 26s21 36s21
+X 23 gl-objects-buffers.ads
+10K20*Buffers 12|5w17 13r32 14r32 20r22 23|210e23
+14n26*Static_Draw{13E9} 12|29r47 39r37
+32R9*Buffer<22|17R9> 12|13r40 14r40 23|175e49
+35U14*Bind 12|27s20 37s20
+133r4*Array_Buffer{30R9} 12|27r7 29r10 37r7 38r37
+X 28 gl-objects-vertex_arrays.ads
+4K20*Vertex_Arrays 11|3w17 8r27 28|38e29
+6R9*Vertex_Array_Object<22|17R9> 11|8r41 28|27e62
+8U14*Bind 12|24s16
+X 30 gl-types.ads
+8K12*Types 12|6w9 19r14 32r61 41r57 30|178e13
+19I9*Int<41|35I9>
+22I12*Size{19I9}
+28M9*UInt<41|44M9>
+31F9*Single<41|66F9>
+48n26*Single_Type{46E9} 12|32r67 41r63
+66I12*Component_Count{19I9}
+X 33 gl-vectors.ads
+15A9*Vector(30|31F9)<14|25E9>
+X 41 i-c.ads
+35I9*int<integer>
+44M9*unsigned
+66F9*C_float<float>
+X 45 system.ads
+67M9*Address
+X 51 s-memory.ads
+53V13*Alloc{45|67M9} 103i<c,__gnat_malloc>22
+68U14*Free 104i<c,__gnat_free>22
+76V13*Realloc{45|67M9} 105i<c,__gnat_realloc>22
+X 58 s-stalib.adb
+93U14 Break_Start 94i<c,__gnat_break_start>22
+X 66 utilities.ads
+12K9*Utilities 12|8w6 28r7 38r7 66|93e14
+40U14*Load_Vertex_Buffer[23|44] 12|28s17 38s17
+

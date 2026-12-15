@@ -1,0 +1,341 @@
+V "GNAT Lib v2020"
+A -gnatA
+A -gnat12
+A -gnatwa
+A -gnatwl
+A -gnatwe
+A -fstack-check=specific
+A -gnaty3
+A -gnatya
+A -gnatyb
+A -gnatyc
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyi
+A -gnatyk
+A -gnatyl
+A -gnatym
+A -gnatyN
+A -gnatyp
+A -gnatyr
+A -gnatyt
+A -mtune=core2
+A -mmacosx-version-min=10.15.0
+A -fPIC
+P SS ZX
+
+RN
+RV NO_DISPATCHING_CALLS
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTION_PROPAGATION
+RV NO_EXCEPTIONS
+RV NO_IMPLICIT_CONDITIONALS
+RV NO_LOCAL_ALLOCATORS
+RV NO_NESTED_FINALIZATION
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_IMPLICIT_LOOPS
+RV NO_ELABORATION_CODE
+
+U textures_manager%b	textures_manager.adb	f2424870 OO PK
+Z ada.tags%s		a-tags.adb		a-tags.ali
+
+U textures_manager%s	textures_manager.ads	2e98f182 EE OO PF PK
+W ada%s			ada.ads			ada.ali
+W ada.containers%s	a-contai.ads		a-contai.ali
+Z ada.containers.generic_array_sort%s
+Z ada.containers.helpers%s  a-conhel.adb	a-conhel.ali
+W ada.containers.vectors%s
+Z ada.exceptions%s	a-except.adb		a-except.ali
+Z ada.finalization%s	a-finali.ads		a-finali.ali
+Z ada.iterator_interfaces%s
+Z ada.streams%s		a-stream.adb		a-stream.ali
+W ada.strings%s		a-string.ads		a-string.ali
+W ada.strings.unbounded%s  a-strunb.adb		a-strunb.ali
+Z ada.tags%s		a-tags.adb		a-tags.ali
+Z ada.unchecked_deallocation%s
+W gl%s			gl.adb			gl.ali
+W gl.objects%s		gl-objects.adb		gl-objects.ali
+W gl.objects.textures%s	gl-objects-textures.adb	gl-objects-textures.ali
+Z interfaces%s		interfac.ads		interfac.ali
+Z system%s		system.ads		system.ali
+Z system.exception_table%s  s-exctab.adb	s-exctab.ali
+Z system.finalization_masters%s  s-finmas.adb	s-finmas.ali
+Z system.pool_global%s	s-pooglo.adb		s-pooglo.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.standard_library%s  s-stalib.adb	s-stalib.ali
+Z system.storage_elements%s  s-stoele.adb	s-stoele.ali
+Z system.storage_pools%s  s-stopoo.adb		s-stopoo.ali
+Z system.storage_pools.subpools%s  s-stposu.adb	s-stposu.ali
+Z system.stream_attributes%s  s-stratt.adb	s-stratt.ali
+Z system.tasking%s	s-taskin.adb		s-taskin.ali
+
+D ada.ads		20200228061809 76789da1 ada%s
+D a-charac.ads		20200228061809 2d3ec45b ada.characters%s
+D a-chlat1.ads		20200228061809 66457d31 ada.characters.latin_1%s
+D a-contai.ads		20200228061809 61e5e089 ada.containers%s
+D a-cgarso.ads		20200228061809 9129bfa8 ada.containers.generic_array_sort%s
+D a-conhel.ads		20200228061809 20298884 ada.containers.helpers%s
+D a-conhel.adb		20200228061809 e8b6ff51 ada.containers.helpers%b
+D a-convec.ads		20200228061809 7e2b0fdf ada.containers.vectors%s
+D a-convec.adb		20200415050449 0b31d694 ada.containers.vectors%b
+D a-except.ads		20200228061809 a7106115 ada.exceptions%s
+D a-finali.ads		20200228061809 bf4f806b ada.finalization%s
+D a-iteint.ads		20200228061809 7c7305e9 ada.iterator_interfaces%s
+D a-stream.ads		20200228061809 119b8fb3 ada.streams%s
+D a-string.ads		20200228061809 90ac6797 ada.strings%s
+D a-strmap.ads		20200228061809 e8bb714a ada.strings.maps%s
+D a-strunb.ads		20200304060543 1656705b ada.strings.unbounded%s
+D a-tags.ads		20200228061809 edddc8f0 ada.tags%s
+D a-unccon.ads		20200228061809 0e9b276f ada.unchecked_conversion%s
+D a-uncdea.ads		20200228061809 eff36322 ada.unchecked_deallocation%s
+D gl.ads		20200619120920 b5cd5543 gl%s
+D gl-algebra.ads	20200619120920 41bc17e5 gl.algebra%s
+D gl-low_level.ads	20200619120920 3e559055 gl.low_level%s
+D gl-low_level-enums.ads  20200620022306 04ba208e gl.low_level.enums%s
+D gl-matrices.ads	20200619120920 7eb1e31d gl.matrices%s
+D gl-objects.ads	20200619120920 0f493599 gl.objects%s
+D gl-objects-textures.ads  20201213001224 7d05900d gl.objects.textures%s
+D gl-pixels.ads		20200619120920 0629bde8 gl.pixels%s
+D gl-types.ads		20200619120920 6bd15da3 gl.types%s
+D gl-types-colors.ads	20200619120920 323d62ec gl.types.colors%s
+D gl-vectors.ads	20200619120920 236bf575 gl.vectors%s
+D interfac.ads		20200228061809 5ab55268 interfaces%s
+D i-c.ads		20200228061809 c624fa43 interfaces.c%s
+D i-cpoint.ads		20200228061809 ee8a93ec interfaces.c.pointers%s
+D system.ads		20200228061809 085b6ffb system%s
+D s-atacco.ads		20200228061809 4c36d12f system.address_to_access_conversions%s
+D s-atocou.ads		20200228061809 b45c2d8d system.atomic_counters%s
+D s-atocou.adb		20200228061809 b65612c0 system.atomic_counters%b
+D s-exctab.ads		20200228061809 54135002 system.exception_table%s
+D s-finmas.ads		20200228061809 7811a767 system.finalization_masters%s
+D s-finroo.ads		20200228061809 4ff27390 system.finalization_root%s
+D s-memory.ads		20200228061809 597d6634 system.memory%s
+D s-multip.ads		20200228061809 38ac9f73 system.multiprocessors%s
+D s-oscons.ads		20200430101511 49f7716a system.os_constants%s
+D s-osinte.ads		20200228061809 01b3ad47 system.os_interface%s
+D s-parame.ads		20200228061809 4752c4cb system.parameters%s
+D s-pooglo.ads		20200228061809 ede33ef8 system.pool_global%s
+D s-secsta.ads		20200327060539 9b3ab94b system.secondary_stack%s
+D s-soflin.ads		20200228061809 a7318a92 system.soft_links%s
+D s-stache.ads		20200228061809 a37c21ec system.stack_checking%s
+D s-stausa.ads		20200228061809 017a0a05 system.stack_usage%s
+D s-stalib.ads		20200228061809 6b7a13f2 system.standard_library%s
+D s-stalib.adb		20200228061809 f2fe2716 system.standard_library%b
+D s-stoele.ads		20200228061809 2dc34a04 system.storage_elements%s
+D s-stoele.adb		20200228061809 ed88f8fb system.storage_elements%b
+D s-stopoo.ads		20200313060446 e9fa2dd8 system.storage_pools%s
+D s-stposu.ads		20200317060514 e251976f system.storage_pools.subpools%s
+D s-stratt.ads		20200424050625 9a2744e9 system.stream_attributes%s
+D s-tasinf.ads		20200228061809 801abd01 system.task_info%s
+D s-taspri.ads		20200228061809 f40ac08d system.task_primitives%s
+D s-taskin.ads		20200228061809 88fba9ad system.tasking%s
+D s-traent.ads		20200228061809 005bf670 system.traceback_entries%s
+D s-unstyp.ads		20200319060539 5ecf7212 system.unsigned_types%s
+D textures_manager.ads	20210529072317 3be01e0b textures_manager%s
+D textures_manager.adb	20210529072317 c9a2567b textures_manager%b
+G a e
+G c Z s b [add_texture_to_list textures_manager 13 14 none]
+G c Z s b [get_last_index textures_manager 15 13 none]
+G c Z s b [get_texture textures_manager 16 13 none]
+G c Z s s [has_element textures_manager__textures_package 107 13 23_4]
+G c Z s s [Oeq textures_manager__textures_package 117 24 23_4]
+G c Z s s [to_vector textures_manager__textures_package 126 13 23_4]
+G c Z s s [to_vector textures_manager__textures_package 129 13 23_4]
+G c Z s s [Oconcat textures_manager__textures_package 135 13 23_4]
+G c Z s s [Oconcat textures_manager__textures_package 139 13 23_4]
+G c Z s s [Oconcat textures_manager__textures_package 143 13 23_4]
+G c Z s s [Oconcat textures_manager__textures_package 147 13 23_4]
+G c Z s s [capacity textures_manager__textures_package 151 13 23_4]
+G c Z s s [reserve_capacity textures_manager__textures_package 154 14 23_4]
+G c Z s s [length textures_manager__textures_package 165 13 23_4]
+G c Z s s [set_length textures_manager__textures_package 168 14 23_4]
+G c Z s s [is_empty textures_manager__textures_package 177 13 23_4]
+G c Z s s [clear textures_manager__textures_package 180 14 23_4]
+G c Z s s [to_cursor textures_manager__textures_package 184 13 23_4]
+G c Z s s [to_index textures_manager__textures_package 191 13 23_4]
+G c Z s s [element textures_manager__textures_package 196 13 23_4]
+G c Z s s [element textures_manager__textures_package 203 13 23_4]
+G c Z s s [replace_element textures_manager__textures_package 207 14 23_4]
+G c Z s s [replace_element textures_manager__textures_package 218 14 23_4]
+G c Z s s [query_element textures_manager__textures_package 229 14 23_4]
+G c Z s s [query_element textures_manager__textures_package 240 14 23_4]
+G c Z s s [update_element textures_manager__textures_package 249 14 23_4]
+G c Z s s [update_element textures_manager__textures_package 266 14 23_4]
+G c Z s s [constant_reference textures_manager__textures_package 293 13 23_4]
+G c Z s s [reference textures_manager__textures_package 298 13 23_4]
+G c Z s s [constant_reference textures_manager__textures_package 303 13 23_4]
+G c Z s s [reference textures_manager__textures_package 308 13 23_4]
+G c Z s s [assign textures_manager__textures_package 313 14 23_4]
+G c Z s s [copy textures_manager__textures_package 315 13 23_4]
+G c Z s s [move textures_manager__textures_package 317 14 23_4]
+G c Z s s [insert textures_manager__textures_package 323 14 23_4]
+G c Z s s [insert textures_manager__textures_package 341 14 23_4]
+G c Z s s [insert textures_manager__textures_package 352 14 23_4]
+G c Z s s [insert textures_manager__textures_package 363 14 23_4]
+G c Z s s [insert textures_manager__textures_package 370 14 23_4]
+G c Z s s [insert textures_manager__textures_package 377 14 23_4]
+G c Z s s [insert textures_manager__textures_package 386 14 23_4]
+G c Z s s [insert textures_manager__textures_package 403 14 23_4]
+G c Z s s [prepend textures_manager__textures_package 414 14 23_4]
+G c Z s s [prepend textures_manager__textures_package 419 14 23_4]
+G c Z s s [append textures_manager__textures_package 426 14 23_4]
+G c Z s s [append textures_manager__textures_package 431 14 23_4]
+G c Z s s [insert_space textures_manager__textures_package 438 14 23_4]
+G c Z s s [insert_space textures_manager__textures_package 455 14 23_4]
+G c Z s s [delete textures_manager__textures_package 466 14 23_4]
+G c Z s s [delete textures_manager__textures_package 476 14 23_4]
+G c Z s s [delete_first textures_manager__textures_package 485 14 23_4]
+G c Z s s [delete_last textures_manager__textures_package 490 14 23_4]
+G c Z s s [reverse_elements textures_manager__textures_package 498 14 23_4]
+G c Z s s [swap textures_manager__textures_package 501 14 23_4]
+G c Z s s [swap textures_manager__textures_package 506 14 23_4]
+G c Z s s [first_index textures_manager__textures_package 512 13 23_4]
+G c Z s s [first textures_manager__textures_package 515 13 23_4]
+G c Z s s [first_element textures_manager__textures_package 519 13 23_4]
+G c Z s s [last_index textures_manager__textures_package 522 13 23_4]
+G c Z s s [last textures_manager__textures_package 526 13 23_4]
+G c Z s s [last_element textures_manager__textures_package 530 13 23_4]
+G c Z s s [next textures_manager__textures_package 533 13 23_4]
+G c Z s s [next textures_manager__textures_package 539 14 23_4]
+G c Z s s [previous textures_manager__textures_package 542 13 23_4]
+G c Z s s [previous textures_manager__textures_package 548 14 23_4]
+G c Z s s [find_index textures_manager__textures_package 551 13 23_4]
+G c Z s s [find textures_manager__textures_package 561 13 23_4]
+G c Z s s [reverse_find_index textures_manager__textures_package 575 13 23_4]
+G c Z s s [reverse_find textures_manager__textures_package 587 13 23_4]
+G c Z s s [contains textures_manager__textures_package 601 13 23_4]
+G c Z s s [iterate textures_manager__textures_package 606 14 23_4]
+G c Z s s [reverse_iterate textures_manager__textures_package 614 14 23_4]
+G c Z s s [iterate textures_manager__textures_package 621 13 23_4]
+G c Z s s [iterate textures_manager__textures_package 624 13 23_4]
+G c Z s s [adjust textures_manager__textures_package__implementation 90 28 678_4_23_4]
+G c Z s s [finalize textures_manager__textures_package__implementation 93 28 678_4_23_4]
+G c Z s s [zero_counts textures_manager__textures_package__implementation 96 17 678_4_23_4]
+G c Z s s [busy textures_manager__textures_package__implementation 100 17 678_4_23_4]
+G c Z s s [unbusy textures_manager__textures_package__implementation 104 17 678_4_23_4]
+G c Z s s [lock textures_manager__textures_package__implementation 108 17 678_4_23_4]
+G c Z s s [unlock textures_manager__textures_package__implementation 112 17 678_4_23_4]
+G c Z s s [tc_check textures_manager__textures_package__implementation 116 17 678_4_23_4]
+G c Z s s [te_check textures_manager__textures_package__implementation 120 17 678_4_23_4]
+G c Z s s [initialize textures_manager__textures_package__implementation 139 28 678_4_23_4]
+G c Z s s [finalize textures_manager__textures_package__implementation 140 28 678_4_23_4]
+G c Z s s [initialize textures_manager__textures_package__implementation 145 28 678_4_23_4]
+G c Z s s [finalize textures_manager__textures_package__implementation 146 28 678_4_23_4]
+G c Z s s [reference_control_typeDA textures_manager__textures_package__implementation 84 12 678_4_23_4]
+G c Z s s [reference_control_typeDF textures_manager__textures_package__implementation 84 12 678_4_23_4]
+G c Z s s [reference_control_typeIP textures_manager__textures_package__implementation 84 12 678_4_23_4]
+G c Z s s [with_busyDF textures_manager__textures_package__implementation 136 12 678_4_23_4]
+G c Z s s [with_busyIP textures_manager__textures_package__implementation 136 12 678_4_23_4]
+G c Z s s [with_lockDF textures_manager__textures_package__implementation 142 12 678_4_23_4]
+G c Z s s [with_lockIP textures_manager__textures_package__implementation 142 12 678_4_23_4]
+G c Z s s [adjust textures_manager__textures_package 699 25 23_4]
+G c Z s s [finalize textures_manager__textures_package 700 25 23_4]
+G c Z s s [write textures_manager__textures_package 702 14 23_4]
+G c Z s s [read textures_manager__textures_package 708 14 23_4]
+G c Z s s [read textures_manager__textures_package 722 14 23_4]
+G c Z s s [write textures_manager__textures_package 728 14 23_4]
+G c Z s s [write textures_manager__textures_package 747 14 23_4]
+G c Z s s [read textures_manager__textures_package 753 14 23_4]
+G c Z s s [write textures_manager__textures_package 769 14 23_4]
+G c Z s s [read textures_manager__textures_package 775 14 23_4]
+G c Z s s [pseudo_reference textures_manager__textures_package 786 13 23_4]
+G c Z s s [get_element_access textures_manager__textures_package 795 13 23_4]
+G c Z s s [cursorIP textures_manager__textures_package 717 9 23_4]
+G c Z s s [vectorDA textures_manager__textures_package 693 9 23_4]
+G c Z s s [vectorDF textures_manager__textures_package 693 9 23_4]
+G c Z s s [vectorIP textures_manager__textures_package 693 9 23_4]
+G c Z s s [constant_reference_typeDI textures_manager__textures_package 737 9 23_4]
+G c Z s s [constant_reference_typeDA textures_manager__textures_package 737 9 23_4]
+G c Z s s [constant_reference_typeDF textures_manager__textures_package 737 9 23_4]
+G c Z s s [constant_reference_typeIP textures_manager__textures_package 737 9 23_4]
+G c Z s s [reference_typeDI textures_manager__textures_package 759 9 23_4]
+G c Z s s [reference_typeDA textures_manager__textures_package 759 9 23_4]
+G c Z s s [reference_typeDF textures_manager__textures_package 759 9 23_4]
+G c Z s s [reference_typeIP textures_manager__textures_package 759 9 23_4]
+G c Z s s [finalize textures_manager__textures_package 811 25 23_4]
+G c Z s s [first textures_manager__textures_package 813 24 23_4]
+G c Z s s [last textures_manager__textures_package 814 24 23_4]
+G c Z s s [next textures_manager__textures_package 816 24 23_4]
+G c Z s s [previous textures_manager__textures_package 820 24 23_4]
+G c Z s s [elements_arrayIP textures_manager__textures_package 681 9 23_4]
+G c Z s s [elements_arrayDI textures_manager__textures_package 681 9 23_4]
+G c Z s s [elements_arrayDA textures_manager__textures_package 681 9 23_4]
+G c Z s s [elements_arrayDF textures_manager__textures_package 681 9 23_4]
+G c Z s s [elements_typeDI textures_manager__textures_package 684 9 23_4]
+G c Z s s [elements_typeDF textures_manager__textures_package 684 9 23_4]
+G c Z s s [elements_typeIP textures_manager__textures_package 684 9 23_4]
+G c Z s s [iteratorDF textures_manager__textures_package 803 9 23_4]
+G c Z s s [iteratorIP textures_manager__textures_package 803 9 23_4]
+G c Z s s [free textures_manager__textures_package 41 14 23_4]
+G c Z s s [append_slow_path textures_manager__textures_package 44 14 23_4]
+G c Z s s [texture_listDA textures_manager 25 9 none]
+G c Z s s [texture_listDF textures_manager 25 9 none]
+G c Z s s [texture_listIP textures_manager 25 9 none]
+G c Z s s [image_sourcesIP textures_manager 10 9 none]
+G c Z s s [image_sourcesDI textures_manager 10 9 none]
+G c Z s s [image_sourcesDA textures_manager 10 9 none]
+G c Z s s [image_sourcesDF textures_manager 10 9 none]
+X 1 ada.ads
+16K9*Ada 20e8 63|2r6 3r6 11r6 23r36
+X 4 a-contai.ads
+16K13*Containers 28e19 63|2r10 23r40
+X 8 a-convec.ads
+73k24*Vectors 824e27 63|2w21 23r51
+78I12*Extended_Index{integer}
+88R9*Vector<11|43R9> 63|25r46[23]
+196V13*Element{26|178R9} 64|24s28[63|23]
+431U14*Append 64|9s21[63|23]
+522V13*Last_Index{78I12[63|23]} 64|16s28[63|23]
+X 12 a-iteint.ads
+24h9 Forward_Iterator
+32h9 Reversible_Iterator<24R9[8|111]>
+X 14 a-string.ads
+16K13*Strings 35e16 63|3r10 11r10
+X 16 a-strunb.ads
+82K21*Unbounded 758e26 63|3w18 11r18
+87R9*Unbounded_String<11|43R9> 741e14 63|11r28
+X 20 gl.ads
+6K9*GL 46e7 63|5r6 14r49 17r6 22r8 24r17 64|22r7
+X 21 gl-algebra.ads
+10+9 Element_Type
+12V19 "+"{10+9} 24|7i19 30|7i19
+13V19 "-"{10+9} 24|8i19 30|8i19
+14V19 "-"{10+9} 24|9i19 30|9i19
+15V19 "*"{10+9} 24|10i19 30|10i19
+16V19 "/"{10+9} 30|11i19
+X 25 gl-objects.ads
+10K12*Objects 85e15 63|5r9 14r52 17r9 22r11 24r20 64|22r10
+X 26 gl-objects-textures.ads
+9K20*Textures 233e24 63|5w17 14r60 17r17 22r19 24r28 64|22r18
+178R9*Texture<25|17R9> 222e50 63|14r69 17r26 24r37 64|7r50 22r27
+X 34 system.ads
+67M9*Address
+X 41 s-memory.ads
+53V13*Alloc{34|67M9} 103i<c,__gnat_malloc>22
+68U14*Free 104i<c,__gnat_free>22
+76V13*Realloc{34|67M9} 105i<c,__gnat_realloc>22
+X 50 s-stausa.ads
+208U14*Initialize 209i<c,__gnat_stack_usage_initialize>22
+273U14*Output_Results 277i<c,__gnat_stack_usage_output_results>22
+X 52 s-stalib.adb
+93U14 Break_Start 94i<c,__gnat_break_start>22
+X 63 textures_manager.ads
+7K9*Textures_Manager 23E12 27l5 27e21 64|2b14 29l5 29t21
+9R9*Texture_List<8|88R9[23]> 13r56 15r43 16r40 25c9 25e69 64|6r57 14r44 21r41
+10A9*Image_Sources(16|87R9)<integer>
+13U14*Add_Texture_To_List 13=35 14>35 64|6b15 10l9 10t28
+13r35 theTextures{9R9} 64|6b36 9m9 9r9
+14r35 aTexture{26|178R9} 64|7b36 9r29
+15V13*Get_Last_Index{positive} 15>29 64|14b14 17l9 17t23
+15r29 theTextures{9R9} 64|14b30 16r16
+16V13*Get_Texture{26|178R9} 16>26 16>54 64|21b14 25l9 25t20
+16r26 theTextures{9R9} 64|21b27 24r16
+16i54 Index{positive} 64|21b55 24r37
+19X4*Image_Error
+23K12 Textures_Package[8|73] 25r29
+

@@ -1,0 +1,173 @@
+V "GNAT Lib v2020"
+A -gnatA
+A -gnat12
+A -gnatwa
+A -gnatwl
+A -gnatwe
+A -fstack-check=specific
+A -gnaty3
+A -gnatya
+A -gnatyb
+A -gnatyc
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyi
+A -gnatyk
+A -gnatyl
+A -gnatym
+A -gnatyN
+A -gnatyp
+A -gnatyr
+A -gnatyt
+A -mtune=core2
+A -mmacosx-version-min=10.15.0
+A -fPIC
+P ZX
+
+RN
+RV NO_EXCEPTIONS
+RV NO_IO
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_ELABORATION_CODE
+
+U audio_manager%b	audio_manager.adb	45efd08d NE OO PK
+W ada%s			ada.ads			ada.ali
+Z ada.exceptions%s	a-except.adb		a-except.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+W fmod%s		fmod.adb		fmod.ali
+W fmod_common%s		fmod_common.ads		fmod_common.ali
+Z interfaces%s		interfac.ads		interfac.ali
+W system%s		system.ads		system.ali
+Z system.concat_2%s	s-conca2.adb		s-conca2.ali
+Z system.img_enum_new%s	s-imenne.adb		s-imenne.ali
+
+U audio_manager%s	audio_manager.ads	2fb8867c EE OO PK
+Z ada.tags%s		a-tags.adb		a-tags.ali
+Z system%s		system.ads		system.ali
+Z system.exception_table%s  s-exctab.adb	s-exctab.ali
+Z system.standard_library%s  s-stalib.adb	s-stalib.ali
+
+D ada.ads		20200228061809 76789da1 ada%s
+D a-except.ads		20200228061809 a7106115 ada.exceptions%s
+D a-ioexce.ads		20200228061809 e4a01f64 ada.io_exceptions%s
+D a-stream.ads		20200228061809 119b8fb3 ada.streams%s
+D a-tags.ads		20200228061809 edddc8f0 ada.tags%s
+D a-textio.ads		20200228061809 aef4d56d ada.text_io%s
+D a-unccon.ads		20200228061809 0e9b276f ada.unchecked_conversion%s
+D audio_manager.ads	20210529072317 2fb8867c audio_manager%s
+D audio_manager.adb	20210529072317 e92695c4 audio_manager%b
+D fmod.ads		20210529072317 2dff72e3 fmod%s
+D fmod_common.ads	20210529072317 08210b40 fmod_common%s
+D gl.ads		20200619120920 b5cd5543 gl%s
+D gl-algebra.ads	20200619120920 41bc17e5 gl.algebra%s
+D gl-matrices.ads	20200619120920 7eb1e31d gl.matrices%s
+D gl-types.ads		20200619120920 6bd15da3 gl.types%s
+D gl-vectors.ads	20200619120920 236bf575 gl.vectors%s
+D interfac.ads		20200228061809 5ab55268 interfaces%s
+D i-c.ads		20200228061809 c624fa43 interfaces.c%s
+D i-cpoint.ads		20200228061809 ee8a93ec interfaces.c.pointers%s
+D i-cstrin.ads		20200228061809 341d0ddf interfaces.c.strings%s
+D i-cstrea.ads		20200228061809 e53d8b8e interfaces.c_streams%s
+D system.ads		20200228061809 085b6ffb system%s
+D s-conca2.ads		20200228061809 02a0d7d0 system.concat_2%s
+D s-crtl.ads		20200228061809 0ebbdb71 system.crtl%s
+D s-exctab.ads		20200228061809 54135002 system.exception_table%s
+D s-ficobl.ads		20200228061809 078245e4 system.file_control_block%s
+D s-imenne.ads		20200228061809 614c06c0 system.img_enum_new%s
+D s-parame.ads		20200228061809 4752c4cb system.parameters%s
+D s-secsta.ads		20200327060539 9b3ab94b system.secondary_stack%s
+D s-soflin.ads		20200228061809 a7318a92 system.soft_links%s
+D s-stache.ads		20200228061809 a37c21ec system.stack_checking%s
+D s-stalib.ads		20200228061809 6b7a13f2 system.standard_library%s
+D s-stoele.ads		20200228061809 2dc34a04 system.storage_elements%s
+D s-traent.ads		20200228061809 005bf670 system.traceback_entries%s
+D s-unstyp.ads		20200319060539 5ecf7212 system.unsigned_types%s
+D s-wchcon.ads		20200228061809 1b7d22d2 system.wch_con%s
+G a e
+G c Z s b [close audio_manager 8 14 none]
+G c Z s b [init_fmod audio_manager 9 14 none]
+G c Z s b [load_audio audio_manager 10 14 none]
+G c Z s b [pause_movement_channel audio_manager 11 14 none]
+G c Z s b [play_sound audio_manager 12 14 none]
+G c Z s b [close_audio audio_manager 13 14 none]
+G r c none [close audio_manager 8 14 none] [close_system fmod 12 14 none]
+G r c none [init_fmod audio_manager 9 14 none] [create_and_initialize_system fmod 17 14 none]
+G r c none [load_audio audio_manager 10 14 none] [create_sound fmod 13 15 none]
+G r c none [load_audio audio_manager 10 14 none] [play_sound fmod 28 15 none]
+G r c none [pause_movement_channel audio_manager 11 14 none] [pause_channel fmod 27 15 none]
+G r c none [play_sound audio_manager 12 14 none] [play_sound fmod 28 15 none]
+G r c none [close_audio audio_manager 13 14 none] [release_sound fmod 35 15 none]
+X 1 ada.ads
+16K9*Ada 20e8 9|4r6 4r23
+X 6 a-textio.ads
+57K13*Text_IO 727e16 9|4w10 4r27
+508U14*Put_Line 9|27s13
+X 8 audio_manager.ads
+2K9*Audio_Manager 15l5 15e18 9|9b14 123l5 123t18
+4X4*Audio_Exception 9|29r19 45r19
+6E9*Sound 6e87 12r35 9|90r36
+6n19*Button_Sound{6E9} 9|96r18
+6n33*Jump_Sound{6E9} 9|97r18
+6n45*Movement_Sound{6E9} 9|98r18
+6n61*Oilcan_Sound{6E9} 9|99r18
+6n75*Water_Sound{6E9} 9|100r18
+8U14*Close 9|21b15 34l9 34t14
+9U14*Init_Fmod 9|38b15 50l9 50t18
+10U14*Load_Audio 9|54b15 79l9 79t19
+11U14*Pause_Movement_Channel 11>38 9|83b15 86l9 86t31
+11b38 Pause{boolean} 9|83b39 85r47
+12U14*Play_Sound 12>26 9|90b15 105l9 105t19
+12e26 aSound{6E9} 9|90b27 95r14
+13U14*Close_Audio 9|109b15 119l9 119t20
+X 9 audio_manager.adb
+11p5 Background_Music{11|244P10} 70m34 70r34 77r26 112r24
+12p5 sfx_Button{11|244P10} 68m34 68r34 96r50 113r24
+13p5 sfx_Jump{11|244P10} 64m70 64r70 97r48 114r24
+14p5 sfx_Movement{11|244P10} 66m68 66r68 76r26 98r52 115r24
+15p5 sfx_Oilcan{11|244P10} 61m69 61r69 99r50 116r24
+16p5 sfx_Water{11|244P10} 63m34 63r34 100r49 117r24
+17p5 Movement_Channel{11|230P10} 76m53 76r53 85r29
+23e9 F_Result{11|120E10} 25m9 26r12 31r60
+40e9 F_Result{11|120E10} 42m9 44r12 47r60
+56p9 Channel{11|230P10} 57r30 77m57 77r57
+91p9 Sound_Handle{11|244P10} 96m34 97m32 98m36 99m34 100m33 103r26
+92p9 Channel{11|230P10} 93r30 103m53 103r53
+X 10 fmod.ads
+8K9*Fmod 9|7w6 25r21 42r21 61r9 62r9 64r9 65r9 67r9 69r9 76r9 77r9 85r9 103r9
+. 110r13 10|38e9
+12V14*Close_System{11|120E10} 9|25s26
+13U15*Create_Sound 9|61s14 62s14 64s14 65s14 67s14 69s14
+17V14*Create_And_Initialize_System{11|120E10} 9|42s26
+27U15*Pause_Channel 9|85s14
+28U15*Play_Sound 9|76s14 77s14 103s14
+35U15*Release_Sound 9|112s9 113s9 114s9 115s9 116s9 117s9
+X 11 fmod_common.ads
+7K9*Fmod_Common 9|6w6 11r24 12r24 13r24 14r24 15r24 16r24 17r24 22r13 39r13
+. 55r13 56r19 91r24 92r24 11|560e16
+19n30*Fmod_Init_Normal{19E10} 9|43r16
+34n24*Fmod_Default{34E10} 9|61r49 62r51 64r50 67r52
+39n24*Fmod_Loop_Normal_Or_2D{34E10} 9|66r38 69r54
+120E10*Fmod_Result 9|23r20 31r41 40r20 47r41 11|202e47
+120n26*Fmod_Ok{120E10} 9|26r23 44r24
+226R10*Fmod_Channel
+228P10*Fmod_Channel_Ptr(226R10)
+230P10*Fmod_Channel_Handle(228P10) 9|17r36 56r31 92r36
+240R10*Fmod_Sound
+242P10*Fmod_Sound_Ptr(240R10)
+244P10*Fmod_Sound_Handle(242P10) 9|11r36 12r36 13r36 14r36 15r36 16r36 91r36
+X 13 gl-algebra.ads
+10+9 Element_Type
+12V19 "+"{10+9} 14|7i19 16|7i19
+13V19 "-"{10+9} 14|8i19 16|8i19
+14V19 "-"{10+9} 14|9i19 16|9i19
+15V19 "*"{10+9} 14|10i19 16|10i19
+16V19 "/"{10+9} 16|11i19
+X 22 system.ads
+37K9*System 9|2w6 43r34 22|174e11
+67M9*Address
+69m4*Null_Address{67M9} 9|43r41
+

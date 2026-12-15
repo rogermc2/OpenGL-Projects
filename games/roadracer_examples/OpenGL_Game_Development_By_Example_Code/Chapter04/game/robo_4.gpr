@@ -1,0 +1,13 @@
+project Robo_4 is
+
+   for Source_Dirs use ("../RoboRacer2D/RoboRacer2D");
+   for Object_Dir use "obj";
+   for Main use ("RoboRacer2D.cpp");
+   for Languages use ("C++");
+
+   package Naming is
+      for Spec_Suffix ("c++") use ".h";
+   end Naming;
+
+end Robo_4;
+

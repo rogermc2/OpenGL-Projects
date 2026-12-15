@@ -1,0 +1,487 @@
+V "GNAT Lib v2020"
+A -gnatA
+A -gnat12
+A -gnatwa
+A -gnatwl
+A -gnatwe
+A -fstack-check=specific
+A -gnaty3
+A -gnatya
+A -gnatyb
+A -gnatyc
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyi
+A -gnatyk
+A -gnatyl
+A -gnatym
+A -gnatyN
+A -gnatyp
+A -gnatyr
+A -gnatyt
+A -mtune=core2
+A -mmacosx-version-min=10.15.0
+A -fPIC
+P SS ZX
+
+RN
+RV NO_DISPATCH
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTION_PROPAGATION
+RV NO_EXCEPTIONS
+RV NO_FLOATING_POINT
+RV NO_IO
+RV NO_LOCAL_ALLOCATORS
+RV NO_NESTED_FINALIZATION
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_ELABORATION_CODE
+
+U font_manager%b	font_manager.adb	7ca6e49d OO PF PK
+W ada%s			ada.ads			ada.ali
+Z ada.exceptions%s	a-except.adb		a-except.ali
+Z ada.tags%s		a-tags.adb		a-tags.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+W ft%s			ft.adb			ft.ali
+W ft.faces%s		ft-faces.adb		ft-faces.ali
+W gl%s			gl.adb			gl.ali
+W gl.attributes%s	gl-attributes.adb	gl-attributes.ali
+W gl.blending%s		gl-blending.adb		gl-blending.ali
+W gl.objects%s		gl-objects.adb		gl-objects.ali
+W gl.objects.buffers%s	gl-objects-buffers.adb	gl-objects-buffers.ali
+W gl.objects.textures%s	gl-objects-textures.adb	gl-objects-textures.ali
+W gl.objects.textures.targets%s  gl-objects-textures-targets.adb  gl-objects-textures-targets.ali
+W gl.objects.vertex_arrays%s  gl-objects-vertex_arrays.adb  gl-objects-vertex_arrays.ali
+W gl.pixels%s		gl-pixels.adb		gl-pixels.ali
+W gl.text%s		gl-text.adb		gl-text.ali
+W gl.toggles%s		gl-toggles.adb		gl-toggles.ali
+Z system%s		system.ads		system.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.standard_library%s  s-stalib.adb	s-stalib.ali
+Z system.storage_pools.subpools%s  s-stposu.adb	s-stposu.ali
+
+U font_manager%s	font_manager.ads	20733856 EE OO PK
+Z ada.tags%s		a-tags.adb		a-tags.ali
+W gl%s			gl.adb			gl.ali
+W gl.objects%s		gl-objects.adb		gl-objects.ali
+W gl.objects.programs%s	gl-objects-programs.adb	gl-objects-programs.ali
+W gl.types%s		gl-types.ads		gl-types.ali
+W gl.types.colors%s	gl-types-colors.ads	gl-types-colors.ali
+W gl.uniforms%s		gl-uniforms.adb		gl-uniforms.ali
+Z system%s		system.ads		system.ali
+Z system.exception_table%s  s-exctab.adb	s-exctab.ali
+Z system.standard_library%s  s-stalib.adb	s-stalib.ali
+
+D ada.ads		20200228061809 76789da1 ada%s
+D a-contai.ads		20200228061809 61e5e089 ada.containers%s
+D a-cohata.ads		20200228061809 80a8c839 ada.containers.hash_tables%s
+D a-cohama.ads		20200228061809 8205bf40 ada.containers.hashed_maps%s
+D a-conhel.ads		20200228061809 20298884 ada.containers.helpers%s
+D a-ciorma.ads		20200228061809 e1f95638 ada.containers.indefinite_ordered_maps%s
+D a-crbltr.ads		20200228061809 c3e90a86 ada.containers.red_black_trees%s
+D a-except.ads		20200228061809 a7106115 ada.exceptions%s
+D a-finali.ads		20200228061809 bf4f806b ada.finalization%s
+D a-ioexce.ads		20200228061809 e4a01f64 ada.io_exceptions%s
+D a-iteint.ads		20200228061809 7c7305e9 ada.iterator_interfaces%s
+D a-stream.ads		20200228061809 119b8fb3 ada.streams%s
+D a-tags.ads		20200228061809 edddc8f0 ada.tags%s
+D a-textio.ads		20200228061809 aef4d56d ada.text_io%s
+D a-unccon.ads		20200228061809 0e9b276f ada.unchecked_conversion%s
+D font_manager.ads	20210517110852 469ca03d font_manager%s
+D font_manager.adb	20210517111030 4ea6351e font_manager%b
+D ft.ads		20200620022306 3950179e ft%s
+D ft-faces.ads		20200620022306 4c5a821f ft.faces%s
+D gl.ads		20200619120920 b5cd5543 gl%s
+D gl-algebra.ads	20200619120920 41bc17e5 gl.algebra%s
+D gl-api.ads		20201212102714 369a3671 gl.api%s
+D gl-attributes.ads	20200619120920 2608f8cc gl.attributes%s
+D gl-blending.ads	20200619120920 3fb5a372 gl.blending%s
+D gl-buffers.ads	20200619120920 32f14426 gl.buffers%s
+D gl-culling.ads	20200619120920 1388c76d gl.culling%s
+D gl-enums.ads		20200619120920 1e63d77d gl.enums%s
+D gl-enums-getter.ads	20200620022306 7dddfe15 gl.enums.getter%s
+D gl-enums-textures.ads	20200619120920 f511732f gl.enums.textures%s
+D gl-errors.ads		20200619120920 88025aab gl.errors%s
+D gl-fixed.ads		20200619120920 d71048d5 gl.fixed%s
+D gl-fixed-lighting.ads	20200620022306 1716cd7f gl.fixed.lighting%s
+D gl-fixed-textures.ads	20200619120920 e9f29cd5 gl.fixed.textures%s
+D gl-framebuffer.ads	20200620022306 29e962e0 gl.framebuffer%s
+D gl-low_level.ads	20200619120920 3e559055 gl.low_level%s
+D gl-low_level-enums.ads  20200620022306 04ba208e gl.low_level.enums%s
+D gl-matrices.ads	20200619120920 7eb1e31d gl.matrices%s
+D gl-objects.ads	20200619120920 0f493599 gl.objects%s
+D gl-objects-buffers.ads  20200620022306 45102380 gl.objects.buffers%s
+D gl-objects-buffers.adb  20200620022306 63a0b85c gl.objects.buffers%b
+D gl-objects-framebuffers.ads  20201212102516 3e8de3b9 gl.objects.framebuffers%s
+D gl-objects-lists.ads	20200619120920 96b9f2bc gl.objects.lists%s
+D gl-objects-programs.ads  20200620022306 793f7946 gl.objects.programs%s
+D gl-objects-renderbuffers.ads  20200619120920 1fe29010 gl.objects.renderbuffers%s
+D gl-objects-shaders.ads  20200620022306 9f6d1d96 gl.objects.shaders%s
+D gl-objects-shaders-lists.ads  20200619120920 eb291c74 gl.objects.shaders.lists%s
+D gl-objects-textures.ads  20201213001224 7d05900d gl.objects.textures%s
+D gl-objects-textures-targets.ads  20200619120920 9820857c gl.objects.textures.targets%s
+D gl-objects-textures-with_1d_loader.ads  20200619120920 256e852d gl.objects.textures.with_1d_loader%s
+D gl-objects-textures-with_2d_loader.ads  20200619120920 5229c7ea gl.objects.textures.with_2d_loader%s
+D gl-objects-textures-with_3d_loader.ads  20200619120920 efdb0c4a gl.objects.textures.with_3d_loader%s
+D gl-objects-vertex_arrays.ads  20200619120920 aec58335 gl.objects.vertex_arrays%s
+D gl-pixels.ads		20200619120920 0629bde8 gl.pixels%s
+D gl-rasterization.ads	20200620022306 80a7de53 gl.rasterization%s
+D gl-text.ads		20200619120920 6c1a0156 gl.text%s
+D gl-toggles.ads	20200620022306 af19f39b gl.toggles%s
+D gl-types.ads		20200619120920 6bd15da3 gl.types%s
+D gl-types-colors.ads	20200619120920 323d62ec gl.types.colors%s
+D gl-uniforms.ads	20200619120920 463cde62 gl.uniforms%s
+D gl-vectors.ads	20200619120920 236bf575 gl.vectors%s
+D interfac.ads		20200228061809 5ab55268 interfaces%s
+D i-c.ads		20200228061809 c624fa43 interfaces.c%s
+D i-cpoint.ads		20200228061809 ee8a93ec interfaces.c.pointers%s
+D i-cstrin.ads		20200228061809 341d0ddf interfaces.c.strings%s
+D i-cstrea.ads		20200228061809 e53d8b8e interfaces.c_streams%s
+D system.ads		20200228061809 085b6ffb system%s
+D s-atacco.ads		20200228061809 4c36d12f system.address_to_access_conversions%s
+D s-atocou.ads		20200228061809 b45c2d8d system.atomic_counters%s
+D s-crtl.ads		20200228061809 0ebbdb71 system.crtl%s
+D s-exctab.ads		20200228061809 54135002 system.exception_table%s
+D s-ficobl.ads		20200228061809 078245e4 system.file_control_block%s
+D s-finmas.ads		20200228061809 7811a767 system.finalization_masters%s
+D s-finroo.ads		20200228061809 4ff27390 system.finalization_root%s
+D s-imenne.ads		20200228061809 614c06c0 system.img_enum_new%s
+D s-memory.ads		20200228061809 597d6634 system.memory%s
+D s-multip.ads		20200228061809 38ac9f73 system.multiprocessors%s
+D s-oscons.ads		20200430101511 49f7716a system.os_constants%s
+D s-osinte.ads		20200228061809 01b3ad47 system.os_interface%s
+D s-parame.ads		20200228061809 4752c4cb system.parameters%s
+D s-pooglo.ads		20200228061809 ede33ef8 system.pool_global%s
+D s-secsta.ads		20200327060539 9b3ab94b system.secondary_stack%s
+D s-soflin.ads		20200228061809 a7318a92 system.soft_links%s
+D s-stache.ads		20200228061809 a37c21ec system.stack_checking%s
+D s-stausa.ads		20200228061809 017a0a05 system.stack_usage%s
+D s-stalib.ads		20200228061809 6b7a13f2 system.standard_library%s
+D s-stalib.adb		20200228061809 f2fe2716 system.standard_library%b
+D s-stoele.ads		20200228061809 2dc34a04 system.storage_elements%s
+D s-stopoo.ads		20200313060446 e9fa2dd8 system.storage_pools%s
+D s-stposu.ads		20200317060514 e251976f system.storage_pools.subpools%s
+D s-stratt.ads		20200424050625 9a2744e9 system.stream_attributes%s
+D s-tasinf.ads		20200228061809 801abd01 system.task_info%s
+D s-taspri.ads		20200228061809 f40ac08d system.task_primitives%s
+D s-taskin.ads		20200228061809 88fba9ad system.tasking%s
+D s-traent.ads		20200228061809 005bf670 system.traceback_entries%s
+D s-unstyp.ads		20200319060539 5ecf7212 system.unsigned_types%s
+D s-wchcon.ads		20200228061809 1b7d22d2 system.wch_con%s
+G a e
+G c b b b [b font_manager 16 1 none]
+G c Z s b [build_font font_manager 9 15 none]
+G c Z s b [initialize font_manager 10 15 none]
+G c Z s b [render_text font_manager 11 15 none]
+G c Z b b [initialize_font_data font_manager 25 13 none]
+G c Z b b [load_vertex_bufferR font_manager__load_vertex_bufferGP765 27 14 none]
+G c Z b b [load_vertex_buffer font_manager 27 14 none]
+G c Z b b [setup_buffer font_manager 29 14 none]
+G c Z b b [setup_font font_manager 30 14 none]
+G c Z b b [render font_manager 78 14 none]
+G r s renderer_reference [b font_manager 16 1 none] [renderer_referenceIP gl__text 103 9 none]
+G r s vertex_array_object [b font_manager 16 1 none] [vertex_array_objectIP gl__objects__vertex_arrays 27 9 none]
+G r s buffer [b font_manager 16 1 none] [bufferIP gl__objects__buffers 175 9 none]
+G r s texture [b font_manager 16 1 none] [textureIP gl__objects__textures 222 9 none]
+G r i none [b font_manager 16 1 none] [load_to_buffer gl__objects__buffers 44 14 none]
+G r c none [initialize font_manager 10 15 none] [initialize_id gl__objects 22 14 none]
+G r c none [initialize font_manager 10 15 none] [bind gl__objects__vertex_arrays 8 14 none]
+G r c none [initialize font_manager 10 15 none] [bind gl__objects__buffers 35 14 none]
+G r c none [initialize font_manager 10 15 none] [bind gl__objects__textures 180 14 none]
+G r s library_reference [initialize font_manager 10 15 none] [library_referenceIP ft 114 9 none]
+G r s face_reference [initialize font_manager 10 15 none] [face_referenceIP ft__faces 68 9 none]
+G r l face_reference [initialize font_manager 10 15 none] [face_referenceDI ft__faces 68 9 none]
+G r k face_reference [initialize font_manager 10 15 none] [face_referenceDF ft__faces 68 9 none]
+G r s shader_program_reference [initialize font_manager 10 15 none] [shader_program_referenceIP gl__text 77 9 none]
+G r l shader_program_reference [initialize font_manager 10 15 none] [shader_program_referenceDI gl__text 77 9 none]
+G r k shader_program_reference [initialize font_manager 10 15 none] [shader_program_referenceDF gl__text 77 9 none]
+G r s renderer_reference [initialize font_manager 10 15 none] [renderer_referenceIP gl__text 103 9 none]
+G r c none [initialize font_manager 10 15 none] [init ft 32 14 none]
+G r c none [initialize font_manager 10 15 none] [create gl__text 39 14 none]
+G r c none [initialize font_manager 10 15 none] [created gl__text 43 13 none]
+G r c none [initialize font_manager 10 15 none] [new_face ft__faces 30 14 none]
+G r c none [initialize font_manager 10 15 none] [set_pixel_sizes ft__faces 53 14 none]
+G r c none [initialize font_manager 10 15 none] [set_unpack_alignment gl__pixels 129 14 none]
+G r c none [initialize font_manager 10 15 none] [create gl__text 46 14 none]
+G r d renderer_reference [initialize font_manager 10 15 none] [adjust gl__text 107 25 none]
+G r e renderer_reference [initialize font_manager 10 15 none] [finalize gl__text 108 25 none]
+G r c none [render_text font_manager 11 15 none] [created gl__text 60 13 none]
+G r c none [render_text font_manager 11 15 none] [initialized gl__objects 30 13 none]
+G r c none [render_text font_manager 11 15 none] [to_texture gl__text 68 13 none]
+G r e gl_object [render_text font_manager 11 15 none] [finalize gl__objects 78 25 none]
+G r c none [render_text font_manager 11 15 none] [use_program gl__objects__programs 116 14 none]
+G r c none [render_text font_manager 11 15 none] [set_single gl__uniforms 14 14 none]
+G r c none [render_text font_manager 11 15 none] [set_single gl__uniforms 26 14 none]
+G r c none [render_text font_manager 11 15 none] [calculate_dimensions gl__text 62 14 none]
+G r c none [render_text font_manager 11 15 none] [bind gl__objects__vertex_arrays 8 14 none]
+G r c none [render_text font_manager 11 15 none] [bind gl__objects__buffers 35 14 none]
+G r c none [render_text font_manager 11 15 none] [raise_exception_on_opengl_error gl 43 14 none]
+G r c none [render_text font_manager 11 15 none] [state gl__toggles 38 13 none]
+G r c none [render_text font_manager 11 15 none] [blend_func_src_alpha gl__blending 33 13 none]
+G r c none [render_text font_manager 11 15 none] [set gl__toggles 37 14 none]
+G r c none [render_text font_manager 11 15 none] [set_blend_func gl__blending 22 14 none]
+G r c none [render_text font_manager 11 15 none] [set_active_unit gl__objects__textures 195 14 none]
+G r c none [render_text font_manager 11 15 none] [bind gl__objects__textures 180 14 none]
+G r c none [render_text font_manager 11 15 none] [set_int gl__uniforms 32 14 none]
+G r c none [render_text font_manager 11 15 none] [enable_vertex_attrib_array gl__attributes 45 14 none]
+G r c none [render_text font_manager 11 15 none] [set_vertex_attrib_pointer gl__attributes 31 14 none]
+G r c none [render_text font_manager 11 15 none] [draw_arrays gl__objects__vertex_arrays 10 14 none]
+G r c none [render_text font_manager 11 15 none] [disable_vertex_attrib_array gl__attributes 46 14 none]
+G r s library_reference [initialize_font_data font_manager 25 13 none] [library_referenceIP ft 114 9 none]
+G r s face_reference [initialize_font_data font_manager 25 13 none] [face_referenceIP ft__faces 68 9 none]
+G r l face_reference [initialize_font_data font_manager 25 13 none] [face_referenceDI ft__faces 68 9 none]
+G r k face_reference [initialize_font_data font_manager 25 13 none] [face_referenceDF ft__faces 68 9 none]
+G r s shader_program_reference [initialize_font_data font_manager 25 13 none] [shader_program_referenceIP gl__text 77 9 none]
+G r l shader_program_reference [initialize_font_data font_manager 25 13 none] [shader_program_referenceDI gl__text 77 9 none]
+G r k shader_program_reference [initialize_font_data font_manager 25 13 none] [shader_program_referenceDF gl__text 77 9 none]
+G r s renderer_reference [initialize_font_data font_manager 25 13 none] [renderer_referenceIP gl__text 103 9 none]
+G r c none [initialize_font_data font_manager 25 13 none] [init ft 32 14 none]
+G r c none [initialize_font_data font_manager 25 13 none] [create gl__text 39 14 none]
+G r c none [initialize_font_data font_manager 25 13 none] [created gl__text 43 13 none]
+G r c none [initialize_font_data font_manager 25 13 none] [new_face ft__faces 30 14 none]
+G r c none [initialize_font_data font_manager 25 13 none] [set_pixel_sizes ft__faces 53 14 none]
+G r c none [initialize_font_data font_manager 25 13 none] [set_unpack_alignment gl__pixels 129 14 none]
+G r c none [initialize_font_data font_manager 25 13 none] [create gl__text 46 14 none]
+G r d renderer_reference [initialize_font_data font_manager 25 13 none] [adjust gl__text 107 25 none]
+G r c none [load_vertex_bufferR font_manager__load_vertex_bufferGP765 27 14 none] [raise_exception_on_opengl_error gl 43 14 none]
+G r c none [setup_buffer font_manager 29 14 none] [calculate_dimensions gl__text 62 14 none]
+G r c none [setup_buffer font_manager 29 14 none] [bind gl__objects__vertex_arrays 8 14 none]
+G r c none [setup_buffer font_manager 29 14 none] [bind gl__objects__buffers 35 14 none]
+G r c none [setup_buffer font_manager 29 14 none] [raise_exception_on_opengl_error gl 43 14 none]
+G r c none [setup_font font_manager 30 14 none] [new_face ft__faces 30 14 none]
+G r c none [setup_font font_manager 30 14 none] [set_pixel_sizes ft__faces 53 14 none]
+G r c none [setup_font font_manager 30 14 none] [set_unpack_alignment gl__pixels 129 14 none]
+G r c none [render font_manager 78 14 none] [state gl__toggles 38 13 none]
+G r c none [render font_manager 78 14 none] [blend_func_src_alpha gl__blending 33 13 none]
+G r c none [render font_manager 78 14 none] [set gl__toggles 37 14 none]
+G r c none [render font_manager 78 14 none] [set_blend_func gl__blending 22 14 none]
+G r c none [render font_manager 78 14 none] [set_active_unit gl__objects__textures 195 14 none]
+G r c none [render font_manager 78 14 none] [bind gl__objects__textures 180 14 none]
+G r c none [render font_manager 78 14 none] [set_int gl__uniforms 32 14 none]
+G r c none [render font_manager 78 14 none] [enable_vertex_attrib_array gl__attributes 45 14 none]
+G r c none [render font_manager 78 14 none] [set_vertex_attrib_pointer gl__attributes 31 14 none]
+G r c none [render font_manager 78 14 none] [draw_arrays gl__objects__vertex_arrays 10 14 none]
+G r c none [render font_manager 78 14 none] [disable_vertex_attrib_array gl__attributes 46 14 none]
+X 1 ada.ads
+16K9*Ada 20e8 17|2r6 2r23
+X 11 a-iteint.ads
+24h9 Forward_Iterator
+32h9 Reversible_Iterator<24R9[6|70]>
+X 14 a-textio.ads
+57K13*Text_IO 727e16 17|2w10 2r27
+508U14*Put_Line 17|121s13 126s13 138s10
+X 16 font_manager.ads
+7K9*Font_Manager 20l5 20e17 17|16b14 191l5 191t17
+9U15*Build_Font 17|36b15 39l9 39t19
+10U15*Initialize 17|43b14 53l8 53t18
+11U15*Render_Text 11>28 12>28 12>45 12>48 12>51 13>28 14>28 14>40 15>28 16>28
+. 17|111b14 140l8 140t19
+11r28 Render_Program{43|21R9} 17|111b27 129r40
+12a28 Text{string} 17|112b27 123r71 133r21
+12f45 X{57|31F9} 17|112b70 133r27
+12f48 Y{57|31F9} 17|112b73 133r30
+12f51 Scale{57|31F9} 17|112b76 133r33
+13a28 Colour{58|15A9} 17|113b27 124r44 124r56 124r68 130r42 130r54 130r66
+14i28 Texture_ID{59|9I9} 17|114b27 134r31
+14i40 Projection_Matrix_ID{59|9I9} 17|114b39 131r31
+15i28 Colour_ID{59|9I9} 17|115b27 130r31
+16a28 Projection_Matrix{21|65A9[57|103]} 17|116b27 131r53
+18X5*Texture_Test_Exception 17|70r15
+X 17 font_manager.adb
+18r4 Renderer_Ref{55|31R9} 52m7 120r14 123r43 159r29
+19r4 Vertex_Array{52|6R9} 45m7 45r7 46r7 173r7
+20r4 Vertex_Buffer{39|32R9} 47m7 47r7 48r45 174r26
+21r4 String_Texture{47|178R9} 49m7 49r7 50r52 122r13 123m13 134r15
+22i4 Triangles_Per_Quad{57|19I9} 90r64 148r58
+23a4 Font_File_1{string} 52r45
+25V13 Initialize_Font_Data{55|31R9} 25>35 52s23 57b13 74l8 74t28
+25a35 Font_File{string} 57b35 67r43
+27U14 Load_Vertex_Buffer[39|44] 175s7 40|94b14
+29U14 Setup_Buffer 29>28 29>43 29>46 29>49 133s7 144b14 176l8 176t20
+29a28 Text{string} 144b28 159r43
+29f43 X{57|31F9} 144b43 149r48
+29f46 Y{57|31F9} 144b46 160r18 161r16
+29f49 Scale{57|31F9} 144b49 161r35 162r43
+30U14 Setup_Font 30>26 31<26 32>26 67s9 180b14 187l8 187t18
+30r26 theLibrary{18|14R9} 180b26 184r26
+31r26 Face_Ptr{19|8R9} 181b26 184m52 185r33
+32a26 Font_File{string} 182b26 184r38
+59r7 theLibrary{18|14R9} 64m7 64r7 67r21
+60r7 Face_Ptr{19|8R9} 67m33 68r51
+61r7 Shader_Ref{55|25R9} 65m23 65r23 66r27 68r39
+62r7 Renderer_Ref{55|31R9} 68m25 68r25 73r14
+78U14 Render 78b14 78>22 79>22 107l8 107t14 134s7
+78r22 String_Texture{47|178R9} 95r24
+79i22 Texture_ID{59|9I9} 96r28
+83e7 Blend_State{56|9E9} 92r41
+85e7 Src_Alpha_Blend{24|12E9} 93r35
+87e7 One_Minus_Src_Alpha_Blend{24|12E9} 93r52
+89i7 Num_Components{57|19I9} 100r62
+90i7 Num_Vertices{57|19I9} 104r64
+148i7 Num_Vertices{57|19I9} 156r57
+149f7 X_Start{57|31F9} 162r16 165r14 167r14 169r14
+150f7 X_End{57|31F9} 162m7 166r14 170r14 171r14
+151i7 Width{55|34I9} 159m49 162r34
+152i7 Base{55|34I9} 159m56 160r30
+153f7 S_Base{57|31F9} 160m7 165r23 166r23 171r23
+154i7 Top{55|34I9} 159m62 161r28
+155f7 S_Top{57|31F9} 161m7 167r23 169r23 170r23
+156a7 Vertex_Data{21|82A9[57|103]} 164m7 175r41
+X 18 ft.ads
+10K9*FT 17|13w6 14r6 30r39 31r43 59r22 60r22 180r39 181r43 184r7 185r7 18|300e7
+14R9*Library_Reference<9|43R9> 17|30r42 59r25 180r42 18|116e14
+32U14*Init 17|64s18
+X 19 ft-faces.ads
+4K12*Faces 17|14w9 31r46 60r25 181r46 184r10 185r10 19|169e13
+8R9*Face_Reference<9|43R9> 17|31r52 60r31 181r52 19|74e14
+30U14*New_Face 17|184s16
+53U14*Set_Pixel_Sizes 17|185s16
+X 20 gl.ads
+6K9*GL 16|2r6 3r6 4r6 5r6 11r45 12r59 13r37 15r40 16r48 17|4r6 5r6 6r6 7r6
+. 8r6 9r6 10r6 11r6 18r27 19r27 20r27 21r27 22r36 26r42 28r6 28r41 29r57
+. 48r7 50r7 58r42 61r22 62r22 65r7 66r10 68r9 78r39 79r35 80r11 81r11 83r44
+. 84r37 84r55 85r45 86r37 87r45 88r37 89r44 90r44 92r7 92r23 93r7 94r7 96r7
+. 98r7 99r7 101r62 104r7 105r7 111r62 112r88 113r62 114r62 115r62 116r62
+. 117r11 118r11 129r7 130r7 131r7 144r57 145r11 146r11 147r11 148r38 186r7
+. 186r39 20|46e7
+X 21 gl-algebra.ads
+10+9 Element_Type
+12V19 "+"{10+9} 37|7i19 60|7i19
+13V19 "-"{10+9} 37|8i19 60|8i19
+14V19 "-"{10+9} 37|9i19 60|9i19
+15V19 "*"{10+9} 37|10i19 60|10i19
+16V19 "/"{10+9} 60|11i19
+34A9*Vector4<60|15A9[29[57|103]]>(60|6F9[29[57|103]])<20|25E9>
+65A9*Matrix4<37|20A9[59[57|103]]>(37|6F9[59[57|103]])<20|25E9><20|25E9> 16|16r65[57|103]
+. 17|116r79[57|103]
+82A9*Vector4_Array(34A9[57|103])<57|19I9> 17|156r37[57|103]
+105K12*Vector4_Pointers[63|44] 17|28r58[57|103]
+X 23 gl-attributes.ads
+6K12*Attributes 17|4w9 98r10 99r10 105r10 23|90e18
+11M9*Attribute<57|28M9>
+31U14*Set_Vertex_Attrib_Pointer 17|99s21
+31m41 Index{11M9} 17|99r48
+32i41 Count{57|66I12} 17|100r48
+33e41 Kind{57|46E9} 17|101r48
+34b41 Normalized{boolean} 17|102r48
+35i41 Stride{57|22I12} 17|103r48
+35i49 Offset{57|22I12} 17|103r65
+45U14*Enable_Vertex_Attrib_Array 17|98s21
+46U14*Disable_Vertex_Attrib_Array 17|105s21
+X 24 gl-blending.ads
+9K12*Blending 17|5w9 85r48 86r40 87r48 88r40 93r10 24|79e16
+12E9*Blend_Factor 17|85r57 87r57 24|18e47
+13n26*One_Minus_Src_Alpha{12E9} 17|88r49
+22U14*Set_Blend_Func 17|93s19
+33V13*Blend_Func_Src_Alpha{12E9} 17|86s49
+X 37 gl-matrices.ads
+20A9*Matrix(57|31F9)<20|25E9><20|25E9>
+X 38 gl-objects.ads
+10K12*Objects 16|2r9 11r48 17|6r9 7r9 8r9 19r30 20r30 21r30 28r9 48r10 50r10
+. 78r42 80r14 94r10 104r10 111r65 129r10 145r14 38|85e15
+22U14*Initialize_Id 17|45s20 47s21 49s22
+30V13*Initialized{boolean} 17|122s28
+X 39 gl-objects-buffers.ads
+10K20*Buffers 17|6w17 20r38 28r17 48r18 145r22 39|210e23
+15n26*Dynamic_Draw{13E9} 17|175r54
+32R9*Buffer<38|17R9> 17|20r46 39|175e49
+35U14*Bind 17|48s39 174s20
+44u14*Load_To_Buffer 17|28r25
+133r4*Array_Buffer{30R9} 17|48r26 174r7 175r27
+X 43 gl-objects-programs.ads
+11K20*Programs 16|2w17 11r56 17|111r73 129r18 43|183e24
+21R9*Program<38|17R9> 16|11r65 17|111r82 43|140e50
+116U14*Use_Program 17|129s27
+X 47 gl-objects-textures.ads
+9K20*Textures 17|8r17 21r38 50r18 78r50 80r22 94r18 47|233e24
+178R9*Texture<38|17R9> 17|21r47 78r59 47|222e50
+180U14*Bind 17|50s46 95s18
+195U14*Set_Active_Unit 17|94s27
+X 48 gl-objects-textures-targets.ads
+8K29*Targets 17|8w26 50r27 80r31 48|143e32
+41r4*Texture_2D{50|20R9[16]} 17|50r35 95r7
+X 49 gl-objects-textures-with_1d_loader.ads
+5R9 Base<47|60R9>
+X 50 gl-objects-textures-with_2d_loader.ads
+5R9 Base<47|60R9>
+9R9*Target<47|108R9>
+20R9*Fillable_Target<9R9[48|16]>
+X 51 gl-objects-textures-with_3d_loader.ads
+5R9 Base<47|60R9>
+9R9*Target<47|108R9>
+X 52 gl-objects-vertex_arrays.ads
+4K20*Vertex_Arrays 17|7w17 19r38 104r18 52|38e29
+6R9*Vertex_Array_Object<38|17R9> 17|19r52 52|27e62
+8U14*Bind 17|46s20 173s20
+10U14*Draw_Arrays 17|104s32
+X 53 gl-pixels.ads
+8K12*Pixels 17|9w9 186r10 186r42 53|386e14
+102n23*Bytes{102E9} 17|186r49
+129U14*Set_Unpack_Alignment 17|186s17
+X 55 gl-text.ads
+14K12*Text 17|10w9 18r30 26r45 58r45 61r25 62r25 65r10 66r13 68r12 117r14
+. 146r14 55|109e12
+25R9*Shader_Program_Reference 17|61r30 55|82e14
+31R9*Renderer_Reference<9|43R9> 17|18r35 26r50 58r50 62r30 55|105e14
+33A12*UTF_8_String{string}<integer> 17|123r57
+34I9*Pixel_Difference<62|35I9> 17|151r29 152r29 154r29
+39U14*Create 17|65s15
+43V13*Created{boolean} 17|66s18
+46U14*Create 17|68s17
+60V13*Created{boolean} 17|120s27
+62U14*Calculate_Dimensions 17|159s7
+68V13*To_Texture{47|178R9} 17|123s31
+X 56 gl-toggles.ads
+6K12*Toggles 17|11w9 83r47 84r40 84r58 92r10 92r26 56|123e15
+9E9*Toggle_State 17|83r55 56|9e44
+14n20*Blend{11E9} 17|84r66 92r34
+37U14*Set 17|92s18
+38V13*State{9E9} 17|84s48
+X 57 gl-types.ads
+8K12*Types 16|3w9 4r9 12r62 13r40 16r51 17|22r39 28r44 29r60 81r14 89r47
+. 90r47 101r65 112r91 113r65 116r65 118r14 144r60 147r14 148r41 57|178e13
+19I9*Int<62|35I9> 17|22r45 89r53 90r53 148r47
+22I12*Size{19I9}
+28M9*UInt<62|44M9>
+31F9*Single<62|66F9> 16|12r68 17|29r66 112r97 144r66 149r38 150r29 153r29
+. 155r29 160r22 161r20 162r26
+48n26*Single_Type{46E9} 17|101r71
+55n29*Triangle_Strip{54E9} 17|104r45
+66I12*Component_Count{19I9}
+103K12*Singles[21|18] 16|16r57 17|28r50 116r71 156r29
+X 58 gl-types-colors.ads
+6K18*Colors 16|4w15 13r46 17|113r71 118r20 58|27e20
+9n25*R{9E9} 17|124r52 130r50
+9n28*G{9E9} 17|124r64 130r62
+9n31*B{9E9} 17|124r76 130r74
+12F12*Component{57|31F9}
+15A9*Basic_Color(12F12)<9E9> 16|13r53 17|113r78
+X 59 gl-uniforms.ads
+6K12*Uniforms 16|5w9 15r43 17|79r38 96r10 114r65 115r65 130r10 131r10 59|74e16
+9I9*Uniform<57|19I9> 16|15r52 17|79r47 114r74 115r74
+14U14*Set_Single 17|130s19
+26U14*Set_Single 17|131s19
+32U14*Set_Int 17|96s19
+X 60 gl-vectors.ads
+15A9*Vector(57|31F9)<20|25E9>
+X 62 i-c.ads
+35I9*int<integer>
+44M9*unsigned
+66F9*C_float<float>
+X 66 system.ads
+67M9*Address
+X 75 s-memory.ads
+53V13*Alloc{66|67M9} 103i<c,__gnat_malloc>22
+68U14*Free 104i<c,__gnat_free>22
+76V13*Realloc{66|67M9} 105i<c,__gnat_realloc>22
+X 84 s-stausa.ads
+208U14*Initialize 209i<c,__gnat_stack_usage_initialize>22
+273U14*Output_Results 277i<c,__gnat_stack_usage_output_results>22
+X 86 s-stalib.adb
+93U14 Break_Start 94i<c,__gnat_break_start>22
+

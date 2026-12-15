@@ -1,0 +1,40 @@
+V "GNAT Lib v2020"
+A -gnatA
+A -gnat12
+A -gnatwa
+A -gnatwl
+A -gnatwe
+A -fstack-check=specific
+A -gnaty3
+A -gnatya
+A -gnatyb
+A -gnatyc
+A -gnatye
+A -gnatyf
+A -gnatyh
+A -gnatyi
+A -gnatyk
+A -gnatyl
+A -gnatym
+A -gnatyN
+A -gnatyp
+A -gnatyr
+A -gnatyt
+A -gnatc
+A -mtune=core2
+A -mmacosx-version-min=10.15.0
+A -fPIC
+P NO FX
+
+RN
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_ELABORATION_CODE
+
+U levels_manager%s	levels_manager.ads	238c537b EE OO PK
+
+D levels_manager.ads	20210518022057 238c537b levels_manager%s
+G a Z
+X 1 levels_manager.ads
+2K9*Levels_Manager 6l5 6e19
+4U15*Next_Level
+
