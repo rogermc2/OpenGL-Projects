@@ -14,10 +14,11 @@ with Utilities;
 procedure Game_Loop (Main_Window : in out Glfw.Windows.Window) is
 
    procedure Render is
+      use Utilities;
       Back_Colour : constant GL.Types.Colors.Color := (1.0, 1.0, 1.0, 1.0);
    begin
-      Utilities.Clear_Background_Colour_And_Depth (Back_Colour);
-      Clear_Colour_Buffer_And_Depth (Back_Colour);
+      Clear_Background_Colour_And_Depth (Back_Colour);
+      Clear_Colour_Buffer_And_Depth;
 
    exception
       when others =>
@@ -34,14 +35,14 @@ begin
       Render;
       Glfw.Windows.Context.Swap_Buffers (Main_Window'Access);
       Glfw.Input.Poll_Events;
-      Running := Running and not
-          (Main_Window.Key_State (Glfw.Input.Keys.Escape) = Glfw.Input.Pressed);
-      Running := Running and not Main_Window.Should_Close;
+      Running := Running and then not
+         (Main_Window.Key_State (Glfw.Input.Keys.Escape) = Glfw.Input.Pressed);
+      Running := Running and then not Main_Window.Should_Close;
    end loop;
 
 exception
    when others =>
       Put_Line ("An exception occurred in Game_Loop.");
       raise;
-      
+
 end Game_Loop;

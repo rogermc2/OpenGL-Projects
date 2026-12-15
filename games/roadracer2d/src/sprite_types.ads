@@ -23,7 +23,7 @@ package Sprite_Types is
       Right  : Single := 0.0;
    end record;
 
-   package Textures_Container is new   
+   package Textures_Container is new
       Ada.Containers.Vectors (Positive, Texture);
    subtype Texture_List is Textures_Container.Vector;
 
@@ -48,17 +48,8 @@ package Sprite_Types is
       Use_Transparency   : Boolean := False;
    end record;
 
-   package Sprites_Container is new   
+   package Sprites_Container is new
       Ada.Containers.Vectors  (Positive, Sprite_Data);
    subtype Sprite_List is Sprites_Container.Vector;
-
-   --  type Robot_Sprites is record
-   --     Robot_Left        : Sprite_Data;
-   --     Robot_Right       : Sprite_Data;
-   --     Robot_Right_Strip : Sprite_Data;
-   --     Robot_Left_Strip  : Sprite_Data;
-   --     Background        : Sprite_Data;
-   --     Player            : Sprite_Data;
-   --  end record;
-   
+ 
 end Sprite_Types;

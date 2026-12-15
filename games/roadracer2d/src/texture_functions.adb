@@ -11,7 +11,8 @@ with GL.Types; use GL.Types;
 
 package body Texture_Functions is
 
-   procedure Add_Texture (Sprite : in out Sprite_Data; File_Name : String; Use_Transparency : Boolean := False) is
+   procedure Add_Texture (Sprite : in out Sprite_Data; File_Name : String;
+       Use_Transparency : Boolean := False) is
       use Ada.Containers;
       use GL.Objects.Textures.Targets;
       Sprite_Texture : GL.Objects.Textures.Texture;
@@ -22,7 +23,7 @@ package body Texture_Functions is
       Texture_Format => GL.Pixels.RGBA,
       Try_TGA       => False);
 
-   -- Use Nearest for crisp pixel art, or Linear for smooth sprites
+   --  Use Nearest for crisp pixel art, or Linear for smooth sprites
       GL.Objects.Textures.Targets.Texture_2D.Set_Minifying_Filter
       (GL.Objects.Textures.Nearest);
       GL.Objects.Textures.Targets.Texture_2D.Set_Magnifying_Filter
@@ -30,13 +31,14 @@ package body Texture_Functions is
 
       Sprite.Textures.Append (Sprite_Texture);
       Sprite.Texture_Index := Sprite.Textures.Last_Index;
-      Sprite.Is_Sprite_Sheet := Sprite.Textures.Length = 1 and then 
+      Sprite.Is_Sprite_Sheet := Sprite.Textures.Length = 1 and then
            Sprite.Num_Frames > 1;
       Sprite.Use_Transparency := Use_Transparency;
 
    end Add_Texture;
 
-   procedure Load_Textures  (Main_Window : Glfw.Windows.Window; Sprites : in out Sprite_List; Player : out Sprite_Data) is
+   procedure Load_Textures (Main_Window : Glfw.Windows.Window;
+      Sprites : in out Sprite_List; Player : out Sprite_Data) is
       Vel       : constant Single := 50.0;
       theWindow : aliased Glfw.Windows.Window := Main_Window;
       aSprite   : Sprite_Data;
