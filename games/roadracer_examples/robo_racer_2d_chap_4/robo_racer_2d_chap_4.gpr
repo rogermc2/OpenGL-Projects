@@ -3,7 +3,7 @@ with "/System/Volumes/Data/Ada_Source/OpenGLAda/opengl-glfw/opengl-glfw";
 
 project Robo_Racer_2d_Chap_4 is
 
-   for Source_Dirs use ("src/", "config/", "../../../common/src");
+   for Source_Dirs use ("src/", "config/", "../../../common");
    for Object_Dir use "obj/" & Robo_Racer_2d_Chap_4_Config.Build_Profile;
    for Create_Missing_Dirs use "True";
    for Exec_Dir use ".";

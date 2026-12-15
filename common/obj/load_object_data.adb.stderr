@@ -1,3 +1,0 @@
-load_object_data.adb:121:28: warning: formal parameter "Vertices" is not referenced
-load_object_data.adb:122:28: warning: formal parameter "UVs" is not referenced
-load_object_data.adb:123:28: warning: formal parameter "Normals" is not referenced

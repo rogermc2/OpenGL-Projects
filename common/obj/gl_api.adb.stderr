@@ -1,1 +1,0 @@
-gl_api.adb:17:37: no selector "Kind" for private type "Framebuffer_Target" defined at gl-objects-framebuffers.ads:32
