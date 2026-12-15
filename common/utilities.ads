@@ -67,7 +67,8 @@ package Utilities is
       (Name : String; anArray : GL.Types.Ints.Vector2_Array);
    procedure Print_GL_Array2
       (Name : String; anArray : GL.Types.Singles.Vector2_Array);
-   procedure Print_GL_Array3 (Name : String; anArray : GL.Types.Ints.Vector3_Array);
+   procedure Print_GL_Array3
+      (Name : String; anArray : GL.Types.Ints.Vector3_Array);
    procedure Print_GL_Array3
     (Name : String; anArray : GL.Types.Singles.Vector3_Array);
    procedure Print_GL_Array4

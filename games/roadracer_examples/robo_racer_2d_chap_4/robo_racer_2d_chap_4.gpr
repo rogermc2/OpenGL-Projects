@@ -16,6 +16,12 @@ project Robo_Racer_2d_Chap_4 is
    package Binder is
       for Switches ("Ada") use ("-Es"); --  Symbolic traceback
    end Binder;
+   
+   package Linker is
+      for Switches ("Ada") use
+      ("-Wl,-syslibroot,/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+         "-F/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks");
+   end Linker;
 
    package Install is
       for Artifacts (".") use ("share");

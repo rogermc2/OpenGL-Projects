@@ -1,1 +1,7 @@
 robo_racer_5
+/obj/
+/bin/
+/alire/
+/config/
+.DS_Store
+*/.DS_Store

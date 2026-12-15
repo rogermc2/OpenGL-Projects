@@ -63,7 +63,7 @@ package body Quaternions is
    function "*" (Left : Quaternion; Right : GL.Types.Singles.Vector3)
     return Quaternion is
       use GL;
-      Q4 : constant Quaternion := 
+      Q4 : constant Quaternion :=
          (Real (Right (X)), Real (Right (Y)), Real (Right (Z)), 0.0);
    begin
       return Left * Q4;

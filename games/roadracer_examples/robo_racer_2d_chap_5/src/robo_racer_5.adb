@@ -1,6 +1,6 @@
 -- Program Robo_Racer Chapter 5
--- Author Roger Mc Murtrie
--- Created 14 May 2021
+--  Author Roger Mc Murtrie
+--  Created 14 May 2021
 
 with Ada.Exceptions; use Ada.Exceptions;
 with Ada.Text_IO; use Ada.Text_IO;
@@ -28,4 +28,5 @@ exception
     when anError :  others =>
         Put_Line ("An exception occurred in Robo_Racer_5.");
         Put_Line (Exception_Information (anError));
+
 end Robo_Racer_5;

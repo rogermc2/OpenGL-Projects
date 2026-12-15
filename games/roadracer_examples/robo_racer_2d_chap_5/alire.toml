@@ -1,0 +1,14 @@
+name = "robo_racer_2d_chap_5"
+description = ""
+version = "0.1.0-dev"
+
+authors = ["Roger"]
+maintainers = ["Roger <rogermc@iinet.net.au>"]
+licenses = "MIT OR Apache-2.0 WITH LLVM-exception"
+website = ""
+tags = []
+
+executables = ["robo_racer_5"]
+
+[[depends-on]]
+openglada_images = "~0.9.0"
