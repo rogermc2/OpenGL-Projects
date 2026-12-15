@@ -5,6 +5,7 @@ with GL.Blending;
 with GL.Objects.Textures.Targets;
 with GL.Toggles;
 
+with Sprite_Functions;
 with Sprite_Types; use Sprite_Types;
 --  with Sprite_Utilities; use Sprite_Utilities;
 
@@ -142,6 +143,8 @@ package body Sprite_Functions is
       Tex_Width  : constant Single :=
               Single (aSprite.Texture_Index) / Single (aSprite.Num_Frames);
       Tex_Height : constant Single := 1.0;
+      U          : Single := 0.0;
+      V          : Single := 0.0;
    begin
       if aSprite.Is_Visable then
          if aSprite.Use_Transparency then
@@ -152,6 +155,9 @@ package body Sprite_Functions is
 
          GL.Objects.Textures.Targets.Texture_2D.Bind
             (aSprite.Textures.Element (aSprite.Texture_Index));
+            if aSprite.Texture_Index < aSprite.Num_Frames then
+               U := Single (aSprite.Num_Frames) * Tex_Width;
+            end if;
       end if;
 
    end Render;
