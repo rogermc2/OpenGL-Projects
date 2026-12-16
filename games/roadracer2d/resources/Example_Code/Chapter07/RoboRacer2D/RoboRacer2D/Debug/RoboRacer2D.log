@@ -1,3 +1,0 @@
-﻿  RoboRacer2D.cpp
-c:\users\madse\dropbox\opengl book code review\chapter07\roboracer2d\roboracer2d\roboracer2d.cpp(222): warning C4838: conversion from 'const int' to 'BYTE' requires a narrowing conversion
-  RoboRacer2D.vcxproj -> C:\Users\madse\Dropbox\OpenGL Book Code Review\Chapter07\RoboRacer2D\Debug\RoboRacer2D.exe

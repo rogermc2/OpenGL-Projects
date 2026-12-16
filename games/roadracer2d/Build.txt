@@ -1,3 +1,0 @@
-
-In GL.Debug.adb:
-Change Conv.To_Address (Receiver) to Receiver.all'Address).

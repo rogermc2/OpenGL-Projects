@@ -26,8 +26,8 @@ package body Sprite_Manager is
          Texture_Format => GL.Pixels.RGBA, Try_TGA        => True);
       Add_Texture_To_List (aSprite.Textures, aTexture);
 
-      aSprite.Is_Sprite_Sheet := Get_Last_Index (aSprite.Textures) = 1 and
-        aSprite.Num_Frames > 1;
+      aSprite.Is_Sprite_Sheet :=
+         Get_Last_Index (aSprite.Textures) = 1 and then aSprite.Num_Frames > 1;
       aSprite.Use_Transparency := Transparency;
 
    end Add_Texture;
