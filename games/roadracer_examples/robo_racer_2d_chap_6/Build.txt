@@ -1,0 +1,3 @@
+
+let Alire manage openglada_text and its FreeType dependencies automatically by adding the openglada_text crate in your project directory:
+alr with openglada_text

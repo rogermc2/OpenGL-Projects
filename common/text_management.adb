@@ -6,7 +6,7 @@ with GL.Blending;
 with GL.Objects.Buffers;
 with GL.Objects.Vertex_Arrays;
 with GL.Objects.Textures.Targets;
--- with GL.Text;
+with GL.Text;
 with GL.Toggles;
 
 with Maths;
