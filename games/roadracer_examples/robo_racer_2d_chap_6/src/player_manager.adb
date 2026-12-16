@@ -22,12 +22,14 @@ package body Player_Manager is
       return Player_List (Player);
    end Get_Player;
 
-   function Get_Position  (Player : Player_Index) return Sprite_Manager.Point is
+   function Get_Position  (Player : Player_Index)
+      return Sprite_Manager.Point is
    begin
       return Sprite_Manager.Get_Position (Player_List (Player));
    end Get_Position;
 
-   function Get_Size (Player : Player_Index) return Sprite_Manager.Object_Size is
+   function Get_Size (Player : Player_Index)
+      return Sprite_Manager.Object_Size is
    begin
       return Sprite_Manager.Get_Size (Player_List (Player));
    end Get_Size;
@@ -44,32 +46,39 @@ package body Player_Manager is
    begin
       Set_Frame_Size (Player_List (Robot_Right), 100.0, 125.0);
       Set_Number_Of_Frames (Player_List (Robot_Right), 4);
-      Set_Position (Player_List (Robot_Right),10.0, 50.0);
+      Set_Position (Player_List (Robot_Right), 10.0, 50.0);
       Add_Texture (Player_List (Robot_Right),
-      "src/resources/robot_right_00.png");
-      Add_Texture (Player_List (Robot_Right), "src/resources/robot_right_01.png");
+         "src/resources/robot_right_00.png");
+      Add_Texture
+         (Player_List (Robot_Right), "src/resources/robot_right_01.png");
       Add_Texture (Player_List (Robot_Right),
-      "src/resources/robot_right_02.png");
+         "src/resources/robot_right_02.png");
       Add_Texture (Player_List (Robot_Right),
-       "src/resources/robot_right_03.png");
+         "src/resources/robot_right_03.png");
 
       Set_Frame_Size (Player_List (Robot_Left), 100.0, 125.0);
       Set_Number_Of_Frames (Player_List (Robot_Left), 4);
       Set_Position (Player_List (Robot_Left), 500.0, 50.0);
-      Add_Texture (Player_List (Robot_Left), "src/resources/robot_left_00.png");
-      Add_Texture (Player_List (Robot_Left), "src/resources/robot_left_01.png");
-      Add_Texture (Player_List (Robot_Left), "src/resources/robot_left_02.png");
-      Add_Texture (Player_List (Robot_Left), "src/resources/robot_left_03.png");
+      Add_Texture
+         (Player_List (Robot_Left), "src/resources/robot_left_00.png");
+      Add_Texture
+         (Player_List (Robot_Left), "src/resources/robot_left_01.png");
+      Add_Texture
+         (Player_List (Robot_Left), "src/resources/robot_left_02.png");
+      Add_Texture
+         (Player_List (Robot_Left), "src/resources/robot_left_03.png");
 
       Set_Frame_Size (Player_List (Robot_Right_Strip), 125.0, 100.0);
       Set_Number_Of_Frames (Player_List (Robot_Right_Strip), 4);
       Set_Position (Player_List (Robot_Right_Strip), 0.0, 50.0);
-      Add_Texture (Player_List (Robot_Right_Strip), "src/resources/robot_right_strip.png");
+      Add_Texture (Player_List (Robot_Right_Strip),
+             "src/resources/robot_right_strip.png");
 
       Set_Frame_Size (Player_List (Robot_Left_Strip), 125.0, 100.0);
       Set_Number_Of_Frames (Player_List (Robot_Left_Strip), 4);
       Set_Position (Player_List (Robot_Left_Strip), 0.0, 50.0);
-      Add_Texture (Player_List (Robot_Left_Strip), "src/resources/robot_left_strip.png");
+      Add_Texture (Player_List (Robot_Left_Strip),
+                     "src/resources/robot_left_strip.png");
 
       Set_Visible (Player_List (Robot_Right), True);
       Set_Active (Player_List (Robot_Right), True);

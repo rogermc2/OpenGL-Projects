@@ -413,7 +413,8 @@ package body Maths is
    procedure Rotate (Vec   : in out GL.Types.Singles.Vector3;
                      Angle : Degree; Axis : GL.Types.Singles.Vector3) is
       use Single_Quaternion;
-      Rotation_Q  : constant Quaternion := New_Quaternion (Radians (Angle), Axis);
+      Rotation_Q  : constant Quaternion :=
+         New_Quaternion (Radians (Angle), Axis);
       Conjugate_Q : constant Quaternion := Single_Quaternion.Conj (Rotation_Q);
       W           : constant Quaternion := Rotation_Q * Vec * Conjugate_Q;
       W_Vec       : GL.Types.Singles.Vector4;

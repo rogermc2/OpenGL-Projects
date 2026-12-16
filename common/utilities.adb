@@ -174,7 +174,7 @@ package body Utilities is
       Put_Line (Name & ": ");
       if Int (Start) >= anArray'First and then
        Int (Finish) <= anArray'Last
-       then
+      then
          for Index in Start .. Finish loop
             Put (UInt'Image (Index) & ": " &
                    Byte'Image (anArray (Int (Index))) & "   ");
@@ -308,7 +308,7 @@ package body Utilities is
       use GL.Types;
    begin
       Put_Line (Name & ":");
-      for Row in aMatrix'Range loop
+      for Row in aMatrix'Range (1) loop
          for Column in aMatrix'Range (2) loop
             Put (Int'Image (aMatrix (Row, Column)) & "   ");
          end loop;
@@ -379,7 +379,8 @@ package body Utilities is
    begin
       Put_Line (Name & ": ");
       if Int (Start) >= anArray'First and then
-      Int (Finish) <= anArray'Last then
+      Int (Finish) <= anArray'Last
+      then
          for Index in Start .. Finish loop
             Put (UInt'Image (Index) & ": " &
                    UByte'Image (anArray (Int (Index))) & "   ");

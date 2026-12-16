@@ -14,7 +14,8 @@ package Player_Manager is
    function Get_Size (Player : Player_Index) return Sprite_Manager.Object_Size;
    function Get_Value (Player : Player_Index) return Integer;
    procedure Init_Players;
-   procedure Jump (Player : Player_Index; Status : Sprite_Manager.Sprite_Status);
+   procedure Jump
+      (Player : Player_Index; Status : Sprite_Manager.Sprite_Status);
    procedure Render_Players;
    procedure Set_Active (Player : Player_Index; State : Boolean);
    procedure Set_Collidable (Player : Player_Index; Collidable : Boolean);

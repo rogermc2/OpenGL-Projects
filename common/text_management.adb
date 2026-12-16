@@ -6,7 +6,7 @@ with GL.Blending;
 with GL.Objects.Buffers;
 with GL.Objects.Vertex_Arrays;
 with GL.Objects.Textures.Targets;
-with GL.Text;
+-- with GL.Text;
 with GL.Toggles;
 
 with Maths;
@@ -21,10 +21,9 @@ package body Text_Management is
    Vertex_Array      : GL.Objects.Vertex_Arrays.Vertex_Array_Object;
    Vertex_Buffer     : GL.Objects.Buffers.Buffer;
 
-   --  ------------------------------------------------------------------------
-
-   procedure Load_Data (Vertex_Array : GL.Objects.Vertex_Arrays.Vertex_Array_Object;
-                        Data_Buffer  : GL.Objects.Buffers.Buffer) is
+   procedure Load_Data
+      (Vertex_Array : GL.Objects.Vertex_Arrays.Vertex_Array_Object;
+       Data_Buffer  : GL.Objects.Buffers.Buffer) is
       use GL.Objects.Buffers;
 
       Square : constant GL.Types.Singles.Vector2_Array
@@ -37,21 +36,22 @@ package body Text_Management is
       Array_Buffer.Bind (Data_Buffer);
       GL.Attributes.Enable_Vertex_Attrib_Array (0);
       Load_Vertex_Buffer (Array_Buffer, Square, Static_Draw);
-      GL.Attributes.Set_Vertex_Attrib_Pointer (0, 2, GL.Types.Single_Type, True, 0, 0);
+      GL.Attributes.Set_Vertex_Attrib_Pointer
+         (0, 2, GL.Types.Single_Type, True, 0, 0);
+
    exception
       when others =>
          Put_Line ("An exception occurred in Texture_Management.Load_Data.");
          raise;
    end Load_Data;
 
-   --  ------------------------------------------------------------------------
-
-   procedure Render_Text (Render_Program : GL.Objects.Programs.Program;
-                          Text           : String; X, Y, Scale : GL.Types.Single;
-                          Colour         : GL.Types.Colors.Color;
-                          Texture_ID, MVP_Matrix_ID, Dimensions_ID,
-                          Colour_ID      : GL.Uniforms.Uniform;
-                          MVP_Matrix     : GL.Types.Singles.Matrix4) is
+   procedure Render_Text
+      (Render_Program : GL.Objects.Programs.Program;
+       Text           : String; X, Y, Scale : GL.Types.Single;
+       Colour         : GL.Types.Colors.Color;
+       Texture_ID, MVP_Matrix_ID, Dimensions_ID : GL.Uniforms.Uniform;
+       Colour_ID      : GL.Uniforms.Uniform;
+       MVP_Matrix     : GL.Types.Singles.Matrix4) is
       use GL.Objects.Textures.Targets;
       use GL.Text;
       use GL.Types.Colors;
@@ -85,14 +85,17 @@ package body Text_Management is
          GL.Uniforms.Set_Int (Texture_ID, 0);
          GL.Uniforms.Set_Single (MVP_Matrix_ID, MVP);
          GL.Uniforms.Set_Single (Dimensions_ID, Single (Width), Height);
-         GL.Uniforms.Set_Single (Colour_ID, Colour (R), Colour (G), Colour (B));
+         GL.Uniforms.Set_Single
+            (Colour_ID, Colour (R), Colour (G), Colour (B));
 
-         --  Blending allows a fragment colour's alpha value to control the resulting
-         --  colour which will be transparent for all the glyph's background colours and
-         --  non-transparent for the actual character pixels.
+         --  Blending allows a fragment colour's alpha value to control
+         --  the resulting colour which will be transparent for all the
+         --  glyph's background colours and non-transparent for the actual
+         --  character pixels.
          GL.Toggles.Enable (GL.Toggles.Blend);
-         GL.Blending.Set_Blend_Func (Src_Factor => GL.Blending.Src_Alpha,
-                                     Dst_Factor => GL.Blending.One_Minus_Src_Alpha);
+         GL.Blending.Set_Blend_Func
+            (Src_Factor => GL.Blending.Src_Alpha,
+             Dst_Factor => GL.Blending.One_Minus_Src_Alpha);
          GL.Attributes.Enable_Vertex_Attrib_Array (0);
          Load_Data (Vertex_Array, Vertex_Buffer);
 
@@ -107,8 +110,6 @@ package body Text_Management is
          Put_Line ("An exception occurred in Texture_Management.Render_Text.");
          raise;
    end Render_Text;
-
-   --  ------------------------------------------------------------------------
 
    procedure Render_Text (Render_Program : GL.Objects.Programs.Program;
                           Text_Data      : Text_Array;
@@ -126,8 +127,6 @@ package body Text_Management is
       end loop;
    end Render_Text;
 
-   --  ------------------------------------------------------------------------
-
    procedure Setup (Font_File : String) is
    begin
       Vertex_Array.Initialize_Id;
@@ -135,7 +134,5 @@ package body Text_Management is
       GL.Text.Create (Rendering_Program);
       Renderer.Create (Rendering_Program, Font_File, 0, 96);
    end Setup;
-
-   --  ------------------------------------------------------------------------
 
 end Text_Management;
