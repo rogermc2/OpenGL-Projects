@@ -16,17 +16,15 @@ package body Sprite_Manager is
     Quad_Buffer    : GL.Objects.Buffers.Buffer;
     Texture_Buffer : GL.Objects.Buffers.Buffer;
 
-    --  ------------------------------------------------------------------------
-
-    procedure Add_Texture (aSprite      : in out Sprite; File_Name : String;
-                           Transparency : Boolean := True) is
+    procedure Add_Texture
+        (aSprite : in out Sprite; File_Name : String;
+          Transparency : Boolean := True) is
         use Textures_Manager;
         aTexture : GL.Objects.Textures.Texture;
     begin
-        GL.Images.Load_File_To_Texture (Path           => File_Name,
-                                        Texture        => aTexture,
-                                        Texture_Format => GL.Pixels.RGBA,
-                                        Try_TGA        => True);
+        GL.Images.Load_File_To_Texture
+            (Path => File_Name, Texture => aTexture,
+             Texture_Format => GL.Pixels.RGBA, Try_TGA => True);
         Add_Texture_To_List (aSprite.Textures, aTexture);
 
         aSprite.Is_Sprite_Sheet := Get_Last_Index (aSprite.Textures) = 1 and
@@ -34,8 +32,6 @@ package body Sprite_Manager is
         aSprite.Use_Transparency := Transparency;
 
     end Add_Texture;
-
-    --  ------------------------------------------------------------------------
 
     procedure Clear_Buffers is
     begin
@@ -45,21 +41,15 @@ package body Sprite_Manager is
         Texture_Buffer.Initialize_Id;
     end Clear_Buffers;
 
-    --  ------------------------------------------------------------------------
-
     procedure Flip_Horizontal (aSprite : in out Sprite; Flip : Boolean) is
     begin
         aSprite.Flip_Horizontal := Flip;
     end Flip_Horizontal;
 
-    --  ------------------------------------------------------------------------
-
     procedure Flip_Vertical (aSprite : in out Sprite; Flip : Boolean) is
     begin
         aSprite.Flip_Vertical := Flip;
     end Flip_Vertical;
-
-    --  ------------------------------------------------------------------------
 
     function Get_Centre (aSprite : Sprite) return Point is
         Centre : Point;
@@ -68,8 +58,6 @@ package body Sprite_Manager is
         Centre.Y := aSprite.Position.Y + aSprite.Centre.Y;
         return Centre;
     end Get_Centre;
-
-    --  ------------------------------------------------------------------------
 
     function Get_Collision_Rectangle  (aSprite : Sprite) return Rectangle is
         theRect : Rectangle;
@@ -82,8 +70,6 @@ package body Sprite_Manager is
           aSprite.Collision.Bottom;
         return theRect;
     end Get_Collision_Rectangle;
-
-    --  ------------------------------------------------------------------------
 
     function Get_Current_Frame (aSprite : Sprite)
                                 return GL.Objects.Textures.Texture is
@@ -98,49 +84,35 @@ package body Sprite_Manager is
         return Result;
     end Get_Current_Frame;
 
-    --  ------------------------------------------------------------------------
-
     function Get_Height (aSprite : Sprite) return Float is
     begin
         return aSprite.Sprite_Size.Height;
     end Get_Height;
-
-    --  ------------------------------------------------------------------------
 
     function Get_Position (aSprite : Sprite) return Point is
     begin
         return aSprite.Position;
     end Get_Position;
 
-    --  ------------------------------------------------------------------------
-
     function Get_Radius (aSprite : Sprite) return Float is
     begin
         return aSprite.Radius;
     end Get_Radius;
-
-    --  ------------------------------------------------------------------------
 
     function Get_Size (aSprite : Sprite) return Object_Size is
     begin
         return aSprite.Sprite_Size;
     end Get_Size;
 
-    --  -------------------------------------------------------------------------
-
     function Get_Value (aSprite : Sprite) return Integer is
     begin
         return aSprite.Value;
     end Get_Value;
 
-    --  ------------------------------------------------------------------------
-
     function Get_Width (aSprite : Sprite) return Float is
     begin
         return aSprite.Sprite_Size.Width;
     end Get_Width;
-
-    --  ------------------------------------------------------------------------
 
     procedure Init is
     begin
@@ -149,8 +121,6 @@ package body Sprite_Manager is
         Quad_Buffer.Initialize_Id;
         Texture_Buffer.Initialize_Id;
     end Init;
-
-    --  ------------------------------------------------------------------------
 
     function Intersect_Circle (Sprite1, Sprite2 : Sprite) return Boolean is
         Result    : Boolean := False;
@@ -161,10 +131,10 @@ package body Sprite_Manager is
         Dist_Sq   : Float;
         Rad_1_Sq  : Float;
         Rad_2_Sq  : Float;
-
     begin
-        if Sprite1.Is_Collidable and Sprite2.Is_Collidable and
-          Sprite1.Is_Active and Sprite2.Is_Active then
+        if Sprite1.Is_Collidable and then Sprite2.Is_Collidable and then
+          Sprite1.Is_Active and then Sprite2.Is_Active
+          then
             P1 := Get_Centre (Sprite1);
             P2 := Get_Centre (Sprite2);
             X := P2.X - P1.X;
@@ -174,84 +144,86 @@ package body Sprite_Manager is
             Rad_2_Sq := Get_Radius (Sprite2) ** 2;
             Result := Rad_1_Sq + Rad_2_Sq >= Dist_Sq;
         end if;
-        return Result;
-    end Intersect_Circle;
 
-    --  ------------------------------------------------------------------------
+        return Result;
+
+    end Intersect_Circle;
 
     function Intersect_Rectangle (Sprite1, Sprite2 : Sprite) return Boolean is
         Result : Boolean := False;
         Rect1  : Rectangle;
         Rect2  : Rectangle;
     begin
-        if Sprite1.Is_Collidable and Sprite2.Is_Collidable and
-          Sprite1.Is_Active and Sprite2.Is_Active then
+        if Sprite1.Is_Collidable and then Sprite2.Is_Collidable and then
+          Sprite1.Is_Active and then Sprite2.Is_Active
+          then
             Rect1 := Get_Collision_Rectangle (Sprite1);
             Rect2 := Get_Collision_Rectangle (Sprite2);
             if Rect1.Left >= Rect2.Left and Rect1.Left <= Rect2.Right and
               Rect1.Top >= Rect2.Top and Rect1.Top <= Rect2.Bottom then
                 Result := True;
-            elsif Rect1.Right >= Rect2.Left and Rect1.Right <= Rect2.Right and
-              Rect1.Top >= Rect2.Top and Rect1.Top <= Rect2.Bottom then
+            elsif Rect1.Right >= Rect2.Left and then
+            Rect1.Right <= Rect2.Right and then
+             Rect1.Top >= Rect2.Top and then Rect1.Top <= Rect2.Bottom then
                 Result := True;
-            elsif Rect1.Left >= Rect2.Left and Rect1.Right <= Rect2.Right and
-              Rect1.Top >= Rect2.Top and Rect1.Top <= Rect2.Bottom then
+            elsif Rect1.Left >= Rect2.Left and then
+             Rect1.Right <= Rect2.Right and then
+              Rect1.Top >= Rect2.Top and then Rect1.Top <= Rect2.Bottom then
                 Result := True;
-            elsif  Rect1.Right >= Rect2.Left and Rect1.Right <= Rect2.Right and
-              Rect1.Top < Rect2.Top and Rect1.Bottom > Rect2.Bottom then
+            elsif  Rect1.Right >= Rect2.Left and then
+             Rect1.Right <= Rect2.Right and then
+              Rect1.Top < Rect2.Top and then Rect1.Bottom > Rect2.Bottom then
                 Result := True;
-            elsif  Rect1.Top >= Rect2.Top and Rect1.Bottom <= Rect2.Bottom and
-              Rect1.Left < Rect2.Left and Rect1.Right > Rect2.Right then
+            elsif  Rect1.Top >= Rect2.Top and then
+             Rect1.Bottom <= Rect2.Bottom and then
+              Rect1.Left < Rect2.Left and then Rect1.Right > Rect2.Right then
                 Result := True;
-            elsif Rect2.Left >= Rect1.Left and Rect2.Right <= Rect1.Right and
-              Rect2.Top >= Rect1.Top and Rect2.Top <= Rect1.Bottom then
+            elsif Rect2.Left >= Rect1.Left and then
+             Rect2.Right <= Rect1.Right and then
+              Rect2.Top >= Rect1.Top and then Rect2.Top <= Rect1.Bottom then
                 Result := True;
-            elsif Rect2.Right >= Rect1.Left and Rect2.Right <= Rect1.Right and
-              Rect2.Top >= Rect1.Top and Rect2.Top <= Rect1.Bottom then
+            elsif Rect2.Right >= Rect1.Left and then
+             Rect2.Right <= Rect1.Right and then
+              Rect2.Top >= Rect1.Top and then Rect2.Top <= Rect1.Bottom then
                 Result := True;
             elsif Rect2.Left >= Rect1.Left and Rect2.Right <= Rect1.Right and
               Rect2.Top < Rect1.Top and Rect2.Top > Rect1.Bottom then
                 Result := True;
-            elsif  Rect1.Top >= Rect2.Top and Rect1.Bottom <= Rect2.Bottom and
-              Rect1.Left < Rect2.Left and Rect1.Right > Rect2.Right then
+            elsif  Rect1.Top >= Rect2.Top and then
+             Rect1.Bottom <= Rect2.Bottom and then
+              Rect1.Left < Rect2.Left and then Rect1.Right > Rect2.Right then
                 Result := True;
-            elsif  Rect2.Top >= Rect1.Top and Rect2.Bottom <= Rect1.Bottom and
-              Rect2.Left < Rect1.Left and Rect2.Right > Rect1.Right then
+            elsif  Rect2.Top >= Rect1.Top and then
+             Rect2.Bottom <= Rect1.Bottom and then
+              Rect2.Left < Rect1.Left and then Rect2.Right > Rect1.Right 
+              then
                 Result := True;
             end if;
         end if;
-        return Result;
-    end Intersect_Rectangle;
 
-    --  ------------------------------------------------------------------------
+        return Result;
+
+    end Intersect_Rectangle;
 
     function Is_Active (aSprite : Sprite) return Boolean is
     begin
         return aSprite.Is_Active;
     end Is_Active;
 
-    --  ------------------------------------------------------------------------
-
     function Is_Clicked (aSprite : Sprite) return Boolean is
     begin
         return aSprite.Is_Clicked;
     end Is_Clicked;
-
-    --  ------------------------------------------------------------------------
 
     function Is_Collidable (aSprite : Sprite) return Boolean is
     begin
         return aSprite.Is_Collidable;
     end Is_Collidable;
 
-    --  ------------------------------------------------------------------------
-
     function Is_Visible (aSprite : Sprite) return Boolean is
     begin
         return aSprite.Is_Visible;
     end Is_Visible;
-
-    --  ------------------------------------------------------------------------
 
     procedure Jump (aSprite : in out Sprite; Status : Sprite_Status) is
     begin
@@ -265,8 +237,6 @@ package body Sprite_Manager is
             end if;
         end if;
     end Jump;
-
-    --  ------------------------------------------------------------------------
 
     procedure Render (aSprite : Sprite) is
         use GL.Attributes;
@@ -284,8 +254,10 @@ package body Sprite_Manager is
         V              : constant Single := 0.0;
         X              : constant Single := Single (aSprite.Position.X);
         Y              : constant Single := Single (aSprite.Position.Y);
-        Width          : constant Single := Single (aSprite.Sprite_Size.Width);
-        Height         : constant Single := Single (aSprite.Sprite_Size.Height);
+        Width          : constant Single :=
+                Single (aSprite.Sprite_Size.Width);
+        Height         : constant Single :=
+                 Single (aSprite.Sprite_Size.Height);
     begin
         if aSprite.Is_Visible then
             Sprites_VAO.Bind;
@@ -300,22 +272,22 @@ package body Sprite_Manager is
                 U := Single (aSprite.Current_Frame) * Tex_Width;
             end if;
 
-            Quad_Vertices (1) := (X, Y + Height);          --  top left
+            Quad_Vertices (1) := (X, Y + Height);       --  top left
             Texture_Coords (1) := (U, V + Tex_Height);
 
-            Quad_Vertices (2) := (X, Y);                     --  bottom left
+            Quad_Vertices (2) := (X, Y);                 --  bottom left
             Texture_Coords (2) := (U, V);
 
-            Quad_Vertices (3) := (X + Width, Y);           --  bottom right
+            Quad_Vertices (3) := (X + Width, Y);          --  bottom right
             Texture_Coords (3) := (U + Tex_Width, V);
 
             Quad_Vertices (4) := (X + Width, Y);           --  bottom right
             Texture_Coords (4) := (U + Tex_Width, V);
 
-            Quad_Vertices (5) := (X + Width, Y + Height);  --  top right
+            Quad_Vertices (5) := (X + Width, Y + Height);   --  top right
             Texture_Coords (5) := (U + Tex_Width, V + Tex_Height);
 
-            Quad_Vertices (6) := (X, Y + Height);          --  top left
+            Quad_Vertices (6) := (X, Y + Height);            --  top left
             Texture_Coords (6) := (U, V + Tex_Height);
 
             Array_Buffer.Bind (Quad_Buffer);
@@ -336,79 +308,58 @@ package body Sprite_Manager is
                 GL.Toggles.Disable (GL.Toggles.Blend);
             end if;
         end if;
-    end Render;
 
-    --  ------------------------------------------------------------------------
+    end Render;
 
     procedure Set_Active (aSprite : in out Sprite; Active : Boolean) is
     begin
         aSprite.Is_Active := Active;
     end Set_Active;
 
-    --  ------------------------------------------------------------------------
-
     procedure Set_Centre (aSprite : in out Sprite; Centre : Point) is
     begin
         aSprite.Centre := Centre;
     end Set_Centre;
-
-    --  ------------------------------------------------------------------------
 
     procedure Set_Clicked (aSprite : in out Sprite; Clicked : Boolean) is
     begin
         aSprite.Is_Clicked := Clicked;
     end Set_Clicked;
 
-    --  ------------------------------------------------------------------------
-
     procedure Set_Collidable (aSprite : in out Sprite; Collidable : Boolean) is
     begin
         aSprite.Is_Collidable := Collidable;
     end Set_Collidable;
-
-    --  ------------------------------------------------------------------------
 
     procedure Set_Collision (aSprite : in out Sprite; Rect : Rectangle) is
     begin
         aSprite.Collision := Rect;
     end Set_Collision;
 
-    --  ------------------------------------------------------------------------
-
     procedure Set_Frame_Size (aSprite : in out Sprite; Width, Height : Float) is
     begin
         aSprite.Sprite_Size := (Width, Height);
     end Set_Frame_Size;
-
-    --  ------------------------------------------------------------------------
 
     procedure Set_Number_Of_Frames (aSprite : in out Sprite; Num : Integer) is
     begin
         aSprite.Num_Frames := Num;
     end Set_Number_Of_Frames;
 
-    --  ------------------------------------------------------------------------
-
     procedure Set_Position (aSprite : in out Sprite; X, Y : Float) is
     begin
         aSprite.Position := (X, Y);
     end Set_Position;
-
-    --  ------------------------------------------------------------------------
 
     procedure Set_Position (aSprite : in out Sprite; Position : Point) is
     begin
         aSprite.Position := Position;
     end Set_Position;
 
-    --  ------------------------------------------------------------------------
-
     procedure Set_Radius (aSprite : in out Sprite; Radius : Float) is
     begin
         aSprite.Radius := Radius;
     end Set_Radius;
-
-    --  ------------------------------------------------------------------------
 
     procedure Set_Use_Transparency (aSprite          : in out Sprite;
                                     Use_Transparency : Boolean) is
@@ -416,33 +367,26 @@ package body Sprite_Manager is
         aSprite.Use_Transparency := Use_Transparency;
     end Set_Use_Transparency;
 
-    --  ------------------------------------------------------------------------
-
     procedure Set_Value (aSprite : in out Sprite; Value : Integer) is
     begin
         aSprite.Value := Value;
     end Set_Value;
-
-    --  ------------------------------------------------------------------------
 
     procedure Set_Velocity (aSprite : in out Sprite; Velocity : Float) is
     begin
         aSprite.Velocity := Velocity;
     end Set_Velocity;
 
-    --  ------------------------------------------------------------------------
-
     procedure Set_Visible (aSprite : in out Sprite; Visible : Boolean) is
     begin
         aSprite.Is_Visible := Visible;
     end Set_Visible;
 
-    --  ------------------------------------------------------------------------
-
     procedure Update (aSprite : in out Sprite; Delta_Time : Float) is
     begin
         if aSprite.Is_Active then
-            aSprite.Animation_Elapsed := aSprite.Animation_Elapsed + Delta_Time;
+            aSprite.Animation_Elapsed :=
+                 aSprite.Animation_Elapsed + Delta_Time;
             if aSprite.Animation_Elapsed >= aSprite.Animation_Delay then
                 aSprite.Current_Frame := aSprite.Current_Frame + 1;
                 if aSprite.Current_Frame > aSprite.Num_Frames then
@@ -453,8 +397,7 @@ package body Sprite_Manager is
             aSprite.Position.X := aSprite.Position.X +
               aSprite.Velocity * Delta_Time;
         end if;
-    end Update;
 
-    --  ------------------------------------------------------------------------
+    end Update;
 
 end Sprite_Manager;
