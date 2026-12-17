@@ -16,7 +16,7 @@ with Text_Management;
 
 package body Text_Manager is
 
-   Font_Directory      : constant String := "../../../freetype_gl/fonts/";
+   Font_Directory      : constant String := "../freetype_gl/fonts/";
    Font_File           : constant String :=
        Font_Directory &"NotoSerif-Regular.ttf";
    Render_Text_Program : GL.Objects.Programs.Program;
