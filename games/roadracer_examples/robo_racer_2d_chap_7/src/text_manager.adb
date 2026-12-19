@@ -16,17 +16,15 @@ with Text_Management;
 
 package body Text_Manager is
 
-
-   Font_File             : constant String := "../fonts/NotoSerif-Regular.ttf";
---        Text_List       : Text_Management.Text_Array (1 .. 2);
+   Font_Directory        : constant String := "../freetype_gl/fonts/";
+   Font_File             : constant String :=
+       Font_Directory & "NotoSerif-Regular.ttf";
    Render_Text_Program   : GL.Objects.Programs.Program;
    Dimensions_ID         : GL.Uniforms.Uniform;
    Texture_ID            : GL.Uniforms.Uniform;
    MVP_Matrix_ID         : GL.Uniforms.Uniform;
    Colour_ID             : GL.Uniforms.Uniform;
    MVP_Matrix            : GL.Types.Singles.Matrix4;
-
-   --  ------------------------------------------------------------------------
 
    procedure Draw_Text (Window  : in out Input_Callback.Callback_Window;
                         Text : String; X, Y, R, G, B : GL.Types.Single) is
@@ -51,9 +49,8 @@ package body Text_Manager is
          Put_Line ("An exception occurred in Text_Manager.Draw_Text.");
          Put_Line (Exception_Information (anError));
          raise;
-   end Draw_Text;
 
-   --  -------------------------------------------------------------------------
+   end Draw_Text;
 
    procedure Initialize  (Window  : in out Input_Callback.Callback_Window) is
       use GL.Objects.Programs;
@@ -91,7 +88,5 @@ exception
          raise;
 
    end Initialize;
-
-   --  ------------------------------------------------------------------------
-
+   
 end Text_Manager;

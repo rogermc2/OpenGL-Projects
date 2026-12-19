@@ -1,6 +1,4 @@
 
---  with Ada.Text_IO; use Ada.Text_IO;
-
 with GL.Attributes;
 with GL.Blending;
 with GL.Images;
@@ -29,7 +27,7 @@ package body Sprite_Manager is
                                        Try_TGA        => True);
       Add_Texture_To_List (aSprite.Textures, aTexture);
 
-      aSprite.Is_Sprite_Sheet := Get_Last_Index (aSprite.Textures) = 1 and
+      aSprite.Is_Sprite_Sheet := Get_Last_Index (aSprite.Textures) = 1 and then
          aSprite.Num_Frames > 1;
       aSprite.Use_Transparency := Transparency;
 
@@ -210,7 +208,7 @@ package body Sprite_Manager is
          if aSprite.Animation_Elapsed >= aSprite.Animation_Delay then
             aSprite.Current_Frame := aSprite.Current_Frame + 1;
          end if;
-         
+
          if aSprite.Current_Frame > aSprite.Num_Frames then
                aSprite.Current_Frame := 1;
          end if;
@@ -218,6 +216,6 @@ package body Sprite_Manager is
       end if;
       aSprite.Position.X := aSprite.Position.X + aSprite.Velocity * Delta_Time;
 
-end Update;
+   end Update;
 
 end Sprite_Manager;
