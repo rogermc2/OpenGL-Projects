@@ -11,7 +11,7 @@ with Glfw.Windows;
 with Initialize;
 with Main_Loop;
 
-procedure Space_Racer_3D is
+procedure Space_Racer_9 is
     Main_Window : Glfw.Windows.Window;
     Window_Title : constant String := "Space Racer 3D Chapter 9";
 begin
@@ -28,4 +28,4 @@ exception
     when anError :  others =>
         Put_Line ("An exception occurred in Space_Racer_3D.");
         Put_Line (Exception_Information (anError));
-end Space_Racer_3D;
+end Space_Racer_9;
