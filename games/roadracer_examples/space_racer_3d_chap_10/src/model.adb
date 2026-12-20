@@ -54,7 +54,7 @@ package body Model is
       Rad_2_Sq  : Single;
       Result    : Boolean := False;
    begin
-      if thisModel.Is_Collidable and Target.Is_Collidable then
+      if thisModel.Is_Collidable and then Target.Is_Collidable then
          P_Delta := P2 - P1;
          Dist_Sq := P_Delta (GL.X) ** 2 + P_Delta (GL.Y) ** 2 +
            P_Delta (GL.Z) ** 2;
@@ -239,7 +239,6 @@ package body Model is
    end To_Radian;
 
    procedure Update (aModel : in out Model_Data; Delta_Time : Float) is
-      use Maths;
       use Maths.Single_Math_Functions;
       Distance         : constant Single :=
                            aModel.Velocity * Single (Delta_Time);

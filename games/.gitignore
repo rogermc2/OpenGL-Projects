@@ -1,8 +1,8 @@
-/obj/
-/bin/
-/alire/
-/config/
-roadracer
-road_racer
-*/.DS_Store
+obj/
+bin/
+alire/
+config/
+roadracer*
+road_racer*
+space_racer*
 .DS_Store
