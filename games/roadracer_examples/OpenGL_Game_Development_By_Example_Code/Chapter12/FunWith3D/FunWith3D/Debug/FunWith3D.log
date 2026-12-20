@@ -1,4 +1,0 @@
-﻿  FunWith3D.cpp
-c:\users\madse\dropbox\opengl book code review\chapter12\funwith3d\funwith3d\funwith3d.cpp(266): warning C4838: conversion from 'const int' to 'BYTE' requires a narrowing conversion
-  FunWith3D.vcxproj -> C:\Users\madse\Dropbox\OpenGL Book Code Review\Chapter12\FunWith3D\Debug\FunWith3D.exe
-  FunWith3D.vcxproj -> C:\Users\madse\Dropbox\OpenGL Book Code Review\Chapter12\FunWith3D\Debug\FunWith3D.pdb (Partial PDB)

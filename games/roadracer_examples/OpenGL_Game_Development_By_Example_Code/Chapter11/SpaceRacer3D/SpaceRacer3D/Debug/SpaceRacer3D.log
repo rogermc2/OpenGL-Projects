@@ -1,7 +1,0 @@
-﻿  SpaceRacer3D.cpp
-c:\users\madse\dropbox\opengl book code review\chapter11\spaceracer3d\spaceracer3d\spaceracer3d.cpp(180): warning C4838: conversion from 'const int' to 'BYTE' requires a narrowing conversion
-c:\users\madse\dropbox\opengl book code review\chapter11\spaceracer3d\spaceracer3d\spaceracer3d.cpp(333): warning C4018: '<': signed/unsigned mismatch
-  Model.cpp
-  Generating Code...
-  SpaceRacer3D.vcxproj -> C:\Users\madse\Dropbox\OpenGL Book Code Review\Chapter11\SpaceRacer3D\Debug\SpaceRacer3D.exe
-  SpaceRacer3D.vcxproj -> C:\Users\madse\Dropbox\OpenGL Book Code Review\Chapter11\SpaceRacer3D\Debug\SpaceRacer3D.pdb (Partial PDB)
