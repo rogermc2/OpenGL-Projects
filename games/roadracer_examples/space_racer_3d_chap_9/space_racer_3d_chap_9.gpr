@@ -18,9 +18,7 @@ project Space_Racer_3d_Chap_9 is
 
    package Linker is
       for Switches ("Ada") use
-      ("-L../FMOD_Programmers_API/api/core/lib", "-lfmod", "-g",
-         "-Wl,-syslibroot,/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
-         "-F/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks");
+      ("-F/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks");
    end Linker;
    
    package Install is

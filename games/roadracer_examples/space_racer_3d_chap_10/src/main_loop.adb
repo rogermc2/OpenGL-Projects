@@ -17,10 +17,7 @@ with Utilities;
 with Input_Manager;
 with Model;
 
---  ------------------------------------------------------------------------
-
 procedure Main_Loop (Main_Window : in out Input_Callback.Callback_Window) is
-
    Back          : constant GL.Types.Colors.Color :=
                      (0.6, 0.6, 0.6, 0.0);
    Ship          : Model.Model_Data;
@@ -32,8 +29,6 @@ procedure Main_Loop (Main_Window : in out Input_Callback.Callback_Window) is
    Asteriods_Hit : Integer := 0;
 
    procedure Resize_GL_Scene  (Screen : in out Input_Callback.Callback_Window);
-
-   --  -------------------------------------------------------------------------
 
    procedure Check_Collisions is
       Item      : Model.Model_Data;
@@ -49,9 +44,8 @@ procedure Main_Loop (Main_Window : in out Input_Callback.Callback_Window) is
             Asteriods_Hit := Asteriods_Hit + 1;
          end if;
       end loop;
-   end Check_Collisions;
 
-   --  -------------------------------------------------------------------------
+   end Check_Collisions;
 
    procedure Process_Input_Command is
       use GL.Types;
@@ -129,8 +123,6 @@ procedure Main_Loop (Main_Window : in out Input_Callback.Callback_Window) is
 
    end Process_Input_Command;
 
-   --  -------------------------------------------------------------------------
-
    procedure Render (Screen : in out Input_Callback.Callback_Window) is
    begin
       Utilities.Clear_Colour_Buffer_And_Depth;
@@ -140,8 +132,6 @@ procedure Main_Loop (Main_Window : in out Input_Callback.Callback_Window) is
       end loop;
       Model.Render (Ship);
    end Render;
-
-   --  ------------------------------------------------------------------------
 
    procedure Resize_GL_Scene (Screen : in out Input_Callback.Callback_Window) is
       use GL.Types;
@@ -162,8 +152,6 @@ procedure Main_Loop (Main_Window : in out Input_Callback.Callback_Window) is
       Model.Set_Perspective (Projection_Matrix);
 
    end Resize_GL_Scene;
-
-   --  ------------------------------------------------------------------------
 
    procedure Start_Game is
       use GL.Types;
@@ -193,9 +181,6 @@ procedure Main_Loop (Main_Window : in out Input_Callback.Callback_Window) is
          Put_Line (Exception_Information (anError));
          raise;
    end Start_Game;
-
-   --  -------------------------------------------------------------------------
-
    procedure Update is
 
       Current_Time : constant Float := Float (Glfw.Time);
@@ -209,8 +194,6 @@ procedure Main_Loop (Main_Window : in out Input_Callback.Callback_Window) is
          Model.Update (Asteriods (index), Delta_Time);
       end loop;
    end Update;
-
-   --  ------------------------------------------------------------------------
 
    use Glfw.Input;
    Running  : Boolean := True;

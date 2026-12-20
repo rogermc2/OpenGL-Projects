@@ -8,7 +8,6 @@ with GL.Types;
 
 with Load_Obj_File;
 with Maths;
---  with Utilities;
 
 with Load_Buffers;
 with Shader_Manager_Model;
@@ -18,14 +17,10 @@ package body Model is
 
    Model_Program  : GL.Objects.Programs.Program;
 
-   --  ------------------------------------------------------------------------
-
    procedure Bind_Model_VAO (aModel : in out Model_Data) is
    begin
       aModel.Model_VAO.Bind;
    end Bind_Model_VAO;
-
-   --  ------------------------------------------------------------------------
 
    procedure Bind_Vertex_VBO (aModel : in out Model_Data) is
    begin
@@ -33,15 +28,11 @@ package body Model is
       GL.Objects.Buffers.Array_Buffer.Bind (aModel.Model_Vertex_Buffer);
    end Bind_Vertex_VBO;
 
-   --  ------------------------------------------------------------------------
-
    procedure Bind_Element_VBO (aModel : in out Model_Data) is
    begin
       aModel.Model_VAO.Bind;
       GL.Objects.Buffers.Array_Buffer.Bind (aModel.Model_Element_Buffer);
    end Bind_Element_VBO;
-
-   --  ------------------------------------------------------------------------
 
    function Centre (aModel : Model_Data) return GL.Types.Singles.Vector3 is
       theCentre : Singles.Vector3 := aModel.Position;
@@ -52,8 +43,6 @@ package body Model is
       end if;
       return theCentre;
    end Centre;
-
-   --  ------------------------------------------------------------------------
 
    function Collided_With (thisModel, Target : Model.Model_Data)
                            return Boolean is
@@ -76,22 +65,16 @@ package body Model is
       return Result;
    end Collided_With;
 
-   --  ------------------------------------------------------------------------
-
    function Heading (aModel : Model_Data) return GL.Types.Singles.Vector3 is
    begin
       return aModel.Heading;
    end Heading;
-
-   --  ------------------------------------------------------------------------
 
    function Heading_Rotation (aModel : Model_Data)
                               return GL.Types.Singles.Vector3 is
    begin
       return aModel.Heading_Rotation;
    end Heading_Rotation;
-
-   --  ------------------------------------------------------------------------
 
    procedure Initialize (aModel : in out Model_Data; File_Path : String;
                          Colour : GL.Types.Colors.Basic_Color) is
@@ -119,8 +102,6 @@ package body Model is
          raise;
    end Initialize;
 
-   --  ------------------------------------------------------------------------
-
    procedure Initialize_VBOs (aModel : in out Model_Data) is
    begin
       aModel.Model_VAO.Initialize_Id;
@@ -129,17 +110,14 @@ package body Model is
       aModel.Model_Vertex_Buffer.Initialize_Id;
       GL.Objects.Buffers.Array_Buffer.Bind (aModel.Model_Vertex_Buffer);
       aModel.Model_Element_Buffer.Initialize_Id;
-      GL.Objects.Buffers.Element_Array_Buffer.Bind (aModel.Model_Element_Buffer);
+      GL.Objects.Buffers.Element_Array_Buffer.Bind
+          (aModel.Model_Element_Buffer);
    end Initialize_VBOs;
-
-   --  ------------------------------------------------------------------------
 
    function Position (aModel : Model_Data) return GL.Types.Singles.Vector3 is
    begin
       return aModel.Position;
    end Position;
-
-   --  ------------------------------------------------------------------------
 
    procedure Render (aModel : in out Model_Data) is
       use GL.Objects.Buffers;
@@ -148,7 +126,6 @@ package body Model is
       View_Matrix  : constant Matrix4 := Singles.Identity4;
       Rot_Matrix   : Matrix4 := Singles.Identity4;
    begin
-      --        GL.Toggles.Enable (GL.Toggles.Vertex_Program_Point_Size);
       GL.Objects.Programs.Use_Program (Model_Program);
 
       if aModel.Is_Visible then
@@ -188,9 +165,8 @@ package body Model is
          Put_Line ("An exception occurred in Model.Render.");
          Put_Line (Exception_Information (anError));
          raise;
-   end Render;
 
-   --  ------------------------------------------------------------------------
+   end Render;
 
    procedure Set_Base_Rotation (aModel   : in out Model_Data;
                                 Rotation : GL.Types.Singles.Vector3) is
@@ -198,15 +174,11 @@ package body Model is
       aModel.Base_Rotation := Rotation;
    end Set_Base_Rotation;
 
-   --  ------------------------------------------------------------------------
-
    procedure Set_Heading (aModel  : in out Model_Data;
                           Heading : GL.Types.Singles.Vector3) is
    begin
       aModel.Heading := Heading;
    end Set_Heading;
-
-   --  ------------------------------------------------------------------------
 
    procedure Set_Heading_Rotation (aModel   : in out Model_Data;
                                    Rotation : GL.Types.Singles.Vector3) is
@@ -214,36 +186,26 @@ package body Model is
       aModel.Heading_Rotation := Rotation;
    end Set_Heading_Rotation;
 
-   --  ------------------------------------------------------------------------
-
    procedure Set_Indices_Size (aModel : in out Model_Data;
                                Size   : GL.Types.Int) is
    begin
       aModel.Indices_Size := Size;
    end Set_Indices_Size;
 
-   --  -------------------------------------------------------------------------
-
    procedure Set_Is_Collidable (aModel : in out Model_Data; State : Boolean) is
    begin
       aModel.Is_Collidable := State;
    end Set_Is_Collidable;
-
-   --  ------------------------------------------------------------------------
 
    procedure Set_Is_Ship (aModel : in out Model_Data; State : Boolean) is
    begin
       aModel.Is_Ship := State;
    end Set_Is_Ship;
 
-   --  ------------------------------------------------------------------------
-
    procedure Set_Is_Visible (aModel : in out Model_Data; State : Boolean) is
    begin
       aModel.Is_Visible := State;
    end Set_Is_Visible;
-
-   --  ------------------------------------------------------------------------
 
    procedure Set_Perspective (Projection_Matrix : GL.Types.Singles.Matrix4) is
    begin
@@ -251,15 +213,11 @@ package body Model is
       Shader_Manager_Model.Set_Projection_Matrix (Projection_Matrix);
    end Set_Perspective;
 
-   --  ------------------------------------------------------------------------
-
    procedure Set_Position (aModel   : in out Model_Data;
                            Position : GL.Types.Singles.Vector3) is
    begin
       aModel.Position := Position;
    end Set_Position;
-
-   --  ------------------------------------------------------------------------
 
    procedure Set_Velocity (aModel   : in out Model_Data;
                            Velocity : GL.Types.Single) is
@@ -267,15 +225,11 @@ package body Model is
       aModel.Velocity := Velocity;
    end Set_Velocity;
 
-   --  ------------------------------------------------------------------------
-
    procedure Set_Vertex_Count (aModel : in out Model_Data;
                                Count  : GL.Types.Int) is
    begin
       aModel.Vertex_Count := Count;
    end Set_Vertex_Count;
-
-   --  ------------------------------------------------------------------------
 
    function To_Radian (Degrees : GL.Types.Singles.Vector3)
                        return GL.Types.Singles.Vector3 is
@@ -283,8 +237,6 @@ package body Model is
    begin
       return Pi / 180.0 * Degrees;
    end To_Radian;
-
-   ------------------------------------------------------------------------
 
    procedure Update (aModel : in out Model_Data; Delta_Time : Float) is
       use Maths;
@@ -306,15 +258,12 @@ package body Model is
          Put_Line ("An exception occurred in Model.Render.");
          Put_Line (Exception_Information (anError));
          raise;
-   end Update;
 
-   --  ------------------------------------------------------------------------
+   end Update;
 
    function Velocity (aModel : Model_Data) return GL.Types.Single is
    begin
       return aModel.Velocity;
    end Velocity;
-
-   --  ------------------------------------------------------------------------
 
 end Model;
